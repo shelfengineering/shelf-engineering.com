@@ -223,11 +223,12 @@ const cv = $('map'), g = cv.getContext('2d'), plate = $('plate');
 let W = 0, H = 0, dpr = 1, col = {};
 const all = (() => { let b = [1e9, 1e9, -1e9, -1e9]; for (const r of used) { b[0] = Math.min(b[0], r.b[0]); b[1] = Math.min(b[1], r.b[1]); b[2] = Math.max(b[2], r.b[2]); b[3] = Math.max(b[3], r.b[3]); } return b; })();
 const view = { cx: 0, cy: 0, z: 100 };
-const fit = (b, pad = 30) => { view.cx = (b[0] + b[2]) / 2; view.cy = (b[1] + b[3]) / 2; view.z = Math.min((W - 2 * pad) / Math.max(b[2] - b[0], 1e-4), (H - 2 * pad) / Math.max(b[3] - b[1], 1e-4)); view.z = Math.min(view.z, 9000); };
+let userView = false; // until the reader moves the map it keeps fitting itself to the plate (a page opened in a hidden or tiny pane starts with no width)
+const fit = (b, pad = 30) => { view.cx = (b[0] + b[2]) / 2; view.cy = (b[1] + b[3]) / 2; view.z = Math.min((W - 2 * pad) / Math.max(b[2] - b[0], 1e-4), (H - 2 * pad) / Math.max(b[3] - b[1], 1e-4)); view.z = Math.max(25, Math.min(view.z, 9000)); };
 const readCols = () => { const cs = getComputedStyle(document.documentElement); for (const k of ['ground', 'panel', 'ink', 'ink-2', 'ink-3', 'sea-line', 'river', 'road-bg', 'road-bg-major', 'r1', 'r2', 'r3', 'r4', 'r5', 'r6', 'factory', 'shed']) col[k] = cs.getPropertyValue('--' + k).trim(); };
 // Paint on the next frame; the timer covers hidden frames (thumbnails) where no frame ever comes.
 let raf = 0; const draw = () => { if (raf) return; raf = 1; const run = () => { if (!raf) return; raf = 0; paint(); }; requestAnimationFrame(run); setTimeout(run, 150); };
-function resize() { dpr = window.devicePixelRatio || 1; const r = plate.getBoundingClientRect(); const first = !W; W = r.width; H = r.height; cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); if (first) fit(all); draw(); }
+function resize() { dpr = window.devicePixelRatio || 1; const r = plate.getBoundingClientRect(); W = r.width; H = r.height; cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); if (!userView && W > 50) fit(all); draw(); }
 
 function path(c) { const z = view.z, ox = W / 2 - view.cx * z, oy = H / 2 - view.cy * z; g.moveTo(c[0] * z + ox, c[1] * z + oy); for (let i = 2; i < c.length; i += 2) g.lineTo(c[i] * z + ox, c[i + 1] * z + oy); }
 const vis = (b, x0, y0, x1, y1) => b[2] >= x0 && b[0] <= x1 && b[3] >= y0 && b[1] <= y1;
@@ -277,21 +278,21 @@ function showTip(r, mx, my) { if (!r) { tip.hidden = true; return; } const n = c
   tip.hidden = false; const tw = tip.offsetWidth, th = tip.offsetHeight; tip.style.left = Math.max(6, Math.min(W - tw - 6, mx + 14)) + 'px'; tip.style.top = Math.max(6, Math.min(H - th - 6, my + 14)) + 'px'; }
 
 // pan and zoom
-const zoomAt = (mx, my, k) => { const z0 = view.z, z1 = Math.max(25, Math.min(12000, z0 * k)); const wx = (mx - W / 2) / z0 + view.cx, wy = (my - H / 2) / z0 + view.cy; view.z = z1; view.cx = wx - (mx - W / 2) / z1; view.cy = wy - (my - H / 2) / z1; draw(); };
+const zoomAt = (mx, my, k) => { userView = true; const z0 = view.z, z1 = Math.max(25, Math.min(12000, z0 * k)); const wx = (mx - W / 2) / z0 + view.cx, wy = (my - H / 2) / z0 + view.cy; view.z = z1; view.cx = wx - (mx - W / 2) / z1; view.cy = wy - (my - H / 2) / z1; draw(); };
 const ptrs = new Map(); let moved = 0, pinch = 0;
 const pos = (e) => { const r = cv.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
 cv.addEventListener('pointerdown', (e) => { cv.setPointerCapture(e.pointerId); ptrs.set(e.pointerId, pos(e)); moved = 0; cv.classList.add('drag'); if (ptrs.size === 2) { const [a, b] = [...ptrs.values()]; pinch = Math.hypot(a[0] - b[0], a[1] - b[1]); } });
 cv.addEventListener('pointermove', (e) => { const p = pos(e);
   if (!ptrs.has(e.pointerId)) { const r = pick(p[0], p[1]); if (r !== hot) { hot = r; draw(); } showTip(r, p[0], p[1]); return; }
   const q = ptrs.get(e.pointerId); ptrs.set(e.pointerId, p);
-  if (ptrs.size === 1) { view.cx -= (p[0] - q[0]) / view.z; view.cy -= (p[1] - q[1]) / view.z; moved += Math.abs(p[0] - q[0]) + Math.abs(p[1] - q[1]); tip.hidden = true; draw(); }
+  if (ptrs.size === 1) { userView = true; view.cx -= (p[0] - q[0]) / view.z; view.cy -= (p[1] - q[1]) / view.z; moved += Math.abs(p[0] - q[0]) + Math.abs(p[1] - q[1]); tip.hidden = true; draw(); }
   else if (ptrs.size === 2) { const [a, b] = [...ptrs.values()]; const d = Math.hypot(a[0] - b[0], a[1] - b[1]); if (pinch) zoomAt((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, d / pinch); pinch = d; moved = 99; } });
 const up = (e) => { const p = pos(e); if (ptrs.has(e.pointerId) && moved < 6 && ptrs.size === 1) { const r = pick(p[0], p[1]); hot = r; showTip(r, p[0], p[1]); draw(); } ptrs.delete(e.pointerId); pinch = 0; if (!ptrs.size) cv.classList.remove('drag'); };
 cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
 cv.addEventListener('pointerleave', () => { if (!ptrs.size) { hot = null; tip.hidden = true; draw(); } });
 cv.addEventListener('wheel', (e) => { e.preventDefault(); const p = pos(e); zoomAt(p[0], p[1], Math.exp(-e.deltaY * (e.ctrlKey ? 0.01 : 0.0022))); }, { passive: false });
-cv.addEventListener('keydown', (e) => { const s = 60 / view.z; const k = e.key; if (k === '+' || k === '=') zoomAt(W / 2, H / 2, 1.4); else if (k === '-') zoomAt(W / 2, H / 2, 1 / 1.4); else if (k === 'ArrowLeft') view.cx -= s; else if (k === 'ArrowRight') view.cx += s; else if (k === 'ArrowUp') view.cy -= s; else if (k === 'ArrowDown') view.cy += s; else return; e.preventDefault(); draw(); });
-$('zin').onclick = () => zoomAt(W / 2, H / 2, 1.6); $('zout').onclick = () => zoomAt(W / 2, H / 2, 1 / 1.6); $('zfit').onclick = () => { fit(all); draw(); };
+cv.addEventListener('keydown', (e) => { const s = 60 / view.z; const k = e.key; if (k === '+' || k === '=') zoomAt(W / 2, H / 2, 1.4); else if (k === '-') zoomAt(W / 2, H / 2, 1 / 1.4); else if (k === 'ArrowLeft') view.cx -= s; else if (k === 'ArrowRight') view.cx += s; else if (k === 'ArrowUp') view.cy -= s; else if (k === 'ArrowDown') view.cy += s; else return; userView = true; e.preventDefault(); draw(); });
+$('zin').onclick = () => zoomAt(W / 2, H / 2, 1.6); $('zout').onclick = () => zoomAt(W / 2, H / 2, 1 / 1.6); $('zfit').onclick = () => { userView = false; fit(all); draw(); };
 
 // table: busiest named back roads
 function table() { const m = new Map(); const z = view.z, x0 = view.cx - W / 2 / z, x1 = view.cx + W / 2 / z, y0 = view.cy - H / 2 / z, y1 = view.cy + H / 2 / z;
@@ -301,7 +302,7 @@ function table() { const m = new Map(); const z = view.z, x0 = view.cx - W / 2 /
   const top = [...m.values()].sort((a, b) => b.n - a.n).slice(0, 14);
   if (!top.length) { $('rows').innerHTML = '<tr><td colspan="4"><small>No tanker back roads in this view. Zoom out or jump to a region.</small></td></tr>'; return; }
   $('rows').innerHTML = top.map((t, i) => `<tr tabindex="0" data-i="${i}"><td>${t.name}</td><td><small>${D.factories[t.f] ? D.factories[t.f].name : ''}</small></td><td class="n">${fmt(t.n)}</td><td class="n">${t.km < 10 ? t.km.toFixed(1) : Math.round(t.km)} km</td></tr>`).join('');
-  const go = (el) => { const t = top[+el.dataset.i]; if (!t) return; fit(t.b, 90); draw(); plate.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' }); };
+  const go = (el) => { const t = top[+el.dataset.i]; if (!t) return; userView = true; fit(t.b, 90); draw(); plate.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' }); };
   for (const tr of $('rows').children) { tr.onclick = () => go(tr); tr.onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(tr); } }; } }
 
 // controls
@@ -311,7 +312,7 @@ $('backonly').onchange = (e) => { st.back = e.target.checked; sync(); };
 $('showsheds').onchange = (e) => { st.sheds = e.target.checked; sync(); };
 $('lapsed').onchange = (e) => { st.lapsed = e.target.checked; sync(); };
 $('est').onchange = (e) => { st.est = e.target.checked; sync(); };
-for (const b of $('regions').querySelectorAll('button')) b.onclick = () => { const i = +b.dataset.r; const bx = [1e9, 1e9, -1e9, -1e9]; for (const s of sheds) if (s.r === i && s.st) { bx[0] = Math.min(bx[0], s.p[0]); bx[1] = Math.min(bx[1], s.p[1]); bx[2] = Math.max(bx[2], s.p[0]); bx[3] = Math.max(bx[3], s.p[1]); } if (bx[0] < 1e8) { fit(bx, 40); draw(); } };
+for (const b of $('regions').querySelectorAll('button')) b.onclick = () => { const i = +b.dataset.r; const bx = [1e9, 1e9, -1e9, -1e9]; for (const s of sheds) if (s.r === i && s.st) { bx[0] = Math.min(bx[0], s.p[0]); bx[1] = Math.min(bx[1], s.p[1]); bx[2] = Math.max(bx[2], s.p[0]); bx[3] = Math.max(bx[3], s.p[1]); } if (bx[0] < 1e8) { userView = true; fit(bx, 40); draw(); } };
 
 readCols(); $('loading').hidden = true; resize(); sync();
 new ResizeObserver(resize).observe(plate);
