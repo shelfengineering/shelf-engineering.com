@@ -45,6 +45,7 @@ We probed 679 Auckland businesses across 7 verticals against Gemini, OpenAI, Cla
 - Creature Collector (https://creature-collector.netlify.app): A Pokémon-inspired creature collector with all visuals AI-generated, built with Claude Fable 5
 - Battle Grid (https://battle-grid-original.netlify.app): Wave-survival auto-battler — zero code written by hand, iterated over a month
 - Battle Grid Rebuild (https://battle-grid-rebuild.netlify.app): The original scoped and rebuilt from scratch by Claude Opus via remote, loop-built development
+- NZ Tanker Roads (https://shelfengineering.com/tanker-roads/): An estimate of which New Zealand roads milk tankers use, modelled from regional council dairy shed records, milk factory locations and OpenStreetMap roads; routes are modelled, not observed
 - VoicedRPG (https://voicedrpg.shelfengineering.com): A voice-acted narrative RPG engine built across eight iterations — playable now, with v1–v7 kept live as an evolution showcase
 
 ## Values
