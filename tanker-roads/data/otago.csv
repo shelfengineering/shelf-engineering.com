@@ -1,0 +1,659 @@
+road,ref,near,near_km,region,type,surface,km,km_gravel,sheds,sheds_with_estimates,towards,lat,lon
+Mount Wallace Road,,Stirling,1,Otago,back road,part gravel,3.6,3,80,180,Fonterra Stirling,-46.2505,169.7817
+Glenavy Hilderthorpe Road,SH 1,Glenavy,2,Otago,state highway,sealed,7.3,0,103,157,Oceania Dairy Glenavy,-44.9361,171.0982
+Waitaki Bridge,SH 1,Glenavy,2,Otago,state highway,sealed,0.9,0,103,157,Oceania Dairy Glenavy,-44.9328,171.099
+Baker Street,,Stirling,1,Otago,local main road,sealed,1.6,0,46,101,Fonterra Stirling,-46.2527,169.7821
+Kaitangata Highway,,Balclutha,1,Otago,local main road,sealed,8.7,0,36,80,Fonterra Stirling,-46.2384,169.7526
+Hasborough Place,,Balclutha,1,Otago,local main road,sealed,0.7,0,36,80,Fonterra Stirling,-46.2371,169.7517
+Milton Highway,SH 1,Benhar,2,Otago,state highway,sealed,20.9,0,34,79,Fonterra Stirling,-46.2251,169.7706
+Stirling Road,,Stirling,2,Otago,local main road,sealed,1.6,0,34,79,Fonterra Stirling,-46.234,169.772
+Waikaka Valley Highway,SH 90,Gore,14,Otago,state highway,sealed,5.8,0,36,70,Mataura Valley Milk Gore,-46.0365,169.1057
+Seven Mile Road,,Glenavy,6,Otago,local main road,sealed,11.5,0,58,68,Oceania Dairy Glenavy,-44.9644,171.072
+Tapanui Waikoikoi Highway,SH 90,Tapanui,9,Otago,state highway,sealed,10.3,0,35,67,Mataura Valley Milk Gore,-46.0014,169.1739
+Hilderthorpe Pukeuri Road,SH 1,Glenavy,10,Otago,state highway,sealed,5.3,0,25,66,Oceania Dairy Glenavy,-44.9983,171.0544
+Pukeuri Oamaru Road,SH 1,Ōamaru,8,Otago,state highway,sealed,3.7,0,23,64,Oceania Dairy Glenavy,-45.0346,171.0253
+Thames Highway,SH 1,Ōamaru,4,Otago,state highway,sealed,3,0,23,61,Oceania Dairy Glenavy,-45.0668,170.9951
+State Highway 1,SH 1,Ōamaru,5,Otago,state highway,sealed,0.3,0,23,61,Oceania Dairy Glenavy,-45.0631,170.9986
+Duncan Road South,,Tapanui,2,Otago,back road,sealed,1.2,0,30,59,Mataura Valley Milk Gore,-45.9435,169.2412
+Duncan Road North,,Tapanui,1,Otago,back road,sealed,2.3,0,30,58,Mataura Valley Milk Gore,-45.9333,169.2496
+Station Road,,Tapanui,1,Otago,back road,sealed,1.6,0,30,58,Mataura Valley Milk Gore,-45.9408,169.2449
+Tapanui-Raes Junction Highway,SH 90,Tapanui,2,Otago,state highway,sealed,26.9,0,29,57,Mataura Valley Milk Gore,-45.9208,169.2638
+Union Street,SH 1,Milton,0,Otago,state highway,sealed,2.5,0,23,55,Fonterra Stirling,-46.1169,169.9638
+Clyde Street,SH 1,Balclutha,0,Otago,state highway,sealed,2.6,0,23,54,Fonterra Stirling,-46.2369,169.7417
+Balclutha Road Bridge,SH 1,Balclutha,1,Otago,state highway,sealed,0.2,0,23,54,Fonterra Stirling,-46.2346,169.7457
+Essex Street,SH 1,Balclutha,1,Otago,state highway,sealed,0,0,23,54,Fonterra Stirling,-46.2345,169.7457
+Waihola Highway,SH 1,Milton,5,Otago,state highway,sealed,13.2,0,22,52,Fonterra Stirling,-46.0821,170.003
+Georgetown Pukeuri Road,SH 83,Glenavy,15,Otago,state highway,sealed,9.9,0,42,51,Oceania Dairy Glenavy,-44.9635,170.9276
+Taieri Plains Highway,SH 1,Waihola,3,Otago,state highway,sealed,3.7,0,19,46,Fonterra Stirling,-46.001,170.1275
+Thames Street,SH 1,Ōamaru,1,Otago,state highway,sealed,1.8,0,13,46,Oceania Dairy Glenavy,-45.0891,170.9754
+Greenwich Street,SH 1,Waihola,0,Otago,state highway,sealed,0.8,0,19,46,Fonterra Stirling,-46.0202,170.0993
+Allanton - Waihola Road,SH 1,Waihola,7,Otago,state highway,sealed,5.3,0,19,45,Fonterra Stirling,-45.9761,170.1571
+Allanton-Waihola Road,SH 1,Waihola,4,Otago,state highway,sealed,2.6,0,19,45,Fonterra Stirling,-45.9932,170.1296
+Alma - Maheno Road,SH 1,Kakanui,6,Otago,state highway,sealed,7.7,0,12,41,Oceania Dairy Glenavy,-45.1216,170.8915
+Oamaru - Alma Road,SH 1,Ōamaru,5,Otago,state highway,sealed,3.4,0,12,41,Oceania Dairy Glenavy,-45.1146,170.9067
+Severn Street,SH 1,Ōamaru,0,Otago,state highway,sealed,1.2,0,12,41,Oceania Dairy Glenavy,-45.0978,170.9704
+Wansbeck Street,SH 1,Ōamaru,2,Otago,state highway,sealed,1.2,0,12,41,Oceania Dairy Glenavy,-45.1015,170.9488
+Main Road,SH 1,Maheno,0,Otago,state highway,sealed,1,0,9,35,Oceania Dairy Glenavy,-45.1649,170.8392
+Ettrick-Raes Junction Road,SH 8,Millers Flat,0,Otago,state highway,sealed,20.4,0,16,33,Mataura Valley Milk Gore,-45.6678,169.4109
+Waipahi Highway,SH 1,Gore,18,Otago,state highway,sealed,21.4,0,13,31,Mataura Valley Milk Gore,-46.1183,169.1724
+Roxburgh-Ettrick Road,SH 8,Ettrick,0,Otago,state highway,sealed,10,0,16,31,Mataura Valley Milk Gore,-45.6361,169.3662
+Maheno - Herbert Road,SH 1,Maheno,2,Otago,state highway,sealed,6.7,0,5,30,Oceania Dairy Glenavy,-45.1827,170.8288
+Fruitlands-Roxburgh Road,SH 8,Lake Roxburgh,0,Otago,state highway,sealed,25.5,0,15,29,Mataura Valley Milk Gore,-45.4816,169.3108
+Alexandra-Fruitlands Road,SH 8,Alexandra,6,Otago,state highway,sealed,11.3,0,15,29,Mataura Valley Milk Gore,-45.2933,169.3361
+Scotland Street,SH 8,Roxburgh,0,Otago,state highway,sealed,3.1,0,15,29,Mataura Valley Milk Gore,-45.5409,169.315
+Owaka Highway,,Balclutha,3,Otago,main road,sealed,28.9,0,13,28,Fonterra Stirling,-46.2623,169.7398
+Herbert - Hampden Road,SH 1,Herbert,5,Otago,state highway,sealed,10.1,0,4,28,Oceania Dairy Glenavy,-45.2704,170.8005
+Otepopo Street,SH 1,Herbert,0,Otago,state highway,sealed,1.3,0,4,28,Oceania Dairy Glenavy,-45.2265,170.782
+Duntroon Georgetown Road,SH 83,Duntroon,14,Otago,state highway,sealed,0.8,0,21,28,Oceania Dairy Glenavy,-44.911,170.844
+High Street,,Balclutha,1,Otago,main road,sealed,0.4,0,13,28,Fonterra Stirling,-46.2413,169.731
+Clinton Highway,SH 1,Balclutha,2,Otago,state highway,sealed,25.2,0,10,26,Fonterra Stirling,-46.2456,169.7127
+Clutha Valley Road,,Balclutha,2,Otago,main road,sealed,21.8,0,13,26,Fonterra Stirling,-46.2219,169.7292
+Barnego Road,,Balclutha,1,Otago,main road,sealed,1.8,0,13,26,Fonterra Stirling,-46.2342,169.7455
+London Street,SH 1,Hampden,1,Otago,state highway,sealed,1.3,0,3,26,Oceania Dairy Glenavy,-45.3168,170.8168
+Hampden - Palmerston Road,SH 1,Palmerston,1,Otago,state highway,sealed,22.6,0,3,25,Oceania Dairy Glenavy,-45.4802,170.7242
+Liverpool Street,SH 1,Hampden,0,Otago,state highway,sealed,0.7,0,3,25,Oceania Dairy Glenavy,-45.3299,170.8181
+Hampden Square,SH 1,Hampden,0,Otago,state highway,sealed,0.1,0,3,25,Oceania Dairy Glenavy,-45.3272,170.8179
+Allanton-Waihola Road,SH 1,Allanton,5,Otago,state highway,sealed,5.6,0,3,24,Fonterra Stirling,-45.9462,170.2113
+Henley-Berwick Road,,Waihola,7,Otago,main road,sealed,5.4,0,16,21,Fonterra Stirling,-45.9734,170.1534
+Morrisons - Kyeburn Road,SH 85,Ranfurly,26,Otago,state highway,sealed,27.1,0,2,20,Oceania Dairy Glenavy,-45.1932,170.4181
+Dunback - Morrisons Road,SH 85,Hampden,17,Otago,state highway,sealed,21.2,0,2,20,Oceania Dairy Glenavy,-45.3356,170.6085
+Kyeburn - Ranfurly Road,SH 85,Ranfurly,13,Otago,state highway,sealed,13.4,0,2,20,Oceania Dairy Glenavy,-45.1492,170.2623
+Palmerston - Dunback Road,SH 85,Palmerston,7,Otago,state highway,sealed,12.1,0,2,20,Oceania Dairy Glenavy,-45.4317,170.6648
+Tiverton Street,SH 85,Palmerston,1,Otago,state highway,sealed,0.5,0,2,20,Oceania Dairy Glenavy,-45.4797,170.7142
+Brough Street,,Palmerston,1,Otago,street,sealed,0.5,0,2,20,Oceania Dairy Glenavy,-45.4797,170.7146
+Dunback Road,SH 85,Palmerston,1,Otago,state highway,sealed,0.4,0,2,20,Oceania Dairy Glenavy,-45.4727,170.7096
+Stour Street,,Palmerston,1,Otago,street,sealed,0.1,0,2,20,Oceania Dairy Glenavy,-45.4806,170.7204
+Muir Street,,Palmerston,1,Otago,street,gravel,0.1,0.1,2,20,Oceania Dairy Glenavy,-45.4806,170.7204
+Horse Range Road,,Palmerston,1,Otago,local main road,sealed,0,0,2,20,Oceania Dairy Glenavy,-45.4809,170.722
+Manuherikia Road,SH 85,Alexandra,3,Otago,state highway,sealed,6.2,0,9,19,Mataura Valley Milk Gore,-45.2331,169.4211
+Tarbert Street,SH 85,Alexandra,1,Otago,state highway,sealed,1.3,0,9,19,Mataura Valley Milk Gore,-45.25,169.3967
+The Half Mile,SH 8,Alexandra,0,Otago,state highway,sealed,0.9,0,9,19,Mataura Valley Milk Gore,-45.2592,169.3899
+Alexandra Bridge,SH 8,Alexandra,0,Otago,state highway,sealed,0.2,0,9,19,Mataura Valley Milk Gore,-45.2592,169.39
+Kelman Street,SH 8,Alexandra,0,Otago,state highway,sealed,0.2,0,9,19,Mataura Valley Milk Gore,-45.2573,169.3915
+Dunorling Street,SH 8,Alexandra,0,Otago,state highway,sealed,0.2,0,9,19,Mataura Valley Milk Gore,-45.2558,169.3911
+Alexandra Roundabout,SH 8,Alexandra,0,Otago,state highway,sealed,0,0,9,19,Mataura Valley Milk Gore,-45.2552,169.3922
+Glenkenich Road,,Tapanui,13,Otago,local main road,sealed,8.3,0,9,18,Mataura Valley Milk Gore,-45.9419,169.0969
+Omakau - Chatto Creek Road,SH 85,Omakau,6,Otago,state highway,sealed,9.3,0,9,17,Mataura Valley Milk Gore,-45.1186,169.5291
+Chatto Creek - Springvale Road,SH 85,Alexandra,10,Otago,state highway,sealed,7.6,0,9,17,Mataura Valley Milk Gore,-45.1784,169.4619
+Miller Road,,Clinton,13,Otago,local main road,sealed,12.8,0,5,15,Mataura Valley Milk Gore,-46.108,169.2747
+Homestead Road,,Ōamaru,3,Otago,local main road,sealed,3.4,0,10,15,Oceania Dairy Glenavy,-45.0739,170.9452
+Redcastle Road,,Ōamaru,5,Otago,local main road,sealed,2.7,0,10,15,Oceania Dairy Glenavy,-45.058,170.9733
+Ardgowan Road,,Ōamaru,4,Otago,local main road,sealed,2.3,0,10,15,Oceania Dairy Glenavy,-45.0646,170.9671
+Allangrange Road,,Clinton,18,Otago,main road,sealed,1.7,0,9,15,Fonterra Stirling,-46.0934,169.5506
+Goff Road,SH 85,Ranfurly,2,Otago,state highway,sealed,1.3,0,2,15,Oceania Dairy Glenavy,-45.1175,170.1116
+Allangrange Road Bridge,,Clinton,17,Otago,main road,sealed,0.2,0,9,15,Fonterra Stirling,-46.1002,169.5315
+Punt Road,,Clinton,16,Otago,main road,sealed,0.1,0,9,15,Fonterra Stirling,-46.1012,169.5282
+Ranfurly - Patearoa Road,,Ranfurly,4,Otago,local main road,sealed,16.4,0,2,14,Oceania Dairy Glenavy,-45.1636,170.0991
+Weston - Ngapara Road,,Ōamaru,5,Otago,local main road,sealed,12.5,0,10,14,Oceania Dairy Glenavy,-45.0785,170.9088
+Centre Road,SH 86,Waihola,7,Otago,state highway,sealed,11.9,0,12,14,Fonterra Stirling,-45.9733,170.1536
+Greenvale Road,,Tapanui,9,Otago,local main road,sealed,6.9,0,6,14,Mataura Valley Milk Gore,-45.9117,169.1527
+Stuart Road,SH 85,Ranfurly,0,Otago,state highway,sealed,1.5,0,2,14,Oceania Dairy Glenavy,-45.1278,170.0949
+Northland Street,SH 85,Ranfurly,1,Otago,state highway,sealed,0.7,0,2,14,Oceania Dairy Glenavy,-45.1207,170.101
+Charles Street,,Ōamaru,4,Otago,local main road,sealed,0.7,0,10,14,Oceania Dairy Glenavy,-45.0794,170.9252
+Main Street,,Ōamaru,5,Otago,local main road,sealed,0.5,0,10,14,Oceania Dairy Glenavy,-45.0787,170.9181
+Knox Street,,Ranfurly,1,Otago,street,gravel,0.4,0.4,2,14,Oceania Dairy Glenavy,-45.1216,170.0954
+Allanton Road,,Allanton,1,Otago,main road,sealed,5.2,0,1,12,Fonterra Stirling,-45.9063,170.2578
+Clydevale Road,,Clinton,16,Otago,main road,sealed,17.2,0,9,11,Fonterra Stirling,-46.0992,169.5267
+Ardmore Road,,Tapanui,5,Otago,local main road,sealed,6.5,0,4,11,Mataura Valley Milk Gore,-45.9017,169.2279
+East Taieri-Allanton Road,SH 1,Allanton,2,Otago,state highway,sealed,4.4,0,1,11,Fonterra Stirling,-45.909,170.2901
+Cromwell-Clyde Road,SH 8,Clyde,2,Otago,state highway,sealed,19.7,0,6,10,Mataura Valley Milk Gore,-45.1734,169.3107
+McPherson Road,,Glenavy,3,Otago,back road,part gravel,12,9.6,8,10,Oceania Dairy Glenavy,-44.936,171.0742
+Ngapara - Georgetown Road,,Duntroon,13,Otago,local main road,sealed,9.5,0,10,10,Oceania Dairy Glenavy,-44.9179,170.8231
+Earnscleugh Road,,Clyde,0,Otago,local main road,sealed,7,0,6,10,Mataura Valley Milk Gore,-45.1904,169.3164
+Conroys Road,,Alexandra,5,Otago,local main road,sealed,5.2,0,6,10,Mataura Valley Milk Gore,-45.272,169.331
+Sunderland Street,,Clyde,0,Otago,main road,sealed,1.6,0,6,10,Mataura Valley Milk Gore,-45.1853,169.3145
+Bell Street,,Outram,0,Otago,main road,sealed,0.6,0,0,10,Fonterra Stirling,-45.8627,170.2322
+Matau Street,,Clyde,0,Otago,local main road,sealed,0.4,0,6,10,Mataura Valley Milk Gore,-45.1872,169.3165
+Hoylake Street,,Outram,0,Otago,main road,sealed,0.4,0,0,10,Fonterra Stirling,-45.8571,170.2287
+Horse Gully Road,,Ōamaru,12,Otago,local main road,sealed,3.2,0,8,9,Oceania Dairy Glenavy,-44.9966,170.9489
+Gibson Road,,Ōamaru,13,Otago,back road,part gravel,3.2,1.6,8,9,Oceania Dairy Glenavy,-44.9801,170.9574
+Airedale Road,,Ōamaru,11,Otago,local main road,sealed,2.5,0,8,9,Oceania Dairy Glenavy,-45.0048,170.9253
+Clyde Terrace,,Kaitangata,1,Otago,local main road,sealed,1.4,0,3,9,Fonterra Stirling,-46.2836,169.8319
+Oamaru Creek Road,,Ōamaru,12,Otago,local main road,sealed,0.9,0,8,9,Oceania Dairy Glenavy,-44.9961,170.9331
+Main Road,,Owaka,0,Otago,main road,sealed,0.5,0,4,9,Fonterra Stirling,-46.4506,169.6651
+Dunedin Southern Motorway,SH 1,Mosgiel,2,Otago,state highway,sealed,15.9,0,0,8,Fonterra Stirling,-45.894,170.3488
+Clarks Junction-Lee Stream Road,SH 87,Outram,12,Otago,state highway,sealed,12.1,0,0,8,Fonterra Stirling,-45.7922,170.1017
+Lee Stream - Outram Road,SH 87,Outram,5,Otago,state highway,sealed,11.6,0,0,8,Fonterra Stirling,-45.8323,170.1858
+Whitstone-Five Forks Road,,Ōamaru,10,Otago,local main road,sealed,9.8,0,5,8,Oceania Dairy Glenavy,-45.0615,170.8546
+Teaneraki Road,,Ōamaru,10,Otago,back road,gravel,3.1,3.1,8,8,Oceania Dairy Glenavy,-45.0205,170.8982
+Main South Road,SH 1,Mosgiel,2,Otago,state highway,sealed,2.9,0,0,8,Fonterra Stirling,-45.8967,170.3407
+Coalpit Road,,Ōamaru,11,Otago,back road,part gravel,2.9,1.4,8,8,Oceania Dairy Glenavy,-45.0193,170.8807
+Patearoa Road,,Ranfurly,16,Otago,local main road,sealed,0.9,0,1,8,Oceania Dairy Glenavy,-45.2705,170.0527
+Holyhead Street,SH 87,Outram,0,Otago,state highway,sealed,0.4,0,0,8,Fonterra Stirling,-45.8579,170.2258
+State Highway 87,SH 87,Outram,0,Otago,state highway,sealed,0.1,0,0,8,Fonterra Stirling,-45.8569,170.2251
+Danseys Pass Road,,Naseby,17,Otago,local main road,gravel,29.6,27.8,0,7,Oceania Dairy Glenavy,-44.9601,170.342
+Ida Valley - Omakau Road,,Omakau,2,Otago,main road,sealed,27.4,0,1,7,Mataura Valley Milk Gore,-45.1081,169.61
+Tarras-Cromwell Road,SH 8,Pisa Moorings,4,Otago,state highway,sealed,26.7,0,4,7,Mataura Valley Milk Gore,-44.9523,169.2824
+Manuka Gorge Highway,SH 8,Milton,3,Otago,state highway,sealed,22.1,0,1,7,Fonterra Stirling,-46.129,169.9221
+Sutton Clarks Junction Road,SH 87,Middlemarch,21,Otago,state highway,sealed,22,0,0,7,Fonterra Stirling,-45.6868,170.06
+Owaka Valley Road,,Owaka,0,Otago,local main road,part gravel,17.7,5.1,4,7,Fonterra Stirling,-46.4471,169.6574
+Kaka Point Road,,Stirling,6,Otago,local main road,sealed,13.2,0,7,7,Fonterra Stirling,-46.2974,169.7423
+Mount Stoker Road,,Middlemarch,7,Otago,back road,part gravel,9.6,6.9,0,7,Fonterra Stirling,-45.5514,170.1816
+Murrays Road,,Middlemarch,7,Otago,back road,gravel,3.4,3.4,0,7,Fonterra Stirling,-45.5654,170.1558
+Sutton-Mount Ross Road,,Middlemarch,8,Otago,back road,gravel,2.5,2.5,0,7,Fonterra Stirling,-45.5731,170.129
+Leask Street,SH 85,Omakau,2,Otago,state highway,sealed,1.9,0,5,7,Mataura Valley Milk Gore,-45.1064,169.5901
+Longford Road,,Middlemarch,6,Otago,back road,gravel,1.8,1.8,0,7,Fonterra Stirling,-45.5494,170.1632
+Ophir Bridge Road,,Omakau,2,Otago,local main road,sealed,1.4,0,1,7,Mataura Valley Milk Gore,-45.1098,169.5887
+Mornington Road,,Dunedin,4,Otago,state highway,sealed,1.3,0,0,7,Fonterra Stirling,-45.8963,170.4629
+Kent Street,SH 87,Middlemarch,6,Otago,state highway,sealed,0.8,0,0,7,Fonterra Stirling,-45.5633,170.1252
+Swindon Street,,Omakau,2,Otago,local main road,sealed,0.8,0,1,7,Mataura Valley Milk Gore,-45.1099,169.6044
+Saunders Street,,Owaka,0,Otago,local main road,sealed,0.3,0,4,7,Fonterra Stirling,-46.4502,169.6589
+Bypass Road,,Naseby,12,Otago,back road,gravel,0.3,0.3,0,7,Oceania Dairy Glenavy,-44.9873,170.2863
+SH 87,,Middlemarch,22,Otago,state highway,sealed,0,0,0,7,Fonterra Stirling,-45.6956,170.0513
+Luggate Tarras Road,SH 8A,Luggate,6,Otago,state highway,sealed,14.5,0,4,6,Mataura Valley Milk Gore,-44.7547,169.3464
+Hillend Road,,Benhar,5,Otago,local main road,sealed,14.4,0.6,4,6,Fonterra Stirling,-46.1867,169.7588
+Kane Road,,Luggate,4,Otago,local main road,sealed,9.4,0,4,6,Mataura Valley Milk Gore,-44.7164,169.2926
+Clutha River Road,,Clinton,17,Otago,main road,sealed,6.9,0,5,6,Fonterra Stirling,-46.0844,169.5106
+Racecourse Road,,Omakau,1,Otago,local main road,sealed,6.3,0,5,6,Mataura Valley Milk Gore,-45.089,169.6019
+Bells Lane,SH 8A,Luggate,12,Otago,state highway,sealed,4.2,0,4,6,Mataura Valley Milk Gore,-44.8259,169.3627
+Freezing Works Road,,Balclutha,6,Otago,local main road,sealed,3.8,0,1,6,Fonterra Stirling,-46.2739,169.6822
+Kakapuaka Road,,Balclutha,4,Otago,back road,sealed,3,0,1,6,Fonterra Stirling,-46.2612,169.7042
+Battersby Road,,Ōamaru,10,Otago,back road,gravel,2.2,2.2,6,6,Oceania Dairy Glenavy,-45.0326,170.8808
+Elgin Road,,Dunedin,3,Otago,local main road,sealed,1.1,0,0,6,Fonterra Stirling,-45.8902,170.4729
+Harvey Street,,Omakau,0,Otago,local main road,sealed,0.3,0,5,6,Mataura Valley Milk Gore,-45.0942,169.6019
+Palmerston-Waikouaiti Road,SH 1,Palmerston,6,Otago,state highway,sealed,11.3,0,1,5,Oceania Dairy Glenavy,-45.5344,170.7008
+Beach Road,,Ōamaru,2,Otago,local main road,sealed,7.8,0,1,5,Oceania Dairy Glenavy,-45.1149,170.9608
+Wangaloa Road,,Kaitangata,2,Otago,local main road,part gravel,6,3.7,2,5,Fonterra Stirling,-46.2813,169.8678
+Tilverstowe Road,,Duntroon,11,Otago,local main road,unknown,5.5,0,5,5,Oceania Dairy Glenavy,-44.9404,170.7581
+Gemmells Crossing Road,,Maheno,5,Otago,local main road,sealed,2.7,0,2,5,Oceania Dairy Glenavy,-45.1216,170.8314
+Waitepeka Road,,Balclutha,8,Otago,back road,part gravel,2.3,0.5,0,5,Fonterra Stirling,-46.2835,169.6674
+Ronaldsay Street,SH 1,Palmerston,1,Otago,state highway,sealed,2.1,0,1,5,Oceania Dairy Glenavy,-45.4911,170.7042
+Woolshed Road,,Maheno,5,Otago,back road,sealed,1.8,0,2,5,Oceania Dairy Glenavy,-45.1307,170.8633
+George Street,,Dunedin,1,Otago,main road,sealed,1.1,0,0,5,Fonterra Stirling,-45.8657,170.5083
+Wharfe Street,,Ōamaru,0,Otago,local main road,sealed,1,0,1,5,Oceania Dairy Glenavy,-45.1015,170.9672
+Eddystone Street,,Kaitangata,0,Otago,local main road,sealed,1,0,2,5,Fonterra Stirling,-46.2802,169.8485
+Maori Road,,Dunedin,1,Otago,local main road,sealed,0.8,0,0,5,Fonterra Stirling,-45.8772,170.4879
+Cargill Street,,Dunedin,0,Otago,local main road,sealed,0.7,0,0,5,Fonterra Stirling,-45.8701,170.5039
+Great King Street,SH 1,Dunedin,2,Otago,state highway,sealed,0.7,0,0,5,Fonterra Stirling,-45.8574,170.5147
+Round Hill Road,,Maheno,4,Otago,local main road,sealed,0.7,0,2,5,Oceania Dairy Glenavy,-45.1305,170.846
+Arthur Street,,Dunedin,1,Otago,local main road,sealed,0.5,0,0,5,Fonterra Stirling,-45.8735,170.4949
+Hawthorn Avenue,,Dunedin,2,Otago,local main road,sealed,0.5,0,0,5,Fonterra Stirling,-45.8802,170.4786
+London Street,,Dunedin,1,Otago,local main road,sealed,0.2,0,0,5,Fonterra Stirling,-45.8683,170.5058
+Filleul Street,,Dunedin,1,Otago,local main road,sealed,0.2,0,0,5,Fonterra Stirling,-45.8694,170.5046
+Mailer Street,,Dunedin,2,Otago,local main road,sealed,0.2,0,0,5,Fonterra Stirling,-45.881,170.4784
+Branksea Street,,Kaitangata,0,Otago,local main road,sealed,0.2,0,2,5,Fonterra Stirling,-46.2808,169.8516
+Jubilee Street,,Dunedin,2,Otago,street,sealed,0.1,0,0,5,Fonterra Stirling,-45.881,170.4784
+Itchen Street,,Ōamaru,0,Otago,local main road,sealed,0.1,0,1,5,Oceania Dairy Glenavy,-45.1021,170.9686
+Howe Street,,Dunedin,2,Otago,local main road,sealed,0.1,0,0,5,Fonterra Stirling,-45.8588,170.5128
+Dunedin-Waitati Road,SH 1,Dunedin,3,Otago,state highway,sealed,14.5,0,0,4,Fonterra Stirling,-45.8511,170.5087
+Kakanui Valley Road,,Maheno,1,Otago,local main road,sealed,12.9,0,3,4,Oceania Dairy Glenavy,-45.159,170.8308
+Puketoi Road,,Ranfurly,17,Otago,back road,gravel,10.2,10.2,1,4,Oceania Dairy Glenavy,-45.2705,170.0123
+Waipiata Kyeburn Road,,Ranfurly,12,Otago,local main road,gravel,9.6,9.6,0,4,Oceania Dairy Glenavy,-45.158,170.2467
+Tuapeka Mouth Road,,Clinton,19,Otago,local main road,sealed,8.7,0,2,4,Fonterra Stirling,-46.0784,169.5424
+Pomahaka Road,,Tapanui,4,Otago,local main road,sealed,8.5,0,2,4,Mataura Valley Milk Gore,-45.9741,169.2334
+Ridge Road,,Ōamaru,15,Otago,back road,gravel,7.9,7.4,4,4,Oceania Dairy Glenavy,-44.9665,170.913
+Burnside Road,,Ōamaru,11,Otago,back road,gravel,7,7,4,4,Oceania Dairy Glenavy,-45.0465,170.852
+Wairuna Settlement Road,,Clinton,12,Otago,back road,gravel,6.8,6.8,2,4,Mataura Valley Milk Gore,-46.0967,169.3328
+Paerau Road,,Ranfurly,17,Otago,local main road,sealed,6.5,0,0,4,Oceania Dairy Glenavy,-45.2752,170.0362
+Paradise Flat Road,,Tapanui,6,Otago,back road,gravel,6.3,6.3,1,4,Mataura Valley Milk Gore,-45.8937,169.219
+Riverbank Road,,Stirling,1,Otago,back road,part gravel,6,4.4,3,4,Fonterra Stirling,-46.2544,169.7841
+Steward Road,,Glenavy,9,Otago,back road,gravel,5.9,5.9,3,4,Oceania Dairy Glenavy,-44.9973,171.0722
+Young Road,,Gore,17,Otago,local main road,sealed,5,0,2,4,Mataura Valley Milk Gore,-46.1164,169.16
+White Flat Road,,Balclutha,8,Otago,back road,gravel,4,4,0,4,Fonterra Stirling,-46.2855,169.6641
+Pannetts Road,,Clinton,20,Otago,back road,sealed,3.8,0,4,4,Fonterra Stirling,-46.0397,169.4941
+Waikouaiti-Waitati Road,SH 1,Waikouaiti,2,Otago,state highway,sealed,3.4,0,1,4,Oceania Dairy Glenavy,-45.6069,170.65
+Black Bridge Road,,Clinton,9,Otago,back road,sealed,3.2,0.1,2,4,Fonterra Stirling,-46.1936,169.4929
+Riverside Road,,Kaitangata,1,Otago,back road,sealed,2.4,0,1,4,Fonterra Stirling,-46.2859,169.8288
+Gardiners Road,,Kakanui,3,Otago,local main road,sealed,2.3,0,1,4,Oceania Dairy Glenavy,-45.1561,170.9184
+Robertson Road,,Glenavy,7,Otago,local main road,part gravel,2.1,1.2,4,4,Oceania Dairy Glenavy,-44.9738,171.0723
+Main Road,SH 1,Waikouaiti,0,Otago,state highway,sealed,1.8,0,1,4,Oceania Dairy Glenavy,-45.5961,170.6681
+Wellington Street,,Ōamaru,10,Otago,local main road,sealed,1.6,0,4,4,Oceania Dairy Glenavy,-45.0437,170.8638
+Dunlop Road,,Clinton,16,Otago,back road,part gravel,1.1,0.6,0,4,Fonterra Stirling,-46.1029,169.5278
+Hilderthorpe Road,,Glenavy,9,Otago,back road,sealed,1.1,0,3,4,Oceania Dairy Glenavy,-44.9924,171.0722
+Pine Hill Road,SH 1,Dunedin,2,Otago,state highway,sealed,0.8,0,0,4,Fonterra Stirling,-45.8551,170.5161
+Dunedin-Waitati Highway,SH 1,Waitati,5,Otago,state highway,sealed,0.6,0,0,4,Fonterra Stirling,-45.7877,170.5503
+Arrow Street,,Naseby,0,Otago,street,sealed,0.3,0,0,4,Oceania Dairy Glenavy,-45.0266,170.1461
+Oughter Street,,Naseby,0,Otago,local main road,sealed,0.2,0,0,4,Oceania Dairy Glenavy,-45.0271,170.1473
+Maniototo Road,,Ranfurly,16,Otago,back road,part gravel,0.2,0.2,1,4,Oceania Dairy Glenavy,-45.2721,170.0435
+Crook Street,,Maheno,0,Otago,local main road,sealed,0.1,0,3,4,Oceania Dairy Glenavy,-45.1659,170.8362
+Bridge Road,,Maheno,0,Otago,local main road,sealed,0.1,0,3,4,Oceania Dairy Glenavy,-45.1656,170.8365
+Waianakarua Road,,Kakanui,1,Otago,local main road,sealed,11.4,0,1,3,Oceania Dairy Glenavy,-45.1809,170.8933
+Summer Hill Road,,Kaitangata,2,Otago,back road,gravel,10.2,9.5,2,3,Fonterra Stirling,-46.2983,169.834
+Lawrence Waitahuna Highway,SH 8,Lawrence,9,Otago,state highway,sealed,9.8,0,0,3,Fonterra Stirling,-45.9843,169.7549
+Waikouaiti-Waitati Road,SH 1,Waitati,2,Otago,state highway,sealed,7.4,0,0,3,Fonterra Stirling,-45.7299,170.5694
+Coast Road,,Kaitangata,6,Otago,local main road,gravel,6.3,6.3,0,3,Fonterra Stirling,-46.2803,169.9274
+Jardine Road,,Glenavy,14,Otago,back road,part gravel,5.9,2.5,3,3,Oceania Dairy Glenavy,-44.9429,170.9266
+Edievale Road,,Millers Flat,15,Otago,local main road,sealed,5.3,0,1,3,Mataura Valley Milk Gore,-45.7962,169.3602
+Adams Flat Road,,Milton,5,Otago,back road,gravel,4.9,4.9,3,3,Fonterra Stirling,-46.1341,169.8969
+Park Hill Road,,Tapanui,9,Otago,back road,sealed,4.3,0,2,3,Mataura Valley Milk Gore,-45.8669,169.2078
+Waipahi Station Road,,Clinton,14,Otago,back road,gravel,4.3,3.9,2,3,Mataura Valley Milk Gore,-46.1115,169.243
+Tokarahi - Ngapara Road,,Duntroon,9,Otago,local main road,sealed,4.3,0,3,3,Oceania Dairy Glenavy,-44.9368,170.691
+Mill Road,,Tapanui,5,Otago,back road,sealed,4.2,0,3,3,Mataura Valley Milk Gore,-45.9018,169.2769
+Black Gully Road West,,Tapanui,8,Otago,local main road,sealed,3.8,0,3,3,Mataura Valley Milk Gore,-45.8801,169.3124
+Ōtōkia Road West,,Allanton,7,Otago,back road,sealed,3.6,0,3,3,Fonterra Stirling,-45.9454,170.1893
+Corrigall Road,,Omakau,4,Otago,back road,gravel,3.6,3.6,3,3,Mataura Valley Milk Gore,-45.1093,169.5575
+Prydes Gully Road,,Duntroon,9,Otago,local main road,part gravel,2.8,1.9,3,3,Oceania Dairy Glenavy,-44.9352,170.6826
+Hislop Road,,Stirling,1,Otago,back road,part gravel,2.7,0.7,2,3,Fonterra Stirling,-46.2547,169.781
+Benny Road,,Tapanui,17,Otago,back road,gravel,2.3,2.3,3,3,Fonterra Stirling,-46.0191,169.4499
+Roxburgh Street,,Tapanui,11,Otago,local main road,sealed,2,0,1,3,Mataura Valley Milk Gore,-45.8396,169.2733
+Chester Hill Road,,Balclutha,11,Otago,back road,gravel,1.7,1.7,0,3,Fonterra Stirling,-46.2975,169.6256
+Alexander Road,,Milton,4,Otago,back road,gravel,1.4,1.4,1,3,Fonterra Stirling,-46.1232,169.9093
+Popotunoa School Road,,Clinton,12,Otago,back road,gravel,1.4,1.4,0,3,Mataura Valley Milk Gore,-46.0951,169.3827
+McLeod Road,,Allanton,5,Otago,back road,sealed,1.3,0,2,3,Fonterra Stirling,-45.9133,170.2044
+Telegraph Road,,Kaitangata,4,Otago,back road,gravel,1.2,1.2,1,3,Fonterra Stirling,-46.3069,169.8107
+Old Manse Road,,Clinton,1,Otago,back road,part gravel,1,0.9,0,3,Mataura Valley Milk Gore,-46.2016,169.3655
+Miller Road,SH 86,Allanton,4,Otago,state highway,sealed,0.8,0,2,3,Fonterra Stirling,-45.9167,170.2097
+High Street,,Kakanui,0,Otago,local main road,sealed,0.4,0,1,3,Oceania Dairy Glenavy,-45.1812,170.9007
+Kakanui Road,,Kakanui,1,Otago,local main road,sealed,0.4,0,1,3,Oceania Dairy Glenavy,-45.1811,170.8957
+Water Street,,Kaitangata,1,Otago,street,part gravel,0.4,0.2,0,3,Fonterra Stirling,-46.2885,169.8444
+Grant Street,SH 1,Waitati,0,Otago,state highway,sealed,0.2,0,0,3,Fonterra Stirling,-45.7474,170.5683
+Luggate Cromwell Road,SH 6,Luggate,7,Otago,state highway,sealed,38.3,0,1,2,Mataura Valley Milk Gore,-44.7921,169.336
+Papatowai Highway,,Owaka,4,Otago,main road,sealed,22.4,0,0,2,Fonterra Stirling,-46.4765,169.6315
+Glenledi Road,,Milton,10,Otago,back road,part gravel,10.9,3.2,0,2,Fonterra Stirling,-46.1749,170.06
+Coast Road,,Karitāne,2,Otago,main road,sealed,10.2,0,0,2,Oceania Dairy Glenavy,-45.6199,170.6438
+Wānaka Luggate Highway,SH 6,Wānaka,3,Otago,state highway,sealed,9.8,0,1,2,Mataura Valley Milk Gore,-44.6971,169.1746
+Teviot Road,,Millers Flat,0,Otago,local main road,sealed,7.9,0,0,2,Mataura Valley Milk Gore,-45.6614,169.4101
+West Otago Road,,Tapanui,17,Otago,local main road,sealed,7.9,0,1,2,Mataura Valley Milk Gore,-46.0912,169.2101
+Beaumont Highway,SH 8,Lawrence,1,Otago,state highway,sealed,6.7,0,0,2,Fonterra Stirling,-45.9142,169.6776
+Taumata Road,,Clinton,10,Otago,back road,gravel,6.6,6.6,1,2,Fonterra Stirling,-46.1532,169.4838
+Clifton Road,,Clinton,14,Otago,back road,part gravel,6.1,2.5,2,2,Fonterra Stirling,-46.2038,169.5529
+Dunrobin Road,,Maheno,16,Otago,back road,sealed,6,0,0,2,Oceania Dairy Glenavy,-45.0329,170.7493
+Beaumont Highway,SH 8,Millers Flat,15,Otago,state highway,sealed,5.9,0,1,2,Mataura Valley Milk Gore,-45.7934,169.4802
+Pomahaka Downs Road,,Clinton,13,Otago,back road,gravel,5.8,5.8,0,2,Mataura Valley Milk Gore,-46.0854,169.3836
+Koi Flat Road,,Tapanui,11,Otago,back road,gravel,5.7,5.7,0,2,Mataura Valley Milk Gore,-46.0065,169.1532
+Ranfurly - Naseby Road,,Naseby,2,Otago,main road,sealed,5.5,0,0,2,Oceania Dairy Glenavy,-45.0365,170.1228
+Kauru Hill Road,,Maheno,5,Otago,back road,sealed,5.5,0,0,2,Oceania Dairy Glenavy,-45.1224,170.81
+Patearoa Road,,Ranfurly,10,Otago,local main road,part gravel,5.3,1.1,0,2,Oceania Dairy Glenavy,-45.2105,170.1452
+Gray Road,,Glenavy,10,Otago,back road,gravel,4.9,4.9,2,2,Oceania Dairy Glenavy,-44.9646,170.9984
+Lower Gimmerburn Road,,Ranfurly,5,Otago,back road,gravel,4.8,4.8,0,2,Oceania Dairy Glenavy,-45.1764,170.0859
+Boundary Creek Road,,Ōamaru,7,Otago,back road,gravel,4.8,4.8,0,2,Oceania Dairy Glenavy,-45.0427,171.0082
+Old Coach Road,SH 93,Clinton,2,Otago,state highway,sealed,4.7,0,0,2,Mataura Valley Milk Gore,-46.2154,169.3566
+Island Stream Road,,Maheno,1,Otago,back road,sealed,4.6,0,1,2,Oceania Dairy Glenavy,-45.1628,170.8228
+Jacks Hill Road,,Balclutha,11,Otago,back road,gravel,4.4,4.4,0,2,Fonterra Stirling,-46.2455,169.595
+Oyster Creek Road,,Tapanui,8,Otago,back road,gravel,4.3,4.3,2,2,Mataura Valley Milk Gore,-45.9982,169.1981
+Mount Mistake Road,,Clinton,10,Otago,back road,gravel,4.2,4.2,0,2,Mataura Valley Milk Gore,-46.1153,169.3523
+MacFarlane Road,,Clinton,13,Otago,back road,gravel,4.1,4.1,2,2,Mataura Valley Milk Gore,-46.0915,169.4257
+Storer Road,,Stirling,2,Otago,back road,gravel,4,4,1,2,Fonterra Stirling,-46.2471,169.8107
+Centre Road,,Kaitangata,5,Otago,back road,gravel,3.8,3.8,0,2,Fonterra Stirling,-46.3197,169.8236
+Papakaio Road,,Glenavy,10,Otago,back road,part gravel,3.8,2.7,1,2,Oceania Dairy Glenavy,-44.9319,170.9777
+Wilson Road,,Ranfurly,11,Otago,back road,gravel,3.8,3.8,0,2,Oceania Dairy Glenavy,-45.209,170.0147
+Manning Road,,Balclutha,12,Otago,back road,gravel,3.8,3.8,0,2,Fonterra Stirling,-46.3098,169.616
+Gimmerburn - Waipiata Road,,Ranfurly,5,Otago,local main road,part gravel,3.7,1.1,0,2,Oceania Dairy Glenavy,-45.1739,170.0945
+Bray Road,,Middlemarch,17,Otago,back road,gravel,3.7,3.7,0,2,Fonterra Stirling,-45.6094,170.2779
+Lambourne Road,,Clinton,16,Otago,back road,gravel,3.6,3.6,0,2,Fonterra Stirling,-46.107,169.5288
+Cormacks Kia Ora Road,,Ōamaru,8,Otago,back road,sealed,3.5,0,1,2,Oceania Dairy Glenavy,-45.0814,170.8737
+Clement Road,,Clinton,16,Otago,back road,gravel,3.3,3.3,1,2,Mataura Valley Milk Gore,-46.1804,169.1704
+Port Molyneux Road,,Kākā Point,5,Otago,back road,gravel,3.3,3.3,1,2,Fonterra Stirling,-46.3533,169.7418
+Maungatua Road,,Waihola,9,Otago,local main road,sealed,3.1,0,0,2,Fonterra Stirling,-45.9442,170.1057
+Riverside Road,,Allanton,2,Otago,back road,gravel,3,3,1,2,Fonterra Stirling,-45.9084,170.2918
+Kempthorne Road,,Tapanui,12,Otago,local main road,sealed,3,0,0,2,Mataura Valley Milk Gore,-45.8337,169.2725
+Windsor Road,,Ōamaru,17,Otago,local main road,sealed,2.9,0,2,2,Oceania Dairy Glenavy,-45.0027,170.8035
+Webb Road,,Clinton,18,Otago,back road,gravel,2.8,2.8,0,2,Mataura Valley Milk Gore,-46.1253,169.1739
+Irishmans Road,,Milton,12,Otago,back road,gravel,2.7,2.7,0,2,Fonterra Stirling,-46.1844,170.081
+Channel Road,,Naseby,1,Otago,back road,part gravel,2.6,1.8,0,2,Oceania Dairy Glenavy,-45.0362,170.143
+Kuriwao Siding Road,,Clinton,6,Otago,back road,gravel,2.6,2.6,2,2,Fonterra Stirling,-46.1977,169.4484
+Puketoi Runs Road,,Ranfurly,21,Otago,back road,gravel,2.6,2.6,1,2,Oceania Dairy Glenavy,-45.2638,169.9139
+McLeod Road,,Ōamaru,14,Otago,back road,gravel,2.4,2.4,2,2,Oceania Dairy Glenavy,-44.9815,170.8984
+Mathesons Corner Road,,Tapanui,13,Otago,local main road,sealed,2.4,0,2,2,Mataura Valley Milk Gore,-45.8372,169.327
+Ballantyne Road,,Clinton,13,Otago,back road,gravel,2.4,2.4,1,2,Fonterra Stirling,-46.098,169.4583
+Albert Town - Lake Hāwea Road,SH 6,Wānaka,4,Otago,state highway,sealed,2.3,0,1,2,Mataura Valley Milk Gore,-44.6865,169.1818
+O'Neill Road,,Ōamaru,15,Otago,back road,gravel,2.3,2.3,2,2,Oceania Dairy Glenavy,-45.0295,170.8012
+Sandy Knowes Road,,Tapanui,14,Otago,back road,gravel,2.3,2.3,1,2,Mataura Valley Milk Gore,-45.9165,169.0853
+State Highway 8B,SH 8B,Cromwell,0,Otago,state highway,sealed,2.2,0,1,2,Mataura Valley Milk Gore,-45.0349,169.1942
+Moore Road,,Balclutha,9,Otago,back road,gravel,2.1,2.1,0,2,Fonterra Stirling,-46.1763,169.6697
+Loan Metal Road,,Outram,4,Otago,back road,sealed,2,0,1,2,Fonterra Stirling,-45.8977,170.2135
+Marshall Road West,,Waihola,9,Otago,back road,sealed,2,0,1,2,Fonterra Stirling,-45.9639,170.1657
+Merton Station Road,,Karitāne,1,Otago,back road,gravel,2,2,0,2,Oceania Dairy Glenavy,-45.6283,170.6438
+Auripo Road,,Omakau,8,Otago,back road,gravel,2,2,0,2,Mataura Valley Milk Gore,-45.1372,169.6872
+Waipahi Station Road,,Clinton,14,Otago,back road,gravel,1.9,1.9,1,2,Mataura Valley Milk Gore,-46.1844,169.1986
+Island Cliff - Duntroon Road,,Duntroon,7,Otago,local main road,sealed,1.6,0,2,2,Oceania Dairy Glenavy,-44.9207,170.6804
+Lee Canal Road,,Allanton,8,Otago,back road,gravel,1.6,1.6,2,2,Fonterra Stirling,-45.9191,170.162
+King Road,,Duntroon,16,Otago,back road,gravel,1.6,1.6,1,2,Oceania Dairy Glenavy,-44.9138,170.8659
+Ferry Road,,Glenavy,8,Otago,back road,sealed,1.6,0,2,2,Oceania Dairy Glenavy,-44.9646,171.0231
+Edgars Road,,Tapanui,4,Otago,local main road,sealed,1.6,0,1,2,Mataura Valley Milk Gore,-45.979,169.2471
+White Road,,Omakau,3,Otago,back road,gravel,1.5,1.5,2,2,Mataura Valley Milk Gore,-45.0821,169.5621
+Back Road,,Milton,2,Otago,back road,sealed,1.5,0,0,2,Fonterra Stirling,-46.1138,169.9906
+Springfield Road,,Milton,1,Otago,local main road,sealed,1.4,0,0,2,Fonterra Stirling,-46.1193,169.9691
+Heenan Road,,Outram,11,Otago,back road,gravel,1.3,1.3,0,2,Fonterra Stirling,-45.9211,170.1184
+Cherry Farm Road,,Clinton,7,Otago,back road,gravel,1.2,1.2,1,2,Mataura Valley Milk Gore,-46.1597,169.303
+Phosphate Road,,Waihola,6,Otago,back road,sealed,1.2,0,2,2,Fonterra Stirling,-46.053,170.0323
+Pounawea Road,,Owaka,1,Otago,local main road,sealed,1.1,0,0,2,Fonterra Stirling,-46.4553,169.669
+Munro Road,,Allanton,11,Otago,street,gravel,1.1,1.1,0,2,Fonterra Stirling,-45.9282,170.1295
+Maniototo Road,,Ranfurly,10,Otago,back road,gravel,1.1,1.1,0,2,Oceania Dairy Glenavy,-45.201,170.0283
+Granton Road,,Outram,3,Otago,back road,sealed,1,0,1,2,Fonterra Stirling,-45.8862,170.2069
+Main Road,SH 6,Luggate,0,Otago,state highway,sealed,0.9,0,1,2,Mataura Valley Milk Gore,-44.7478,169.2687
+Lauder Road,,Omakau,5,Otago,back road,gravel,0.9,0.9,2,2,Mataura Valley Milk Gore,-45.0512,169.6029
+Mountfort Street,SH 87,Outram,1,Otago,state highway,sealed,0.8,0,0,2,Fonterra Stirling,-45.8522,170.2361
+Wairuna Siding Road,,Clinton,7,Otago,back road,gravel,0.8,0.8,1,2,Mataura Valley Milk Gore,-46.1596,169.3168
+Tokoiti Road,,Milton,2,Otago,street,sealed,0.8,0,1,2,Fonterra Stirling,-46.1305,169.9687
+Bull Creek Road,,Waihola,7,Otago,back road,sealed,0.7,0,2,2,Fonterra Stirling,-45.9697,170.1474
+Short Cut Road,,Kaitangata,5,Otago,street,gravel,0.7,0.7,2,2,Fonterra Stirling,-46.2862,169.9164
+Aitchison Road,,Duntroon,16,Otago,back road,gravel,0.7,0.7,1,2,Oceania Dairy Glenavy,-44.9129,170.8617
+Waikawa Road,,Owaka,0,Otago,main road,sealed,0.6,0,0,2,Fonterra Stirling,-46.4506,169.6594
+Whitehaven Street,SH 8,Lawrence,1,Otago,state highway,sealed,0.6,0,0,2,Fonterra Stirling,-45.9179,169.6892
+Willowview Road,,Maheno,1,Otago,back road,sealed,0.5,0,1,2,Oceania Dairy Glenavy,-45.1591,170.8262
+Harrington Place,SH 8,Lawrence,1,Otago,state highway,sealed,0.5,0,0,2,Fonterra Stirling,-45.9201,169.692
+Ross Place,SH 8,Lawrence,0,Otago,state highway,sealed,0.4,0,0,2,Fonterra Stirling,-45.9132,169.6891
+Royal Terrace,,Owaka,1,Otago,local main road,sealed,0.3,0,0,2,Fonterra Stirling,-46.4529,169.6653
+Deadmans Point Bridge,SH 8B,Cromwell,2,Otago,state highway,sealed,0.3,0,1,2,Mataura Valley Milk Gore,-45.0391,169.2228
+Mill Street,,Milton,1,Otago,street,sealed,0.3,0,1,2,Fonterra Stirling,-46.126,169.9581
+Sowerby Street,SH 8,Lawrence,1,Otago,state highway,sealed,0.3,0,0,2,Fonterra Stirling,-45.921,169.6978
+Uxbridge Road,,Duntroon,16,Otago,back road,gravel,0.3,0.3,1,2,Oceania Dairy Glenavy,-44.9129,170.8617
+Millers Flat Bridge Road,,Millers Flat,0,Otago,back road,sealed,0.3,0,0,2,Mataura Valley Milk Gore,-45.6631,169.4117
+Moore Street,,Milton,1,Otago,street,sealed,0.2,0,1,2,Fonterra Stirling,-46.1268,169.9628
+Pope Street,,Milton,1,Otago,street,sealed,0.2,0,1,2,Fonterra Stirling,-46.1255,169.9605
+Derwent Street,,Naseby,1,Otago,main road,sealed,0.2,0,0,2,Oceania Dairy Glenavy,-45.0301,170.1443
+Ramor Street,,Naseby,1,Otago,main road,sealed,0.1,0,0,2,Oceania Dairy Glenavy,-45.0306,170.143
+Black Gully Road,,Tapanui,8,Otago,local main road,sealed,0.1,0,2,2,Mataura Valley Milk Gore,-45.8783,169.3098
+Mount Iron Roundabout,SH 6,Wānaka,3,Otago,state highway,sealed,0,0,1,2,Mataura Valley Milk Gore,-44.6963,169.1712
+Cromwell Roundabout,SH 6,Cromwell,0,Otago,state highway,sealed,0,0,1,2,Mataura Valley Milk Gore,-45.0341,169.1926
+Barry Avenue Roundabout,SH 8B,Cromwell,0,Otago,state highway,sealed,0,0,1,2,Mataura Valley Milk Gore,-45.0351,169.1994
+Lindis Pass Tarras Road,SH 8,Luggate,19,Otago,state highway,sealed,43.3,0,1,1,Oceania Dairy Glenavy,-44.7321,169.5089
+Crawford Hills Road,,Omakau,13,Otago,local main road,gravel,15.5,15.5,0,1,Mataura Valley Milk Gore,-45.2099,169.5515
+Old Lake Road,,Clinton,6,Otago,back road,gravel,7.8,7.2,1,1,Fonterra Stirling,-46.1872,169.4484
+Ardgour Road,,Pisa Moorings,15,Otago,back road,sealed,7.5,0,0,1,Mataura Valley Milk Gore,-44.8893,169.3818
+Puerua Valley Road,,Owaka,13,Otago,back road,gravel,7.5,7.5,0,1,Fonterra Stirling,-46.3381,169.6274
+Lauder-Omakau Road,SH 85,Omakau,5,Otago,state highway,sealed,7.5,0,0,1,Mataura Valley Milk Gore,-45.0766,169.6587
+Wilden School Road,,Millers Flat,14,Otago,local main road,sealed,7.4,0,0,1,Mataura Valley Milk Gore,-45.7668,169.298
+Dunrobin Road,,Tapanui,15,Otago,local main road,sealed,7.3,0,1,1,Mataura Valley Milk Gore,-45.8134,169.3003
+Hunt Road,,Owaka,7,Otago,back road,gravel,6.8,6.8,0,1,Fonterra Stirling,-46.3995,169.6157
+Dodds Road,,Clinton,12,Otago,back road,gravel,6.5,6.5,1,1,Mataura Valley Milk Gore,-46.2415,169.2327
+Waiwera Gorge Road,,Clinton,7,Otago,back road,gravel,6.1,6.1,0,1,Fonterra Stirling,-46.2199,169.4625
+Te Houka Road,,Balclutha,4,Otago,back road,sealed,5.9,0,0,1,Fonterra Stirling,-46.2365,169.6889
+Skinner Road,,Lawrence,17,Otago,local main road,part gravel,5.8,3.6,0,1,Fonterra Stirling,-46.0204,169.5309
+George King Memorial Drive,,Outram,1,Otago,back road,sealed,5.6,0,0,1,Fonterra Stirling,-45.85,170.2377
+Gorge Road,,Tapanui,13,Otago,back road,part gravel,5.6,1.9,0,1,Mataura Valley Milk Gore,-45.8477,169.3565
+Tussocky Road,,Duntroon,15,Otago,back road,gravel,5.3,5.3,1,1,Oceania Dairy Glenavy,-44.9479,170.8154
+Gladfield Road,,Mosgiel,4,Otago,back road,part gravel,5,2.9,0,1,Fonterra Stirling,-45.8863,170.3042
+Bush Gully Road,,Milton,5,Otago,street,gravel,4.7,4.7,0,1,Fonterra Stirling,-46.1512,170.0011
+Galloway Road,,Alexandra,4,Otago,local main road,sealed,4.6,0,0,1,Mataura Valley Milk Gore,-45.2291,169.4268
+Paradise Gully Road,,Duntroon,13,Otago,back road,gravel,4.2,4.2,1,1,Oceania Dairy Glenavy,-44.9669,170.7399
+Glenn Settlement Road,,Duntroon,16,Otago,back road,gravel,4.2,4.2,1,1,Oceania Dairy Glenavy,-44.9297,170.8525
+Dalvey Road,,Tapanui,4,Otago,local main road,sealed,4.2,0,1,1,Mataura Valley Milk Gore,-45.9742,169.2612
+Wharetoa Road,,Clinton,15,Otago,back road,gravel,4.1,4.1,1,1,Fonterra Stirling,-46.091,169.485
+Hunt Road,,Lawrence,7,Otago,back road,part gravel,4.1,3.1,0,1,Fonterra Stirling,-45.8805,169.6144
+Agnew Road,,Omakau,22,Otago,back road,gravel,4,4,0,1,Mataura Valley Milk Gore,-45.0229,169.8635
+Blackburn Road,,Benhar,14,Otago,back road,gravel,4,4,1,1,Fonterra Stirling,-46.1067,169.7166
+Slopedown Road,,Clinton,14,Otago,back road,gravel,4,4,1,1,Mataura Valley Milk Gore,-46.2781,169.2318
+Gray Road,,Benhar,11,Otago,back road,gravel,3.8,3.8,0,1,Fonterra Stirling,-46.1229,169.7967
+Waipiata Naseby Road,,Ranfurly,4,Otago,back road,gravel,3.8,3.8,0,1,Oceania Dairy Glenavy,-45.1462,170.149
+Chestermains Road,,Omakau,2,Otago,back road,gravel,3.7,3.7,1,1,Mataura Valley Milk Gore,-45.0761,169.5837
+Seddon Hill Road,,Tapanui,4,Otago,back road,sealed,3.7,0,1,1,Mataura Valley Milk Gore,-45.9352,169.2125
+George King Memorial Drive,,Outram,14,Otago,back road,sealed,3.6,0,0,1,Fonterra Stirling,-45.7689,170.1059
+Koau Road,,Stirling,5,Otago,back road,gravel,3.6,3.6,0,1,Fonterra Stirling,-46.2882,169.7555
+Crichton Road,,Milton,7,Otago,back road,gravel,3.6,3.6,1,1,Fonterra Stirling,-46.1296,169.8703
+Cross Road,,Benhar,8,Otago,back road,gravel,3.6,3.6,0,1,Fonterra Stirling,-46.1539,169.815
+Lake Hāwea - Albert Town Road,SH 6,Wānaka,5,Otago,state highway,sealed,3.5,0,0,1,Mataura Valley Milk Gore,-44.6791,169.1912
+Burnetts Hill Road,,Tapanui,15,Otago,back road,gravel,3.5,3.4,1,1,Mataura Valley Milk Gore,-46.0391,169.1241
+Golden Road,,Clyde,7,Otago,back road,sealed,3.5,0,0,1,Mataura Valley Milk Gore,-45.174,169.4036
+Cheetwood Road,,Balclutha,9,Otago,back road,gravel,3.5,3.5,0,1,Fonterra Stirling,-46.3113,169.7009
+Beggs Track,,Balclutha,10,Otago,back road,gravel,3.5,3.5,0,1,Fonterra Stirling,-46.152,169.7162
+Moneymore Road,,Milton,7,Otago,back road,gravel,3.5,3.3,0,1,Fonterra Stirling,-46.1482,169.8845
+Bluff Hill Road,,Herbert,5,Otago,back road,gravel,3.4,3.4,1,1,Oceania Dairy Glenavy,-45.2667,170.8209
+Captains Bridge Road,,Tapanui,7,Otago,back road,gravel,3.3,3.3,0,1,Mataura Valley Milk Gore,-45.9766,169.1876
+Bobbing Creek Road,,Duntroon,13,Otago,back road,gravel,3.3,3.3,1,1,Oceania Dairy Glenavy,-44.9491,170.7788
+Kaik Road,,Glenavy,3,Otago,back road,gravel,3.2,3.2,1,1,Oceania Dairy Glenavy,-44.9463,171.1102
+Three Brothers Road,,Ettrick,4,Otago,back road,gravel,3.1,3.1,0,1,Mataura Valley Milk Gore,-45.5947,169.3743
+Happy Valley Road,,Kakanui,2,Otago,back road,sealed,3,0,1,1,Oceania Dairy Glenavy,-45.1872,170.8775
+Camp Hill Road,,Lake Hāwea,5,Otago,local main road,sealed,3,0,1,1,Mataura Valley Milk Gore,-44.6515,169.2886
+Pomahaka River Road,,Clinton,11,Otago,back road,part gravel,3,2.5,1,1,Mataura Valley Milk Gore,-46.1037,169.4219
+Old Port Road,,Balclutha,12,Otago,local main road,sealed,2.8,0,1,1,Fonterra Stirling,-46.2608,169.5939
+Paisley Road,,Clinton,15,Otago,back road,gravel,2.8,2.8,1,1,Fonterra Stirling,-46.0849,169.461
+Rankleburn Road,,Tapanui,9,Otago,street,gravel,2.8,2.8,0,1,Mataura Valley Milk Gore,-46.0232,169.2753
+Beacon Hill Road,,Clinton,11,Otago,back road,gravel,2.7,2.7,0,1,Mataura Valley Milk Gore,-46.1276,169.2765
+Becks Lauder Road,SH 85,Omakau,8,Otago,state highway,sealed,2.7,0,0,1,Mataura Valley Milk Gore,-45.0508,169.6766
+North Road,,Dunedin,2,Otago,main road,sealed,2.6,0,0,1,Fonterra Stirling,-45.855,170.519
+Mount Maitland Road,,Balclutha,15,Otago,back road,gravel,2.6,2.6,0,1,Fonterra Stirling,-46.1325,169.6151
+Irvine Road,,Herbert,3,Otago,back road,gravel,2.6,2.6,0,1,Oceania Dairy Glenavy,-45.1976,170.7991
+Cabbage Tree Road,,Tapanui,9,Otago,local main road,sealed,2.6,0,1,1,Mataura Valley Milk Gore,-45.8663,169.2904
+Falla Burn Road,,Benhar,15,Otago,back road,gravel,2.6,2.6,1,1,Fonterra Stirling,-46.0917,169.7581
+Norwood Street,,Dunedin,6,Otago,local main road,sealed,2.5,0,0,1,Fonterra Stirling,-45.8327,170.5593
+Mill Road,,Balclutha,12,Otago,back road,gravel,2.5,2.5,0,1,Fonterra Stirling,-46.2314,169.5829
+Berwick Road,,Waihola,4,Otago,back road,gravel,2.4,2.4,1,1,Fonterra Stirling,-46.0273,170.0409
+Pine Hill Road,,Ōamaru,13,Otago,back road,gravel,2.4,2.4,1,1,Oceania Dairy Glenavy,-45.0266,170.8408
+Cromb Road,,Ranfurly,4,Otago,back road,gravel,2.4,2.4,0,1,Oceania Dairy Glenavy,-45.1009,170.0685
+Newcastle Road,,Lake Hāwea,6,Otago,street,part gravel,2.4,1.4,1,1,Mataura Valley Milk Gore,-44.6633,169.2756
+Aston Road,,Omakau,16,Otago,back road,gravel,2.4,2.4,0,1,Mataura Valley Milk Gore,-45.234,169.6478
+Caffell Road,,Millers Flat,15,Otago,back road,gravel,2.4,2.4,0,1,Mataura Valley Milk Gore,-45.791,169.3598
+Cloan Road,,Kākā Point,4,Otago,back road,gravel,2.4,2.4,0,1,Fonterra Stirling,-46.3661,169.7415
+Bloy Road,,Lawrence,2,Otago,back road,gravel,2.4,2.4,0,1,Fonterra Stirling,-45.9208,169.7122
+McCulloch Road,,Duntroon,11,Otago,back road,gravel,2.3,2.3,1,1,Oceania Dairy Glenavy,-44.9556,170.7123
+Flaxmill Road,,Kākā Point,8,Otago,back road,gravel,2.3,2.3,1,1,Fonterra Stirling,-46.3189,169.7433
+Lonsdale Road,,Clinton,7,Otago,back road,gravel,2.3,2.3,1,1,Mataura Valley Milk Gore,-46.1373,169.3921
+Sunflower Road,,Balclutha,2,Otago,back road,part gravel,2.3,1.7,0,1,Fonterra Stirling,-46.2192,169.728
+Old Coach Road,SH 93,Clinton,13,Otago,state highway,sealed,2.3,0,1,1,Mataura Valley Milk Gore,-46.2188,169.2131
+Ruffell Road,,Luggate,20,Otago,back road,sealed,2.3,0,0,1,Mataura Valley Milk Gore,-44.8718,169.4462
+Station Road,,Benhar,7,Otago,back road,gravel,2.2,2.2,0,1,Fonterra Stirling,-46.179,169.846
+Morgan Road,,Balclutha,8,Otago,back road,gravel,2.2,2.2,0,1,Fonterra Stirling,-46.2021,169.6521
+Ahuriri Flat Road,,Kākā Point,6,Otago,local main road,sealed,2.1,0,0,1,Fonterra Stirling,-46.4057,169.7102
+Naseby Link Road,,Naseby,6,Otago,back road,gravel,2.1,2.1,0,1,Oceania Dairy Glenavy,-45.0615,170.0817
+Four Mile Creek Road,,Balclutha,5,Otago,back road,gravel,2.1,2.1,0,1,Fonterra Stirling,-46.2513,169.6765
+Orangapai Road,,Ranfurly,11,Otago,back road,sealed,2.1,0,0,1,Oceania Dairy Glenavy,-45.2294,170.1373
+Cairn Road,,Clinton,16,Otago,back road,gravel,2.1,2.1,1,1,Mataura Valley Milk Gore,-46.3069,169.2294
+Circle Hill Road,,Milton,5,Otago,back road,sealed,2.1,0,0,1,Fonterra Stirling,-46.0708,169.9825
+Caversham Bypass Motorway,SH 1,Dunedin,3,Otago,state highway,sealed,2,0,0,1,Fonterra Stirling,-45.8953,170.4763
+Allison Lane,,Ranfurly,2,Otago,back road,gravel,2,1.9,0,1,Oceania Dairy Glenavy,-45.1142,170.0793
+Hall Road,,Clinton,17,Otago,back road,gravel,2,2,0,1,Fonterra Stirling,-46.0738,169.4854
+Toko Mouth Road,,Milton,2,Otago,local main road,sealed,2,0,1,1,Fonterra Stirling,-46.1352,169.9662
+Gimmerburn - Naseby Road,,Ranfurly,5,Otago,back road,gravel,1.9,1.9,0,1,Oceania Dairy Glenavy,-45.0941,170.0633
+Larnach Road,,Dunedin,2,Otago,local main road,sealed,1.8,0,0,1,Fonterra Stirling,-45.89,170.5261
+Tuapeka West Road,,Lawrence,2,Otago,local main road,sealed,1.8,0,0,1,Fonterra Stirling,-45.9142,169.6581
+Merrie Creek Road,,Clinton,2,Otago,back road,gravel,1.8,1.8,0,1,Mataura Valley Milk Gore,-46.1985,169.3517
+Hillfoot Road,,Balclutha,13,Otago,back road,gravel,1.8,1.8,0,1,Fonterra Stirling,-46.2663,169.5772
+Drybread Road,,Omakau,10,Otago,back road,gravel,1.8,1.8,0,1,Mataura Valley Milk Gore,-45.0262,169.6898
+Sims Road,,Tapanui,15,Otago,back road,sealed,1.8,0,0,1,Mataura Valley Milk Gore,-45.8282,169.3579
+The Cap Road,,Clinton,11,Otago,back road,gravel,1.8,1.8,1,1,Fonterra Stirling,-46.2183,169.5113
+Merino Downs Road,,Tapanui,13,Otago,back road,gravel,1.8,1.8,0,1,Mataura Valley Milk Gore,-45.9465,169.0996
+McCallum Road,,Palmerston,6,Otago,back road,gravel,1.8,1.8,0,1,Oceania Dairy Glenavy,-45.5344,170.7008
+Marsh Road,,Ettrick,2,Otago,street,sealed,1.8,0,1,1,Mataura Valley Milk Gore,-45.6165,169.3619
+Taieri Road,,Dunedin,2,Otago,main road,sealed,1.7,0,0,1,Fonterra Stirling,-45.8658,170.4864
+Nichols Road,,Allanton,4,Otago,back road,part gravel,1.7,0.8,1,1,Fonterra Stirling,-45.9116,170.2191
+Poolburn - Moa Creek Road,,Omakau,8,Otago,local main road,sealed,1.7,0,0,1,Mataura Valley Milk Gore,-45.1513,169.6666
+Franklin Road,,Lawrence,4,Otago,back road,gravel,1.7,1.7,0,1,Fonterra Stirling,-45.9125,169.6379
+Jackson Road,,Glenavy,3,Otago,back road,gravel,1.7,1.7,1,1,Oceania Dairy Glenavy,-44.9413,171.1101
+Totara Island Road,,Clinton,15,Otago,back road,gravel,1.7,1.7,1,1,Fonterra Stirling,-46.1876,169.5625
+Falconer Road,,Tapanui,8,Otago,back road,gravel,1.6,1.6,1,1,Mataura Valley Milk Gore,-45.9103,169.1652
+Gray Road,,Balclutha,6,Otago,back road,gravel,1.6,1.6,1,1,Fonterra Stirling,-46.2898,169.7206
+MacDonalds Road,,Glenavy,8,Otago,back road,gravel,1.6,1.6,1,1,Oceania Dairy Glenavy,-44.9791,171.048
+Shennan Road,,Tapanui,14,Otago,back road,gravel,1.6,1.6,0,1,Mataura Valley Milk Gore,-46.0658,169.1984
+Outram - Mosgiel Road,SH 87,Outram,2,Otago,state highway,sealed,1.5,0,0,1,Fonterra Stirling,-45.8568,170.2502
+Maheno - Kakanui Road,,Maheno,1,Otago,local main road,sealed,1.5,0,1,1,Oceania Dairy Glenavy,-45.1675,170.8434
+Telegraph Road,,Tapanui,7,Otago,back road,gravel,1.5,1.5,1,1,Mataura Valley Milk Gore,-45.9034,169.1988
+Booth Road,,Omakau,2,Otago,back road,gravel,1.5,1.5,0,1,Mataura Valley Milk Gore,-45.1056,169.6188
+Rosebery Road,,Ōamaru,8,Otago,back road,gravel,1.5,1.5,0,1,Oceania Dairy Glenavy,-45.0256,170.9683
+McNally Road,,Ōamaru,15,Otago,back road,gravel,1.5,1.5,1,1,Oceania Dairy Glenavy,-45.0055,170.8276
+Works Road,,Ōamaru,9,Otago,back road,part gravel,1.5,0.9,0,1,Oceania Dairy Glenavy,-45.0362,171.032
+Brookstead Road,,Duntroon,11,Otago,back road,gravel,1.5,1.5,1,1,Oceania Dairy Glenavy,-44.9344,170.7563
+Conical Hill Road,,Tapanui,10,Otago,back road,gravel,1.5,1.5,0,1,Mataura Valley Milk Gore,-46.0272,169.2167
+Keys Road,,Tapanui,3,Otago,back road,gravel,1.5,1.5,0,1,Mataura Valley Milk Gore,-45.9645,169.2729
+Carruthers Road,,Clinton,10,Otago,back road,gravel,1.5,1.5,0,1,Fonterra Stirling,-46.1458,169.4788
+Mowat Road,,Clinton,15,Otago,back road,gravel,1.5,1.5,0,1,Fonterra Stirling,-46.1127,169.5206
+Watkins Road,,Lake Hāwea,7,Otago,back road,gravel,1.5,1.5,1,1,Mataura Valley Milk Gore,-44.6758,169.2832
+McNaughton Road,,Ōamaru,8,Otago,back road,gravel,1.5,1.5,0,1,Oceania Dairy Glenavy,-45.0857,170.867
+Elliotvale Road,,Milton,3,Otago,back road,gravel,1.5,1.5,1,1,Fonterra Stirling,-46.1394,169.9346
+Church Road East,,Outram,3,Otago,back road,gravel,1.4,1.4,1,1,Fonterra Stirling,-45.8828,170.219
+Church Road West,,Outram,2,Otago,back road,gravel,1.4,1.4,1,1,Fonterra Stirling,-45.8709,170.2122
+Harvey Road,,Omakau,3,Otago,back road,sealed,1.4,0,1,1,Mataura Valley Milk Gore,-45.0641,169.6018
+Hepburn Road,,Omakau,5,Otago,back road,gravel,1.4,1.4,1,1,Mataura Valley Milk Gore,-45.0484,169.5836
+Lawlor Road,,Tapanui,13,Otago,back road,gravel,1.4,1.4,0,1,Mataura Valley Milk Gore,-45.9084,169.1053
+Ida Valley Station Road,,Omakau,18,Otago,back road,gravel,1.4,1.4,0,1,Mataura Valley Milk Gore,-45.038,169.8221
+Gladstone Road,,Lake Hāwea,4,Otago,local main road,sealed,1.4,0,0,1,Mataura Valley Milk Gore,-44.6389,169.2921
+Post Office Gully Road,,Maheno,18,Otago,back road,sealed,1.4,0,1,1,Oceania Dairy Glenavy,-45.0147,170.7761
+Young Road,,Waihola,4,Otago,back road,gravel,1.4,1.4,0,1,Fonterra Stirling,-46.0414,170.0492
+Woolliams Road,,Tapanui,14,Otago,back road,gravel,1.4,1.4,0,1,Mataura Valley Milk Gore,-46.059,169.2042
+Puerua Church Road,,Balclutha,10,Otago,back road,gravel,1.4,1.4,0,1,Fonterra Stirling,-46.3213,169.677
+Smiths Road,,Ettrick,3,Otago,back road,gravel,1.4,1.4,0,1,Mataura Valley Milk Gore,-45.6033,169.3612
+Raupo Creek Road,,Maheno,14,Otago,back road,gravel,1.4,1.4,0,1,Oceania Dairy Glenavy,-45.0547,170.749
+Queens Hill Road,,Balclutha,18,Otago,back road,gravel,1.4,1.4,0,1,Fonterra Stirling,-46.1205,169.5846
+Rudd Road,,Dunedin,4,Otago,back road,gravel,1.4,1.4,0,1,Fonterra Stirling,-45.8491,170.4717
+Pryde Road,,Warrington,3,Otago,back road,gravel,1.4,1.4,0,1,Fonterra Stirling,-45.6847,170.5838
+Horseshoe Bend Drive,,Lake Hāwea,7,Otago,back road,unknown,1.4,0,0,1,Mataura Valley Milk Gore,-44.6654,169.2174
+Highcliff Road,,Dunedin,4,Otago,main road,sealed,1.3,0,0,1,Fonterra Stirling,-45.8845,170.5498
+Fuchsia Creek Road,,Maheno,14,Otago,local main road,sealed,1.3,0,0,1,Oceania Dairy Glenavy,-45.0551,170.7652
+Burning Plain Road,,Clinton,14,Otago,back road,gravel,1.3,1.3,0,1,Mataura Valley Milk Gore,-46.0756,169.3894
+Havard Road,,Owaka,6,Otago,back road,gravel,1.3,1.3,0,1,Fonterra Stirling,-46.4031,169.6917
+Limeworks Road,,Milton,6,Otago,back road,part gravel,1.3,0.7,0,1,Fonterra Stirling,-46.0742,170.0012
+Peaks Road,,Duntroon,15,Otago,back road,gravel,1.3,1.3,1,1,Oceania Dairy Glenavy,-44.9806,170.7315
+Conlans Road,,Duntroon,13,Otago,back road,gravel,1.3,1.3,1,1,Oceania Dairy Glenavy,-44.974,170.7015
+Shaw Road,,Waihola,9,Otago,back road,gravel,1.3,1.3,0,1,Fonterra Stirling,-45.946,170.0931
+Forrest Road,,Ōamaru,14,Otago,back road,gravel,1.3,1.3,1,1,Oceania Dairy Glenavy,-44.9953,170.8746
+Carr Road,,Ranfurly,18,Otago,back road,gravel,1.3,1.3,0,1,Oceania Dairy Glenavy,-45.2823,170.0122
+Rongahere Road,,Lawrence,16,Otago,main road,sealed,1.2,0,1,1,Mataura Valley Milk Gore,-45.824,169.5189
+Portsmouth Drive,,Dunedin,2,Otago,main road,sealed,1.2,0,0,1,Fonterra Stirling,-45.892,170.5125
+Parsons Road,,Ōamaru,4,Otago,local main road,sealed,1.2,0,0,1,Oceania Dairy Glenavy,-45.0765,170.9392
+Church Hill Road,,Dunedin,7,Otago,street,part gravel,1.2,0.6,0,1,Fonterra Stirling,-45.9118,170.4343
+Easons Road,,Hampden,1,Otago,back road,gravel,1.2,1.2,0,1,Oceania Dairy Glenavy,-45.3188,170.8132
+Poolburn - Moa Creek Road,,Omakau,15,Otago,back road,gravel,1.2,1.2,0,1,Mataura Valley Milk Gore,-45.2258,169.6337
+Dickison Road,,Tapanui,8,Otago,local main road,sealed,1.2,0,0,1,Mataura Valley Milk Gore,-46.0167,169.257
+Moncurs Road,,Tapanui,11,Otago,back road,sealed,1.2,0,0,1,Mataura Valley Milk Gore,-45.848,169.2332
+Manuka Hill Road,,Milton,13,Otago,back road,gravel,1.2,1.2,0,1,Fonterra Stirling,-46.0581,169.8232
+Shinglea Road,,Middlemarch,9,Otago,back road,gravel,1.2,1.2,0,1,Fonterra Stirling,-45.5606,170.207
+HIckey Road,,Clinton,13,Otago,back road,gravel,1.2,1.2,0,1,Mataura Valley Milk Gore,-46.1008,169.3017
+Brooks Road,,Lawrence,5,Otago,back road,gravel,1.2,1.2,0,1,Fonterra Stirling,-45.9071,169.6285
+Kelliher Lane,,Alexandra,6,Otago,back road,gravel,1.2,1.2,0,1,Mataura Valley Milk Gore,-45.2071,169.4247
+Highgate,,Dunedin,2,Otago,local main road,sealed,1.1,0,0,1,Fonterra Stirling,-45.8723,170.4805
+Upper Junction Road,,Dunedin,8,Otago,local main road,sealed,1.1,0,0,1,Fonterra Stirling,-45.8265,170.5741
+Blue Spur-Wetherstons Road,,Lawrence,2,Otago,back road,gravel,1.1,1.1,0,1,Fonterra Stirling,-45.8939,169.7022
+Huntly Road,,Outram,1,Otago,local main road,sealed,1.1,0,1,1,Fonterra Stirling,-45.8648,170.2339
+Station Road,,Maheno,5,Otago,back road,sealed,1.1,0,1,1,Oceania Dairy Glenavy,-45.1285,170.8769
+Elstone Road,,Duntroon,15,Otago,back road,gravel,1.1,1.1,1,1,Oceania Dairy Glenavy,-44.9167,170.8447
+King Road,,Clinton,13,Otago,back road,gravel,1.1,1.1,0,1,Fonterra Stirling,-46.1258,169.5108
+Shines Road,,Duntroon,6,Otago,back road,gravel,1.1,1.1,1,1,Oceania Dairy Glenavy,-44.9124,170.6811
+Willowmeade Road,,Balclutha,11,Otago,back road,gravel,1.1,1.1,0,1,Fonterra Stirling,-46.3223,169.6592
+Loess Lane,,Lake Hāwea,6,Otago,street,gravel,1.1,1.1,1,1,Mataura Valley Milk Gore,-44.6642,169.2639
+Johnstons Road,,Maheno,18,Otago,back road,gravel,1.1,1.1,0,1,Oceania Dairy Glenavy,-45.041,170.6855
+St Helens Road,,Ōamaru,10,Otago,back road,gravel,1.1,1.1,1,1,Oceania Dairy Glenavy,-45.0697,170.8463
+Glenshee Road,,Tapanui,12,Otago,back road,gravel,1.1,1.1,0,1,Mataura Valley Milk Gore,-46.0138,169.148
+Table Hill Road,,Milton,1,Otago,back road,sealed,1.1,0,1,1,Fonterra Stirling,-46.1114,169.9548
+Black Bridge Road,,Milton,3,Otago,back road,sealed,1,0,1,1,Fonterra Stirling,-46.1392,169.9337
+Kenmure Road,,Dunedin,2,Otago,local main road,sealed,1,0,0,1,Fonterra Stirling,-45.8756,170.4757
+Green Island Bush Road,,Dunedin,7,Otago,street,part gravel,1,0.3,0,1,Fonterra Stirling,-45.9145,170.4375
+French's Road,,Maheno,11,Otago,back road,gravel,1,1,0,1,Oceania Dairy Glenavy,-45.0736,170.7754
+Duttons Road,,Owaka,2,Otago,back road,gravel,1,1,0,1,Fonterra Stirling,-46.4469,169.6844
+Farm Road West,,Allanton,10,Otago,back road,gravel,1,1,0,1,Fonterra Stirling,-45.94,170.1436
+Waiwera Station Road,,Clinton,10,Otago,back road,sealed,1,0,0,1,Fonterra Stirling,-46.2028,169.4989
+Swamp Road,,Omakau,18,Otago,back road,gravel,1,1,0,1,Mataura Valley Milk Gore,-45.038,169.8221
+Shanks Road,,Tapanui,10,Otago,back road,sealed,1,0,0,1,Mataura Valley Milk Gore,-45.8546,169.2536
+The Crescent Road,,Stirling,2,Otago,back road,gravel,1,1,1,1,Fonterra Stirling,-46.2621,169.8022
+Small Road,,Luggate,6,Otago,back road,gravel,1,1,0,1,Mataura Valley Milk Gore,-44.7036,169.3092
+Donalds Hill Road,,Waitati,2,Otago,back road,gravel,1,1,0,1,Fonterra Stirling,-45.766,170.5608
+Jensen Road,,Milton,6,Otago,back road,gravel,1,1,0,1,Fonterra Stirling,-46.0664,169.9857
+Caversham Valley Road,SH 1,Dunedin,3,Otago,state highway,sealed,0.9,0,0,1,Fonterra Stirling,-45.8956,170.4735
+McKerrow Road,,Herbert,5,Otago,back road,gravel,0.9,0.9,0,1,Oceania Dairy Glenavy,-45.2731,170.8013
+Coe Road,,Benhar,7,Otago,back road,gravel,0.9,0.9,0,1,Fonterra Stirling,-46.1638,169.8182
+Dow Road,,Outram,3,Otago,back road,gravel,0.9,0.9,0,1,Fonterra Stirling,-45.8859,170.208
+Benhar Road,,Benhar,0,Otago,back road,gravel,0.9,0.9,0,1,Fonterra Stirling,-46.2238,169.7975
+McCarthy Road,,Lake Hāwea,4,Otago,back road,gravel,0.9,0.9,0,1,Mataura Valley Milk Gore,-44.6389,169.3039
+Eden Road,,Ōamaru,7,Otago,local main road,gravel,0.9,0.9,0,1,Oceania Dairy Glenavy,-45.0344,170.9617
+Wallington Road,,Omakau,8,Otago,back road,gravel,0.9,0.9,1,1,Mataura Valley Milk Gore,-45.027,169.5737
+McNally Road,,Omakau,12,Otago,back road,gravel,0.9,0.9,1,1,Mataura Valley Milk Gore,-45.1011,169.7587
+Ida Valley Back Road,,Omakau,13,Otago,back road,gravel,0.9,0.9,1,1,Mataura Valley Milk Gore,-45.1058,169.7678
+O'Neill Road,,Ranfurly,9,Otago,back road,gravel,0.9,0.9,0,1,Oceania Dairy Glenavy,-45.2076,170.0909
+Landslip Road,,Tapanui,15,Otago,back road,gravel,0.9,0.9,0,1,Mataura Valley Milk Gore,-46.0746,169.2109
+Clapperton Road,,Owaka,4,Otago,back road,gravel,0.9,0.9,0,1,Fonterra Stirling,-46.4369,169.6048
+Brock Road,,Tapanui,14,Otago,back road,gravel,0.9,0.9,0,1,Mataura Valley Milk Gore,-45.9636,169.0789
+Heffernan Road,,Tapanui,11,Otago,back road,gravel,0.9,0.9,0,1,Mataura Valley Milk Gore,-46.0352,169.2116
+Hilljacks Road,,Tapanui,9,Otago,back road,gravel,0.9,0.9,0,1,Mataura Valley Milk Gore,-46.0196,169.2891
+Gilfillan Road,,Owaka,13,Otago,back road,gravel,0.9,0.9,0,1,Fonterra Stirling,-46.394,169.5051
+Brooksdale Road,,Tapanui,4,Otago,back road,gravel,0.9,0.9,1,1,Mataura Valley Milk Gore,-45.9115,169.2786
+Fort Hill Road,,Milton,7,Otago,back road,gravel,0.9,0.9,0,1,Fonterra Stirling,-46.0588,169.9829
+Anderson Road,,Ōamaru,11,Otago,back road,gravel,0.9,0.9,1,1,Oceania Dairy Glenavy,-45.024,170.8807
+Three O'Clock Road,,Middlemarch,19,Otago,back road,gravel,0.9,0.9,0,1,Fonterra Stirling,-45.6168,170.3125
+McIntosh Road,,Owaka,6,Otago,back road,gravel,0.9,0.9,0,1,Fonterra Stirling,-46.4231,169.7231
+Scott Road,,Milton,3,Otago,back road,gravel,0.9,0.9,1,1,Fonterra Stirling,-46.1174,169.9277
+Corbett Road,,Glenavy,11,Otago,back road,gravel,0.9,0.9,1,1,Oceania Dairy Glenavy,-45.0046,171.0499
+Bruce Road,,Milton,2,Otago,back road,gravel,0.9,0.9,1,1,Fonterra Stirling,-46.1025,169.9562
+Springvale Road,,Alexandra,6,Otago,main road,sealed,0.8,0,0,1,Mataura Valley Milk Gore,-45.2017,169.4128
+Hina Hina Road,,Owaka,1,Otago,back road,gravel,0.8,0.7,0,1,Fonterra Stirling,-46.4565,169.6714
+Wetherstons Road,,Lawrence,2,Otago,back road,gravel,0.8,0.8,0,1,Fonterra Stirling,-45.8963,169.7057
+Kirks Drain Road,,Waihola,9,Otago,back road,sealed,0.8,0,0,1,Fonterra Stirling,-45.9517,170.1463
+Clarke Road,,Clinton,7,Otago,back road,gravel,0.8,0.8,1,1,Mataura Valley Milk Gore,-46.1524,169.317
+Seadown Road,,Kakanui,3,Otago,back road,sealed,0.8,0,0,1,Oceania Dairy Glenavy,-45.1561,170.908
+Smaills Road,,Gore,14,Otago,back road,gravel,0.8,0.8,1,1,Mataura Valley Milk Gore,-46.0335,169.1003
+Thompson Road,,Tapanui,11,Otago,back road,gravel,0.8,0.8,0,1,Mataura Valley Milk Gore,-45.8655,169.1647
+Robroy Road,,Lawrence,19,Otago,back road,gravel,0.8,0.8,0,1,Fonterra Stirling,-46.0433,169.5262
+McGrath Road,,Karitāne,3,Otago,back road,gravel,0.8,0.8,1,1,Oceania Dairy Glenavy,-45.6173,170.631
+Sheppard Road,,Omakau,11,Otago,back road,gravel,0.8,0.8,0,1,Mataura Valley Milk Gore,-45.0112,169.6897
+Viewbank Road,,Milton,10,Otago,back road,gravel,0.8,0.8,1,1,Fonterra Stirling,-46.1386,169.8369
+Dalmuir Road,,Ettrick,2,Otago,back road,sealed,0.8,0,0,1,Mataura Valley Milk Gore,-45.6242,169.3427
+Cowans Road,,Ōamaru,10,Otago,back road,gravel,0.8,0.8,1,1,Oceania Dairy Glenavy,-45.0658,170.85
+Fairview Road,,Clinton,3,Otago,back road,gravel,0.8,0.8,0,1,Fonterra Stirling,-46.2007,169.4144
+Mason Road,,Owaka,2,Otago,back road,gravel,0.8,0.8,1,1,Fonterra Stirling,-46.4365,169.6415
+Butts Road,,Milton,3,Otago,back road,gravel,0.7,0.7,1,1,Fonterra Stirling,-46.1174,169.9277
+Smiths Track,,Balclutha,16,Otago,back road,gravel,0.7,0.7,0,1,Fonterra Stirling,-46.1293,169.6102
+Ridge Road,,Naseby,2,Otago,back road,gravel,0.7,0.7,0,1,Oceania Dairy Glenavy,-45.03,170.1652
+Donnelly Road,,Omakau,2,Otago,back road,gravel,0.7,0.7,1,1,Mataura Valley Milk Gore,-45.0798,169.5837
+Potts Road,,Tapanui,3,Otago,back road,gravel,0.7,0.7,1,1,Mataura Valley Milk Gore,-45.9676,169.2356
+Bushside Road,,Tapanui,6,Otago,back road,gravel,0.7,0.7,1,1,Mataura Valley Milk Gore,-45.998,169.2631
+Whitehill Road,,Benhar,13,Otago,back road,gravel,0.7,0.7,1,1,Fonterra Stirling,-46.1131,169.7514
+Loop Road,,Ettrick,3,Otago,back road,gravel,0.7,0.7,0,1,Mataura Valley Milk Gore,-45.6108,169.366
+Duggan Road,,Omakau,8,Otago,back road,gravel,0.7,0.7,1,1,Mataura Valley Milk Gore,-45.0249,169.5605
+Lake Road,,Waihola,4,Otago,back road,gravel,0.7,0.7,0,1,Fonterra Stirling,-46.0414,170.0492
+Black Bridge Road,,Clinton,15,Otago,back road,gravel,0.6,0.6,0,1,Fonterra Stirling,-46.1081,169.5168
+Ashley Downs Road,,Clinton,10,Otago,back road,gravel,0.6,0.6,1,1,Fonterra Stirling,-46.1721,169.4946
+Robertson Road,,Clinton,7,Otago,back road,gravel,0.6,0.6,0,1,Fonterra Stirling,-46.1981,169.4621
+McEneany Road,,Ōamaru,11,Otago,back road,gravel,0.6,0.6,1,1,Oceania Dairy Glenavy,-45.0225,171.0653
+Shaws Track,,Balclutha,8,Otago,back road,gravel,0.6,0.6,1,1,Fonterra Stirling,-46.2656,169.6451
+Dumfries Road,,Clinton,10,Otago,back road,gravel,0.6,0.6,0,1,Fonterra Stirling,-46.1387,169.4734
+Romahapa Road,,Balclutha,10,Otago,back road,gravel,0.6,0.6,0,1,Fonterra Stirling,-46.3207,169.682
+Waituti Road,,Kākā Point,3,Otago,back road,gravel,0.6,0.6,1,1,Fonterra Stirling,-46.3554,169.7651
+Mawhinney Road,,Omakau,7,Otago,back road,gravel,0.6,0.6,0,1,Mataura Valley Milk Gore,-45.035,169.6095
+Sampson Road,,Clinton,7,Otago,back road,gravel,0.6,0.6,0,1,Fonterra Stirling,-46.153,169.441
+Narrowdale Road,,Milton,6,Otago,back road,gravel,0.6,0.6,1,1,Fonterra Stirling,-46.0778,170.0078
+Duncan Road,,Ettrick,2,Otago,back road,sealed,0.6,0,0,1,Mataura Valley Milk Gore,-45.6242,169.3499
+Pig Island Road,,Ōamaru,15,Otago,back road,gravel,0.6,0.6,1,1,Oceania Dairy Glenavy,-45.0073,170.8253
+Round Hill Road,,Maheno,13,Otago,back road,part gravel,0.6,0.5,1,1,Oceania Dairy Glenavy,-45.0528,170.8024
+Kingston Street,,Wānaka,5,Otago,street,sealed,0.5,0,1,1,Mataura Valley Milk Gore,-44.6822,169.1959
+Adams Road,,Clinton,15,Otago,back road,gravel,0.5,0.5,0,1,Fonterra Stirling,-46.1059,169.5126
+Lakeside Road,,Benhar,6,Otago,local main road,sealed,0.5,0,0,1,Fonterra Stirling,-46.1823,169.8423
+Clouston Road,,Omakau,4,Otago,back road,gravel,0.5,0.5,1,1,Mataura Valley Milk Gore,-45.0753,169.5656
+Greer Road,,Ranfurly,12,Otago,back road,gravel,0.5,0.5,1,1,Oceania Dairy Glenavy,-45.2322,170.065
+Landslip Road,,Gore,17,Otago,back road,gravel,0.5,0.5,1,1,Mataura Valley Milk Gore,-46.1122,169.1623
+Guernsey Hill Road,,Balclutha,8,Otago,back road,gravel,0.5,0.5,0,1,Fonterra Stirling,-46.2946,169.6792
+Thompson Road,,Lawrence,2,Otago,back road,gravel,0.5,0.5,0,1,Fonterra Stirling,-45.9061,169.7058
+Tongue Road,,Benhar,14,Otago,back road,gravel,0.5,0.5,1,1,Fonterra Stirling,-46.0973,169.7725
+Smaill Road,,Benhar,2,Otago,back road,gravel,0.5,0.5,0,1,Fonterra Stirling,-46.2129,169.767
+Wilson Street,SH 85,Omakau,1,Otago,state highway,sealed,0.5,0,0,1,Mataura Valley Milk Gore,-45.0914,169.6074
+McArthur Road,,Maheno,8,Otago,back road,gravel,0.5,0.5,0,1,Oceania Dairy Glenavy,-45.0942,170.8607
+Grant Road,,Maheno,7,Otago,back road,gravel,0.5,0.5,1,1,Oceania Dairy Glenavy,-45.1045,170.8133
+Strathallan Street,,Dunedin,1,Otago,main road,sealed,0.4,0,0,1,Fonterra Stirling,-45.8874,170.5057
+Portobello Road,,Dunedin,2,Otago,main road,sealed,0.4,0,0,1,Fonterra Stirling,-45.8921,170.5204
+Main South Road,,Mosgiel,7,Otago,main road,sealed,0.4,0,0,1,Fonterra Stirling,-45.9031,170.424
+McKerrow Street,,Dunedin,3,Otago,local main road,sealed,0.4,0,0,1,Fonterra Stirling,-45.8852,170.5451
+Ōtōkia Road East,,Allanton,7,Otago,back road,gravel,0.4,0.3,1,1,Fonterra Stirling,-45.9477,170.193
+Kaihiku Road,,Clinton,11,Otago,back road,gravel,0.4,0.4,1,1,Fonterra Stirling,-46.2183,169.5113
+Hollyburn Road,,Hampden,2,Otago,back road,gravel,0.4,0.4,0,1,Oceania Dairy Glenavy,-45.3178,170.8022
+McLachlan Road,,Karitāne,1,Otago,back road,sealed,0.4,0,0,1,Oceania Dairy Glenavy,-45.6369,170.6388
+Devonshire Road,,Omakau,4,Otago,back road,gravel,0.4,0.4,1,1,Mataura Valley Milk Gore,-45.0732,169.557
+Craig Rankin Road,,Owaka,10,Otago,back road,gravel,0.4,0.4,0,1,Fonterra Stirling,-46.4048,169.5516
+Taieri Ferry Road,,Waihola,4,Otago,back road,sealed,0.4,0,0,1,Fonterra Stirling,-45.998,170.1319
+Ranfurly - Wedderburn Road,SH 85,Naseby,7,Otago,state highway,sealed,0.4,0,0,1,Oceania Dairy Glenavy,-45.0558,170.0626
+Wakari Road,,Dunedin,3,Otago,back road,sealed,0.3,0,0,1,Fonterra Stirling,-45.856,170.4726
+Howden Street,,Dunedin,7,Otago,street,sealed,0.3,0,0,1,Fonterra Stirling,-45.903,170.429
+Marne Street,,Dunedin,2,Otago,local main road,sealed,0.3,0,0,1,Fonterra Stirling,-45.8911,170.5225
+Leman Street,,Milton,2,Otago,street,sealed,0.3,0,0,1,Fonterra Stirling,-46.1327,169.9745
+Flat Street,,Kaitangata,2,Otago,street,gravel,0.3,0.3,0,1,Fonterra Stirling,-46.3,169.8361
+Awamoa Road,,Ōamaru,5,Otago,back road,sealed,0.3,0,0,1,Oceania Dairy Glenavy,-45.1358,170.9406
+Saint Ninians Way,,Lake Hāwea,5,Otago,local main road,sealed,0.3,0,1,1,Mataura Valley Milk Gore,-44.6543,169.2885
+Camp Hill Road,,Tapanui,17,Otago,back road,gravel,0.3,0.3,1,1,Fonterra Stirling,-46.019,169.4537
+Cross Street,,Milton,0,Otago,local main road,sealed,0.3,0,1,1,Fonterra Stirling,-46.1146,169.9605
+Stuart Street,,Dunedin,2,Otago,main road,sealed,0.3,0,0,1,Fonterra Stirling,-45.866,170.4871
+Mount Cargill Road,,Waitati,2,Otago,main road,sealed,0.3,0,0,1,Fonterra Stirling,-45.7615,170.5655
+District Road,,Dunedin,6,Otago,street,sealed,0.2,0,0,1,Fonterra Stirling,-45.9052,170.4335
+Waipori Road,,Lawrence,2,Otago,back road,sealed,0.2,0,0,1,Fonterra Stirling,-45.9035,169.7062
+Newport Street,,Milton,2,Otago,street,gravel,0.2,0.2,0,1,Fonterra Stirling,-46.1335,169.9737
+Herbert Road,,Herbert,3,Otago,back road,gravel,0.2,0.2,0,1,Oceania Dairy Glenavy,-45.1964,170.7825
+McLennan Road,,Lake Hāwea,6,Otago,street,sealed,0.2,0,1,1,Mataura Valley Milk Gore,-44.6632,169.2883
+Horse Road,,Waikouaiti,6,Otago,back road,gravel,0.2,0.2,0,1,Oceania Dairy Glenavy,-45.5415,170.6788
+Maxted Road,,Tapanui,14,Otago,street,gravel,0.2,0.2,1,1,Mataura Valley Milk Gore,-46.0494,169.1535
+West Ferry Street,,Lawrence,16,Otago,main road,sealed,0.2,0,1,1,Mataura Valley Milk Gore,-45.82,169.5229
+Kirkland Street,,Dunedin,7,Otago,street,sealed,0.1,0,0,1,Fonterra Stirling,-45.9047,170.4307
+Geddes Street,,Dunedin,7,Otago,street,sealed,0.1,0,0,1,Fonterra Stirling,-45.9057,170.4311
+Wicklow Terrace,,Wānaka,5,Otago,street,sealed,0.1,0,1,1,Mataura Valley Milk Gore,-44.682,169.1962
+Trafalgar Street,,Kaitangata,1,Otago,street,gravel,0.1,0.1,1,1,Fonterra Stirling,-46.2824,169.8361
+Roy Road,,Clinton,4,Otago,back road,gravel,0.1,0.1,1,1,Mataura Valley Milk Gore,-46.1668,169.3774
+Dee Street,,Lawrence,17,Otago,main road,sealed,0.1,0,1,1,Mataura Valley Milk Gore,-45.8179,169.5222
+Brown Road,,Omakau,12,Otago,back road,gravel,0.1,0.1,0,1,Mataura Valley Milk Gore,-45.0103,169.6885
+Selsea Street,,Kākā Point,1,Otago,street,sealed,0.1,0,1,1,Fonterra Stirling,-46.3769,169.7813
+Aberfeldy Street,,Dunedin,3,Otago,state highway,sealed,0.1,0,0,1,Fonterra Stirling,-45.8954,170.4702
+SH 1,,Dunedin,2,Otago,state highway,sealed,0.1,0,0,1,Fonterra Stirling,-45.8885,170.5002
+Albert Town Bridge,SH 6,Wānaka,5,Otago,state highway,sealed,0.1,0,0,1,Mataura Valley Milk Gore,-44.6806,169.1906
+Moa Flat Road,,Millers Flat,14,Otago,local main road,sealed,0.1,0,0,1,Mataura Valley Milk Gore,-45.7762,169.3213
+Barnes Drive,,Dunedin,3,Otago,main road,sealed,0,0,0,1,Fonterra Stirling,-45.8953,170.4763
+One Tree Road,,Milton,2,Otago,back road,gravel,0,0,1,1,Fonterra Stirling,-46.1369,169.9526
+Springfield Road,,Maheno,5,Otago,back road,sealed,0,0,1,1,Oceania Dairy Glenavy,-45.1379,170.8773
+Peebles Siding Road,,Glenavy,10,Otago,back road,gravel,0,0,1,1,Oceania Dairy Glenavy,-44.9465,170.9778
+Winter Road,,Millers Flat,14,Otago,back road,gravel,0,0,1,1,Mataura Valley Milk Gore,-45.7754,169.3387
+Alyth Road,,Tapanui,8,Otago,back road,gravel,0,0,1,1,Mataura Valley Milk Gore,-45.8961,169.184
+Andersons Bay Road,,Dunedin,2,Otago,main road,sealed,0,0,0,1,Fonterra Stirling,-45.8889,170.5008
+Midland Street,,Dunedin,2,Otago,back road,sealed,0,0,0,1,Fonterra Stirling,-45.8912,170.5113

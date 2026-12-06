@@ -1,0 +1,501 @@
+road,ref,near,near_km,region,type,surface,km,km_gravel,sheds,sheds_with_estimates,towards,lat,lon
+Manawapou Road,,Hāwera,2,Taranaki,local main road,sealed,7,0,1211,1211,Fonterra Whareroa,-39.6084,174.2949
+Harrison Drive,,Te Awamutu,2,Waikato,street,sealed,0.2,0,655,655,Fonterra Te Awamutu,-37.9984,175.3085
+Paterangi Road,,Te Awamutu,2,Waikato,local main road,sealed,9,0,546,546,Fonterra Te Awamutu,-38.0002,175.3073
+Alexandra Street,,Te Awamutu,2,Waikato,main road,sealed,2.1,0,458,458,Fonterra Te Awamutu,-38.0036,175.3063
+Fairview Road,,Te Awamutu,1,Waikato,local main road,sealed,1,0,414,414,Fonterra Te Awamutu,-38.0156,175.315
+College Street,,Te Awamutu,1,Waikato,street,sealed,0.5,0,414,414,Fonterra Te Awamutu,-38.0094,175.3145
+Downes Street,,Te Awamutu,1,Waikato,local main road,sealed,0.2,0,414,414,Fonterra Te Awamutu,-38.0126,175.3158
+Teasdale Street,,Te Awamutu,1,Waikato,local main road,sealed,0,0,414,414,Fonterra Te Awamutu,-38.0126,175.3155
+Drury Lane,,Invercargill,3,Southland,local main road,sealed,1.2,0,382,382,Open Country Awarua,-46.3887,168.3416
+Gloucester Street,,Invercargill,4,Southland,local main road,sealed,1,0,382,382,Open Country Awarua,-46.3759,168.3416
+Bay Road,,Invercargill,2,Southland,local main road,sealed,0.6,0,382,382,Open Country Awarua,-46.3892,168.3469
+Scarborough Road,,Pahiatua,2,Manawatū-Whanganui,back road,sealed,7.1,0,366,366,Fonterra Pahiatua,-40.4477,175.817
+Gateway Drive,,Horotiu,0,Waikato,local main road,sealed,1.1,0,363,363,Open Country Horotiu,-37.7029,175.1932
+Puniu Road,,Te Awamutu,1,Waikato,local main road,sealed,0.5,0,347,347,Fonterra Te Awamutu,-38.0206,175.3187
+Bridgman Road,,Te Awamutu,1,Waikato,local main road,sealed,0.5,0,347,347,Fonterra Te Awamutu,-38.0209,175.323
+Bank Street,,Te Awamutu,1,Waikato,local main road,sealed,0.1,0,347,347,Fonterra Te Awamutu,-38.0199,175.3199
+Pahiatua Mangahao Road,,Pahiatua,1,Manawatū-Whanganui,main road,sealed,5.6,0,346,346,Fonterra Pahiatua,-40.4478,175.8301
+Mangahao Road,,Pahiatua,0,Manawatū-Whanganui,main road,sealed,0.8,0,346,346,Fonterra Pahiatua,-40.4531,175.84
+Pahiatua Bridge,,Pahiatua,1,Manawatū-Whanganui,main road,sealed,0.1,0,346,346,Fonterra Pahiatua,-40.4483,175.831
+Great South Road,,Horotiu,1,Waikato,main road,sealed,20.2,0,344,344,Open Country Horotiu,-37.7056,175.2051
+Ngutumanga Road,,Waihou,0,Waikato,local main road,sealed,6.5,0,315,315,Fonterra Waitoa,-37.5728,175.6727
+Lewis Street,,Waihou,0,Waikato,street,sealed,0.1,0,315,315,Fonterra Waitoa,-37.5735,175.674
+First Avenue North,,Waihou,0,Waikato,local main road,sealed,0.1,0,315,315,Fonterra Waitoa,-37.5735,175.674
+McCarthy Street,,Waihou,0,Waikato,street,sealed,0,0,315,315,Fonterra Waitoa,-37.5748,175.6734
+East Bank Road,,Edgecumbe,1,Bay of Plenty,back road,sealed,7.6,0,309,309,Fonterra Edgecumbe,-37.9759,176.8345
+Heslerton Road,,Dunsandel,7,Canterbury,back road,gravel,10.5,10.2,306,306,Synlait Dunsandel,-43.6908,172.1149
+Tautiti Road,,Waihou,6,Waikato,local main road,sealed,4.8,0,303,303,Fonterra Waitoa,-37.5243,175.638
+Ballast Road,,Gore,4,Southland,back road,sealed,0.2,0,237,303,Mataura Valley Milk Gore,-46.0825,168.9886
+Pease Street,,Gore,4,Southland,back road,sealed,0.1,0,237,303,Mataura Valley Milk Gore,-46.083,168.9892
+Milford-Clandeboye Road,,Milford Huts,8,Canterbury,main road,sealed,7.4,0,295,295,Fonterra Clandeboye,-44.2103,171.3796
+Paeroa-Tahuna Road,,Tahuna,10,Waikato,main road,sealed,13,0,287,287,Fonterra Waitoa,-37.4894,175.6072
+Canal Road,,Milford Huts,8,Canterbury,main road,sealed,3.8,0,283,283,Fonterra Clandeboye,-44.2086,171.3797
+Kaniere Road,,Hokitika,1,West Coast,local main road,sealed,3.2,0,205,272,Westland Hokitika,-42.7235,170.9786
+Stafford Street,,Hokitika,1,West Coast,local main road,sealed,1.1,0,205,272,Westland Hokitika,-42.7231,170.9775
+Westland Place,,Rolleston,2,Canterbury,back road,sealed,0.4,0,251,251,Westland Rolleston,-43.5854,172.3695
+Farm Road,,Winchester,6,Canterbury,main road,sealed,8.3,0,233,233,Fonterra Clandeboye,-44.1831,171.3498
+Link Drive,,Rolleston,2,Canterbury,back road,sealed,1,0,227,227,Westland Rolleston,-43.5844,172.3733
+Hoskyns Road,,Rolleston,1,Canterbury,main road,sealed,10.2,0,226,226,Westland Rolleston,-43.5883,172.3856
+Cooneys Road,,Glenavy,4,Canterbury,back road,gravel,1.2,1.2,162,216,Oceania Dairy Glenavy,-44.8799,171.0949
+Steel Road,,Invercargill,5,Southland,local main road,sealed,2.8,0,200,200,Open Country Awarua,-46.3692,168.3273
+West Plains Road,,Invercargill,5,Southland,local main road,sealed,1.5,0,200,200,Open Country Awarua,-46.3691,168.3366
+Pound Road,,Prebbleton,7,Canterbury,main road,sealed,8.7,0,198,198,Westland Rolleston,-43.5187,172.5053
+Reserve Road,,Longburn,0,Manawatū-Whanganui,local main road,sealed,1.4,0,197,197,Fonterra Longburn,-40.3795,175.5465
+North Road,,Edendale,0,Southland,main road,part gravel,1.3,0.3,196,196,Fonterra Edendale,-46.3109,168.7853
+Okoroire Road,,Tīrau,0,Waikato,local main road,sealed,8.5,0,193,193,Fonterra Tirau,-37.9745,175.7593
+Mount Wallace Road,,Stirling,1,Otago,back road,part gravel,3.6,3,80,180,Fonterra Stirling,-46.2505,169.7817
+Number 1 Line Longburn,,Longburn,1,Manawatū-Whanganui,main road,sealed,5.3,0,166,166,Fonterra Longburn,-40.3709,175.5399
+Rongotea Road,,Longburn,2,Manawatū-Whanganui,local main road,sealed,17.8,0,163,163,Fonterra Longburn,-40.3648,175.5512
+Awaiti Road,,Paeroa,8,Waikato,local main road,sealed,11,0,153,153,Fonterra Waitoa,-37.4417,175.6304
+Canada Street,,Morrinsville,0,Waikato,street,sealed,0.2,0,152,152,Fonterra Morrinsville,-37.6583,175.5316
+Range Road,,Woodville,3,Manawatū-Whanganui,back road,sealed,2.5,0,150,150,Fonterra Pahiatua,-40.3599,175.8862
+Priest Road,,Woodville,3,Manawatū-Whanganui,back road,sealed,1.2,0,150,150,Fonterra Pahiatua,-40.3655,175.874
+Nelson Street,,Woodville,1,Manawatū-Whanganui,back road,sealed,0.6,0,149,149,Fonterra Pahiatua,-40.3447,175.8785
+Tirohanga Road,,Whakamaru,15,Waikato,local main road,sealed,16.4,0,147,147,Open Country Mokai,-38.5289,175.8968
+Factory Road,,Waharoa,0,Waikato,back road,sealed,0.9,0,141,141,"Waharoa (Fonterra, Open Country)",-37.7619,175.7525
+Whareroa Road,,Hāwera,3,Taranaki,local main road,sealed,1.3,0,136,136,Fonterra Whareroa,-39.6111,174.2985
+Woolvern Crescent,,Reporoa,3,Waikato,back road,sealed,0.1,0,133,133,Fonterra Reporoa,-38.4239,176.3169
+Upper Rama Road,,Manaia,5,Taranaki,local main road,sealed,6.9,0,121,121,Fonterra Whareroa,-39.5421,174.066
+Seaward Road,,Edendale,0,Southland,main road,sealed,1.1,0,114,114,Fonterra Edendale,-46.3115,168.7846
+Skeet Road,,Manaia,9,Taranaki,local main road,sealed,24.2,0,111,111,Fonterra Whareroa,-39.4836,174.0708
+Wiltsdown Road,,Tokoroa,10,Waikato,local main road,sealed,17.2,0,111,111,Fonterra Lichfield,-38.1361,175.8258
+Norfolk Street,,Gore,0,Southland,street,sealed,0.2,0,108,108,Mataura Valley Milk Gore,-46.0984,168.9479
+Irwell Street,,Gore,0,Southland,street,sealed,0,0,108,108,Mataura Valley Milk Gore,-46.0977,168.9461
+Patetere Street,,Tīrau,0,Waikato,back road,sealed,0.5,0,107,107,Fonterra Tirau,-37.9739,175.7577
+Paierau Road,,Masterton,3,Wellington,main road,sealed,7.6,0,102,102,Fonterra Pahiatua,-40.927,175.6393
+Baker Street,,Stirling,1,Otago,local main road,sealed,1.6,0,46,101,Fonterra Stirling,-46.2527,169.7821
+Huipūtea Drive,,Ōtorohanga,0,Waikato,local main road,sealed,1.1,0,101,101,Fonterra Te Awamutu,-38.1902,175.2125
+Ngaumutawa Road,,Masterton,4,Wellington,main road,sealed,4.5,0,100,100,Fonterra Pahiatua,-40.9587,175.6131
+Akura Road,,Masterton,3,Wellington,main road,sealed,1.4,0,100,100,Fonterra Pahiatua,-40.9295,175.6403
+Poihipi Road,,Kinloch,14,Waikato,main road,sealed,32.4,0,99,99,Open Country Mokai,-38.5345,175.8886
+Auroa Road,,Manaia,10,Taranaki,back road,sealed,16.6,0,98,98,Fonterra Whareroa,-39.4818,174.044
+Heads Road,,Putiki,3,Manawatū-Whanganui,main road,sealed,2.1,0,94,94,Open Country Whanganui,-39.9481,175.0219
+Beach Road,,Putiki,3,Manawatū-Whanganui,back road,sealed,0.1,0,94,94,Open Country Whanganui,-39.9488,175.0222
+Imlay Place,,Putiki,3,Manawatū-Whanganui,back road,sealed,0.1,0,94,94,Open Country Whanganui,-39.949,175.023
+Victoria Street,,Dargaville,1,Northland,back road,sealed,1.7,0,87,87,Fonterra Maungaturoto,-35.9378,173.8748
+Denmark Street,,Dannevirke,1,Manawatū-Whanganui,local main road,sealed,0.9,0,86,86,Fonterra Pahiatua,-40.2116,176.0954
+Allardice Street,,Dannevirke,0,Manawatū-Whanganui,local main road,sealed,0.4,0,86,86,Fonterra Pahiatua,-40.2097,176.1012
+Okoroire Street,,Tīrau,0,Waikato,local main road,sealed,0.3,0,86,86,Fonterra Tirau,-37.9756,175.7588
+Edinburgh Street,,Dannevirke,1,Manawatū-Whanganui,local main road,sealed,0,0,86,86,Fonterra Pahiatua,-40.2126,176.0914
+Gropers Bush Thornbury Road,,Riverton / Aparima,9,Southland,main road,sealed,8,0,84,84,Open Country Awarua,-46.2772,168.0786
+Link Road,,Waharoa,1,Waikato,back road,sealed,0.2,0,84,84,"Waharoa (Fonterra, Open Country)",-37.7649,175.7532
+Campbell Road,,Tokoroa,3,Waikato,back road,sealed,2.4,0,83,83,Olam Tokoroa,-38.244,175.8844
+Salford Street,,Edendale,1,Southland,main road,sealed,0.7,0,82,82,Fonterra Edendale,-46.3103,168.7768
+Edendale Seaward Downs Road,,Edendale,1,Southland,main road,sealed,7.1,0,81,81,Fonterra Edendale,-46.3213,168.7811
+Eltham Road,,Kaponga,10,Taranaki,main road,sealed,29.4,0,80,80,Fonterra Whareroa,-39.4362,174.0439
+Kaitangata Highway,,Balclutha,1,Otago,local main road,sealed,8.7,0,36,80,Fonterra Stirling,-46.2384,169.7526
+Studholme Street,,Morrinsville,1,Waikato,main road,sealed,2.2,0,80,80,Fonterra Morrinsville,-37.6636,175.533
+Hasborough Place,,Balclutha,1,Otago,local main road,sealed,0.7,0,36,80,Fonterra Stirling,-46.2371,169.7517
+Stirling Road,,Stirling,2,Otago,local main road,sealed,1.6,0,34,79,Fonterra Stirling,-46.234,169.772
+Hawes Street,,Waharoa,0,Waikato,back road,sealed,0.1,0,79,79,"Waharoa (Fonterra, Open Country)",-37.756,175.7513
+Pirongia Road,,Te Awamutu,3,Waikato,local main road,sealed,9.2,0,76,76,Fonterra Te Awamutu,-38.0009,175.2964
+Motu Rimu Road,,Invercargill,9,Southland,main road,sealed,8,0,76,76,Open Country Awarua,-46.4829,168.3939
+Arapuni Road,,Kihikihi,2,Waikato,main road,sealed,43.5,0,74,74,Fonterra Te Awamutu,-38.0437,175.3601
+Morrinsville-Tahuna Road,,Morrinsville,2,Waikato,main road,sealed,15.3,0,74,74,Fonterra Morrinsville,-37.646,175.5173
+Whitmore Street,,Kihikihi,0,Waikato,main road,sealed,1.2,0,74,74,Fonterra Te Awamutu,-38.0394,175.3479
+Morrinsville-Walton Road,,Morrinsville,1,Waikato,main road,sealed,1,0,74,74,Fonterra Morrinsville,-37.6654,175.5352
+Thompsons Track,,Rakaia,6,Canterbury,main road,sealed,39.3,0,73,73,Synlait Dunsandel,-43.7584,171.9537
+Hauraki Road,,Kerepēhi,6,Waikato,main road,sealed,14.1,0,73,73,Fonterra Waitoa,-37.3124,175.6078
+Elizabeth Avenue,,Rakaia,0,Canterbury,main road,sealed,0.7,0,73,73,Synlait Dunsandel,-43.7558,172.0234
+Railway Terrace East,,Rakaia,0,Canterbury,main road,sealed,0.7,0,73,73,Synlait Dunsandel,-43.7578,172.019
+Pipiwai Road,,Glenbervie,5,Northland,main road,sealed,31.2,0,72,72,Fonterra Kauri,-35.6752,174.2892
+Rangiotū Road,,Longburn,7,Manawatū-Whanganui,main road,sealed,15.3,0,72,72,Fonterra Longburn,-40.4142,175.4755
+Riverton Otautau Road,,Otautau,11,Southland,main road,sealed,20.3,0,71,71,Open Country Awarua,-46.2341,168.0474
+Waimakariri Gorge Road,72,Waddington,0,Canterbury,main road,part gravel,13.1,7.4,71,71,Fonterra Darfield,-43.3957,172.0344
+Route 72,72,Waddington,0,Canterbury,main road,sealed,0,0,71,71,Fonterra Darfield,-43.3993,172.0323
+Seven Mile Road,,Glenavy,6,Otago,local main road,sealed,11.5,0,58,68,Oceania Dairy Glenavy,-44.9644,171.072
+Scott Road,,Ohawe,2,Taranaki,local main road,sealed,2.9,0,68,68,Fonterra Whareroa,-39.5699,174.2046
+Arapuni Street,,Putāruru,1,Waikato,main road,sealed,1.5,0,68,68,Fonterra Lichfield,-38.0566,175.769
+Princes Street,,Putāruru,1,Waikato,back road,sealed,0.7,0,68,68,Fonterra Lichfield,-38.0563,175.7848
+Pokuru Road,,Te Awamutu,2,Waikato,local main road,sealed,13.7,0,67,67,Fonterra Te Awamutu,-38.0233,175.3144
+Beechey Street,,Pirongia,1,Waikato,local main road,sealed,0.9,0,66,66,Fonterra Te Awamutu,-37.9884,175.2114
+Oeo Road,,Kaponga,11,Taranaki,local main road,sealed,12.5,0,65,65,Fonterra Whareroa,-39.4305,174.022
+Depot Road,72,Sheffield,6,Canterbury,main road,sealed,11.6,0,64,64,Fonterra Darfield,-43.3486,172.0604
+Manaia Road,,Manaia,1,Taranaki,local main road,sealed,17.2,0,63,63,Fonterra Whareroa,-39.5447,174.126
+Ahipaipa Road,,Ohawe,5,Taranaki,local main road,sealed,7.9,0,63,63,Fonterra Whareroa,-39.5423,174.1964
+Tauhuri Street,,Manaia,0,Taranaki,local main road,sealed,0.7,0,63,63,Fonterra Whareroa,-39.5503,174.125
+Opunake Road,,Kaponga,11,Taranaki,main road,sealed,15.5,0,62,62,Fonterra Whareroa,-39.4149,174.0221
+Orini Road,,Taupiri,0,Waikato,back road,sealed,19.7,0,61,61,Open Country Horotiu,-37.6101,175.1924
+Ōtewā Road,,Ōtorohanga,1,Waikato,local main road,sealed,12.6,0,61,61,Fonterra Te Awamutu,-38.1934,175.2085
+Ngahape Road,,Kihikihi,8,Waikato,back road,sealed,11.8,0,61,61,Fonterra Te Awamutu,-38.1116,175.3539
+Main Street,,Otautau,0,Southland,main road,sealed,2.4,0,61,61,Open Country Awarua,-46.1415,167.9961
+Wiremu Road,,Kaponga,12,Taranaki,back road,sealed,26,0,60,60,Fonterra Whareroa,-39.4111,174.0118
+Duncan Road South,,Tapanui,2,Otago,back road,sealed,1.2,0,30,59,Mataura Valley Milk Gore,-45.9435,169.2412
+Packers Road,,Waimate,7,Canterbury,back road,gravel,0.3,0.3,59,59,Fonterra Studholme,-44.7266,171.1264
+Otautau Wreys Bush Road,,Otautau,2,Southland,main road,sealed,11.8,0,58,58,Open Country Awarua,-46.1287,167.9869
+Duncan Road North,,Tapanui,1,Otago,back road,sealed,2.3,0,30,58,Mataura Valley Milk Gore,-45.9333,169.2496
+Station Road,,Tapanui,1,Otago,back road,sealed,1.6,0,30,58,Mataura Valley Milk Gore,-45.9408,169.2449
+Wardville Road,,Waharoa,2,Waikato,local main road,sealed,7.9,0,57,57,"Waharoa (Fonterra, Open Country)",-37.7418,175.7579
+Landsdowne Road,,Waharoa,1,Waikato,local main road,sealed,7,0,57,57,"Waharoa (Fonterra, Open Country)",-37.7655,175.7448
+Normanby Road,,Ohawe,6,Taranaki,local main road,sealed,8.8,0,56,56,Fonterra Whareroa,-39.5277,174.2001
+Kokopu Road,,Maungatapere,9,Northland,local main road,sealed,14.3,0,53,53,Fonterra Kauri,-35.67,174.1981
+Piako Road,,Morrinsville,4,Waikato,main road,sealed,15.2,0,52,52,Fonterra Morrinsville,-37.6682,175.4846
+Withells Road,,Hinds,13,Canterbury,back road,gravel,7.9,7.9,52,52,Fonterra Clandeboye,-44.0438,171.4162
+Waikite Valley Road,,Reporoa,11,Waikato,main road,sealed,18.6,0,51,51,Fonterra Reporoa,-38.3368,176.354
+Morrinsville - Walton Road,,Morrinsville,2,Waikato,local main road,sealed,17.9,0,51,51,Fonterra Morrinsville,-37.6687,175.5433
+Pouto Road,,Dargaville,2,Northland,main road,part gravel,60.9,5,50,50,Fonterra Maungaturoto,-35.9587,173.8688
+Meihana Street,,Tākaka,1,Tasman,local main road,sealed,1,0,0,50,Fonterra Takaka,-40.85,172.8099
+Logan Street,,Dargaville,1,Northland,street,sealed,0.7,0,50,50,Fonterra Maungaturoto,-35.9532,173.8631
+Maronan - Ealing Road,,Hinds,13,Canterbury,back road,sealed,6.6,0,49,49,Fonterra Clandeboye,-44.0438,171.4162
+Factory Road,,Winchester,6,Canterbury,main road,sealed,8.2,0,48,48,Fonterra Clandeboye,-44.184,171.3477
+Lake Road,,Horotiu,3,Waikato,local main road,sealed,7.7,0,48,48,Open Country Horotiu,-37.6831,175.2185
+Mawhitiwhiti Road,,Normanby,2,Taranaki,local main road,sealed,5,0,47,47,Fonterra Whareroa,-39.5279,174.2565
+Whibley Road,,Ōtorohanga,13,Waikato,back road,sealed,3.9,0,45,45,Fonterra Te Awamutu,-38.1695,175.3549
+Argyle Otahuti Road,,Wallacetown,4,Southland,local main road,sealed,16.8,0,44,44,Open Country Awarua,-46.314,168.2497
+Shakespeare Street,,Cambridge,1,Waikato,main road,sealed,2.8,0,43,43,Fonterra Hautapu,-37.895,175.4796
+Ngaroto Road,,Te Awamutu,4,Waikato,back road,sealed,2.8,0,43,43,Fonterra Te Awamutu,-37.9848,175.2989
+Abbot Street,,Putiki,2,Manawatū-Whanganui,local main road,sealed,0.8,0,43,43,Open Country Whanganui,-39.9466,175.0236
+Queen Street,,Cambridge,0,Waikato,main road,sealed,0.6,0,43,43,Fonterra Hautapu,-37.8912,175.4743
+Albert Street,,Cambridge,1,Waikato,main road,sealed,0.5,0,43,43,Fonterra Hautapu,-37.895,175.4761
+Victoria Street,,Cambridge,0,Waikato,main road,sealed,0.3,0,43,43,Fonterra Hautapu,-37.8899,175.4667
+Tirau Road,,Cambridge,1,Waikato,main road,sealed,0.2,0,43,43,Fonterra Hautapu,-37.895,175.4773
+Willoughby Street,,Paeroa,0,Waikato,local main road,sealed,0.2,0,43,43,Fonterra Waitoa,-37.3811,175.6732
+Victoria Street,,Paeroa,0,Waikato,back road,sealed,0.1,0,43,43,Fonterra Waitoa,-37.3827,175.6741
+Hastings Road,,Normanby,5,Taranaki,local main road,part gravel,18.8,2.1,42,42,Fonterra Whareroa,-39.5046,174.2282
+Seaward Downs Gorge Road,,Edendale,8,Southland,local main road,sealed,13,0,42,42,Fonterra Edendale,-46.385,168.7526
+Marotiri Road,,Whakamaru,14,Waikato,back road,sealed,4.9,0,42,42,Open Country Mokai,-38.5346,175.859
+Tainui Bridge Road,,Huntly,1,Waikato,main road,sealed,0.7,0,42,42,Open Country Horotiu,-37.566,175.1532
+Marama Road,,Seddon,0,Marlborough,back road,sealed,0.1,0,42,42,Westland Rolleston,-41.6754,174.0745
+Waiuku Road,,Pukekohe,3,Waikato,main road,sealed,4.6,0,41,41,Open Country Horotiu,-37.2158,174.8815
+West Street,,Pukekohe,1,Waikato,main road,sealed,1.1,0,41,41,Open Country Horotiu,-37.2066,174.8897
+Puni Road,,Pukekohe,2,Waikato,main road,sealed,1,0,41,41,Open Country Horotiu,-37.2102,174.8895
+Massey Avenue,,Pukekohe,0,Waikato,main road,sealed,0.4,0,41,41,Open Country Horotiu,-37.2021,174.9051
+Arawata Street,,Te Awamutu,0,Waikato,main road,sealed,0.4,0,41,41,Fonterra Te Awamutu,-38.0097,175.3264
+Wesley Street,,Pukekohe,0,Waikato,main road,sealed,0.3,0,41,41,Open Country Horotiu,-37.2019,174.9021
+Stadium Drive,,Pukekohe,0,Waikato,main road,sealed,0.1,0,41,41,Open Country Horotiu,-37.2012,174.9082
+Gorge Road Invercargill Highway,,Kennington,7,Southland,main road,sealed,17.6,0,40,40,Open Country Awarua,-46.4509,168.4618
+Ōwairaka Valley Road,,Kihikihi,8,Waikato,local main road,sealed,14.3,0,39,39,Fonterra Te Awamutu,-38.0743,175.428
+East Street,,Feilding,1,Manawatū-Whanganui,main road,sealed,1.5,0,39,39,Fonterra Longburn,-40.2325,175.5735
+Menzies Street,,Westport,1,West Coast,street,sealed,0.4,0,39,39,Westland Hokitika,-41.7649,171.6006
+Ballance Street,,Westport,2,West Coast,street,sealed,0.2,0,39,39,Westland Hokitika,-41.7683,171.6026
+Stafford Street,,Westport,2,West Coast,back road,part gravel,1.8,0.4,38,38,Westland Hokitika,-41.7692,171.6049
+Western Drain Road,,Edgecumbe,4,Bay of Plenty,back road,sealed,7.3,0,37,37,Fonterra Edgecumbe,-38.0139,176.8419
+Old Ferry Road,,Glenavy,6,Canterbury,local main road,sealed,6.6,0,37,37,Oceania Dairy Glenavy,-44.8763,171.0545
+Pikes Point Road,,Glenavy,6,Canterbury,back road,gravel,4.8,4.7,37,37,Oceania Dairy Glenavy,-44.8765,171.0554
+Number 1 Line,,Featherston,6,Wellington,back road,sealed,4.4,0,37,37,Fonterra Pahiatua,-41.1183,175.3885
+Alma Road,,Putiki,2,Manawatū-Whanganui,local main road,sealed,1.2,0,37,37,Open Country Whanganui,-39.9404,175.0276
+Otautau Tuatapere Road,,Otautau,2,Southland,main road,sealed,29.1,0,36,36,Open Country Awarua,-46.1268,167.9771
+Waikaka Road,,Gore,10,Southland,local main road,sealed,14.4,0,25,36,Mataura Valley Milk Gore,-46.0341,169.0308
+Aka Aka Road,,Patumāhoe,8,Waikato,local main road,sealed,9.8,0,36,36,Open Country Horotiu,-37.2622,174.8397
+MacDonald Road,,Te Teko,3,Bay of Plenty,local main road,sealed,5.5,0,36,36,Fonterra Edgecumbe,-38.0444,176.8307
+Homestead Road,,Reporoa,3,Waikato,back road,sealed,2.1,0,36,36,Fonterra Reporoa,-38.4542,176.3216
+Rora Street,,Te Kūiti,0,Waikato,back road,sealed,1,0,36,36,Fonterra Te Awamutu,-38.3372,175.168
+Galatea Road,,Te Teko,9,Bay of Plenty,main road,sealed,48.1,0,35,35,Fonterra Edgecumbe,-38.1142,176.8105
+Kahutara Road,,Featherston,5,Wellington,local main road,sealed,22.2,0,35,35,Fonterra Pahiatua,-41.1538,175.3663
+Green Road,,Rongotea,6,Manawatū-Whanganui,local main road,sealed,4.9,0,35,35,Fonterra Longburn,-40.3017,175.4915
+Horsham Downs Road,,Horotiu,4,Waikato,local main road,sealed,3.2,0,35,35,Open Country Horotiu,-37.6865,175.2349
+Napier Road,,Taupō,3,Waikato,main road,sealed,2.2,0,35,35,Open Country Mokai,-38.7055,176.0916
+Lake Terrace,,Taupō,2,Waikato,main road,sealed,2,0,35,35,Open Country Mokai,-38.6971,176.0814
+Thames Street,,Rongotea,1,Manawatū-Whanganui,local main road,sealed,0.9,0,35,35,Fonterra Longburn,-40.2943,175.4307
+Wairakei Drive,,Taupō,1,Waikato,main road,sealed,0.7,0,35,35,Open Country Mokai,-38.6745,176.0692
+Tongariro Street,,Taupō,0,Waikato,main road,sealed,0.5,0,35,35,Open Country Mokai,-38.683,176.0697
+Tītīraupenga Street,,Taupō,1,Waikato,main road,sealed,0.3,0,35,35,Open Country Mokai,-38.6913,176.0736
+Te Heuheu Street,,Taupō,0,Waikato,local main road,sealed,0.2,0,35,35,Open Country Mokai,-38.6882,176.0724
+Ruapehu Street,,Taupō,0,Waikato,local main road,sealed,0.2,0,35,35,Open Country Mokai,-38.6865,176.0725
+Tamamutu Street,,Taupō,0,Waikato,local main road,sealed,0.2,0,35,35,Open Country Mokai,-38.6857,176.0701
+North Landau Avenue,,Reporoa,2,Waikato,back road,sealed,0,0,35,35,Fonterra Reporoa,-38.4548,176.3274
+Control Gates Bridge,,Taupō,1,Waikato,main road,sealed,0,0,35,35,Open Country Mokai,-38.6809,176.0698
+Cambridge Road,,Kihikihi,3,Waikato,main road,sealed,18.5,0,34,34,Fonterra Te Awamutu,-38.0152,175.3586
+Brydone Glencoe Road,,Edendale,7,Southland,local main road,sealed,17.5,0,34,34,Fonterra Edendale,-46.2519,168.7911
+Geraldine Arundel Road,72,Woodbury,5,Canterbury,main road,sealed,8.8,0,34,34,Fonterra Clandeboye,-44.0337,171.2681
+Bankier Road,,Horotiu,5,Waikato,back road,sealed,5.7,0,34,34,Open Country Horotiu,-37.6854,175.2426
+Park Road,,Te Awamutu,1,Waikato,local main road,sealed,2.1,0,34,34,Fonterra Te Awamutu,-38.0109,175.3341
+Golf Road,,Kihikihi,2,Waikato,main road,sealed,1.1,0,34,34,Fonterra Te Awamutu,-38.0201,175.3471
+George Street,,Te Awamutu,0,Waikato,local main road,sealed,0.2,0,34,34,Fonterra Te Awamutu,-38.0104,175.328
+Broadlands Road,,Reporoa,3,Waikato,local main road,sealed,30.4,0,33,33,Fonterra Reporoa,-38.4597,176.3394
+Ealing Road,,Hinds,13,Canterbury,back road,sealed,14.2,0,33,33,Fonterra Clandeboye,-44.0508,171.4291
+Rowan Road,,Kaponga,7,Taranaki,back road,sealed,11.7,0,33,33,Fonterra Whareroa,-39.4816,174.1117
+Edendale Wyndham Road,,Edendale,2,Southland,main road,sealed,3.1,0,33,33,Fonterra Edendale,-46.3147,168.8064
+Ferry Road,,Edendale,0,Southland,main road,sealed,0.8,0,33,33,Fonterra Edendale,-46.3118,168.7856
+Hokitika - Kaniere Tramway,,Kaniere,1,West Coast,back road,sealed,0.8,0,33,33,Westland Hokitika,-42.7414,170.9972
+Pine Tree Road,,Kaniere,2,West Coast,back road,sealed,0.2,0,33,33,Westland Hokitika,-42.7355,170.9952
+Kaniere Kowhitirangi Road,,Kaniere,0,West Coast,local main road,sealed,18.3,0,32,32,Westland Hokitika,-42.749,171.0097
+Palmer Road,,Kaponga,5,Taranaki,back road,sealed,14.3,0,32,32,Fonterra Whareroa,-39.4717,174.1722
+Orari Station Road,,Orari,1,Canterbury,local main road,sealed,6.4,0,32,32,Fonterra Clandeboye,-44.1314,171.2921
+Stephen Road,,Westport,2,West Coast,back road,sealed,2.4,0,32,32,Westland Hokitika,-41.7636,171.6184
+McKenna Road,,Westport,2,West Coast,back road,part gravel,0.7,0.3,32,32,Westland Hokitika,-41.7673,171.6192
+Hinds - Arundel Road,,Hinds,11,Canterbury,back road,sealed,5,0,31,31,Fonterra Clandeboye,-43.9858,171.4368
+Maihiihi Road,,Ōtorohanga,11,Waikato,back road,sealed,15.3,0.5,30,30,Fonterra Te Awamutu,-38.1927,175.3415
+Cameron Road,,Morrinsville,8,Waikato,local main road,sealed,3.3,0,30,30,Fonterra Morrinsville,-37.5891,175.497
+Harris Street,,Huntly,1,Waikato,local main road,sealed,2,0,30,30,Open Country Horotiu,-37.5487,175.1543
+High Street,,Blenheim,1,Marlborough,main road,sealed,1,0,30,30,Westland Rolleston,-41.5116,173.9465
+Alfred Street,,Blenheim,0,Marlborough,main road,sealed,0.4,0,30,30,Westland Rolleston,-41.5109,173.9587
+Boyce Street,,Blenheim,1,Marlborough,main road,sealed,0.4,0,30,30,Westland Rolleston,-41.5115,173.9424
+Seymour Street,,Blenheim,0,Marlborough,main road,sealed,0.1,0,30,30,Westland Rolleston,-41.5114,173.9546
+Arundel Rakaia Gorge Road,72,Woodbury,10,Canterbury,main road,sealed,31.3,0,29,29,Fonterra Clandeboye,-43.9715,171.3096
+Old Taupo Road,,Tokoroa,4,Waikato,local main road,sealed,25.4,0,29,29,Olam Tokoroa,-38.2498,175.8568
+Wharepuhunga Road,,Kihikihi,8,Waikato,local main road,sealed,18,0,29,29,Fonterra Te Awamutu,-38.111,175.3647
+Ikawai Middle Road,,Glenavy,9,Canterbury,local main road,sealed,10.4,0,29,29,Oceania Dairy Glenavy,-44.8854,170.9935
+Maronan Ealing Road,,Hinds,11,Canterbury,back road,sealed,8.5,0,29,29,Fonterra Clandeboye,-43.9858,171.4369
+Mataura Island Road,,Edendale,8,Southland,local main road,sealed,6.7,0,29,29,Fonterra Edendale,-46.3894,168.7737
+Caledonian Road,,Westport,4,West Coast,back road,sealed,1.2,0,29,29,Westland Hokitika,-41.7604,171.6465
+Douglas Square,,Rongotea,0,Manawatū-Whanganui,local main road,sealed,0.1,0,29,29,Fonterra Longburn,-40.2925,175.4253
+Owaka Highway,,Balclutha,3,Otago,main road,sealed,28.9,0,13,28,Fonterra Stirling,-46.2623,169.7398
+Waerenga Road,,Te Kauwhata,2,Waikato,main road,sealed,14.8,0,28,28,Open Country Horotiu,-37.4058,175.1715
+Pendarves - Rakaia Road,,Rakaia,3,Canterbury,local main road,sealed,12.4,0,28,28,Synlait Dunsandel,-43.7761,171.9947
+Mckinnon Road,,Gore,4,Southland,back road,part gravel,2.7,1,28,28,Mataura Valley Milk Gore,-46.0806,168.983
+Te Kauwhata Road,,Te Kauwhata,2,Waikato,main road,sealed,1.9,0,28,28,Open Country Horotiu,-37.4136,175.1285
+Norton Street,,Te Kōpuru,1,Northland,main road,sealed,1.2,0,28,28,Fonterra Maungaturoto,-36.0291,173.9216
+High Street,,Balclutha,1,Otago,main road,sealed,0.4,0,13,28,Fonterra Stirling,-46.2413,169.731
+Main Road,,Te Kauwhata,0,Waikato,main road,sealed,0.4,0,28,28,Open Country Horotiu,-37.4032,175.1442
+Talbot Street,,Gore,4,Southland,back road,sealed,0,0,28,28,Mataura Valley Milk Gore,-46.0813,168.9832
+Te Kauwhata Roundabout,,Te Kauwhata,2,Waikato,main road,sealed,0,0,28,28,Open Country Horotiu,-37.4142,175.1299
+South Eyre Road,,Oxford,5,Canterbury,local main road,sealed,37.3,0,27,27,Fonterra Darfield,-43.3271,172.1646
+Tariki Road South,,Midhirst,7,Taranaki,back road,sealed,8.8,0,27,27,Fonterra Whareroa,-39.2325,174.2502
+Terrace Road,,Rakaia,7,Canterbury,back road,sealed,7.6,0,27,27,Synlait Dunsandel,-43.6985,172.0714
+Jordan Valley Road,,Hikurangi,1,Northland,local main road,sealed,6.9,0,27,27,Fonterra Kauri,-35.607,174.2807
+Breadings Road,,Rakaia,8,Canterbury,back road,sealed,0.1,0,27,27,Synlait Dunsandel,-43.7028,172.0856
+Clutha Valley Road,,Balclutha,2,Otago,main road,sealed,21.8,0,13,26,Fonterra Stirling,-46.2219,169.7292
+Sharlands Road,,Dunsandel,7,Canterbury,back road,part gravel,14.5,1.3,26,26,Synlait Dunsandel,-43.6817,172.1146
+Weedons Road,,Rolleston,2,Canterbury,main road,sealed,7.2,0,26,26,Westland Rolleston,-43.5891,172.4115
+Waitawheta Road,,Waikino,1,Waikato,local main road,sealed,5.7,0,26,26,Fonterra Waitoa,-37.4173,175.7642
+Meadway Road,,Pirongia,5,Waikato,local main road,sealed,4.1,0,26,26,Fonterra Te Awamutu,-37.9499,175.2414
+Coach Road,,Orari,1,Canterbury,local main road,sealed,3.2,0,26,26,Fonterra Clandeboye,-44.127,171.2874
+Barnego Road,,Balclutha,1,Otago,main road,sealed,1.8,0,13,26,Fonterra Stirling,-46.2342,169.7455
+Rimu Seaward Downs Road,,Edendale,8,Southland,main road,sealed,15.4,0,25,25,Fonterra Edendale,-46.3818,168.7522
+Leeston Dunsandel Road,,Dunsandel,1,Canterbury,local main road,sealed,15.3,0,25,25,Synlait Dunsandel,-43.6665,172.1983
+Tauhei Road,,Morrinsville,9,Waikato,local main road,sealed,14.8,0,25,25,Fonterra Morrinsville,-37.6018,175.4519
+Number 1 Road,,Tātuanui,3,Waikato,back road,sealed,11.4,0,25,25,Fonterra Waitoa,-37.6014,175.6232
+Tahuna-Ohinewai Road,,Tahuna,0,Waikato,local main road,sealed,9.9,0,25,25,Tatua Tatuanui,-37.5004,175.4916
+Glenkenich Road,,Gore,13,Southland,local main road,sealed,7.9,0,14,25,Mataura Valley Milk Gore,-45.995,169.0322
+Rotongata Road,,Arapuni,4,Waikato,back road,sealed,6.7,0,25,25,Fonterra Lichfield,-38.0927,175.6162
+Ferry Street,,Wyndham,1,Southland,main road,sealed,1.9,0,25,25,Fonterra Edendale,-46.3229,168.8323
+Meadow View Lane,,Horotiu,3,Waikato,back road,sealed,0.8,0,25,25,Fonterra Te Rapa,-37.7216,175.2213
+Pukete Road,,Horotiu,4,Waikato,back road,sealed,0.4,0,25,25,Fonterra Te Rapa,-37.7251,175.2209
+Moore Avenue,,Whanganui,2,Manawatū-Whanganui,street,sealed,0.4,0,25,25,Open Country Whanganui,-39.9386,175.0286
+Smithfield Road,,Whanganui,2,Manawatū-Whanganui,back road,sealed,0.3,0,25,25,Open Country Whanganui,-39.9357,175.0272
+Tramway Road,,Dunsandel,0,Canterbury,local main road,sealed,0.2,0,25,25,Synlait Dunsandel,-43.6604,172.1948
+Browns Road,,Dunsandel,0,Canterbury,local main road,sealed,0.1,0,25,25,Synlait Dunsandel,-43.6611,172.193
+Te Pahu Road,,Pirongia,4,Waikato,local main road,sealed,20.1,0,24,24,Fonterra Te Awamutu,-37.9526,175.1926
+Te Puke Highway,,Paengaroa,3,Bay of Plenty,main road,sealed,11.7,0,24,24,Fonterra Edgecumbe,-37.8,176.3976
+Winchester - Geraldine Road,72,Geraldine,4,Canterbury,main road,sealed,6.1,0,24,24,Fonterra Clandeboye,-44.1258,171.2502
+Two Chain Road,,Rolleston,1,Canterbury,local main road,sealed,5.5,0,24,24,Westland Rolleston,-43.5899,172.3719
+Otaua Road,,Waiuku,7,Waikato,local main road,sealed,5,0,24,24,Open Country Horotiu,-37.2932,174.7838
+Te Rapa Road,,Horotiu,5,Waikato,main road,sealed,4.4,0,24,24,Fonterra Te Rapa,-37.7413,175.2267
+Seddon Road,,Waihou,2,Waikato,back road,sealed,4.4,0,24,24,Fonterra Waitoa,-37.5865,175.6557
+Main Road,,Murupara,1,Bay of Plenty,main road,sealed,3.1,0,24,24,Fonterra Reporoa,-38.4648,176.7154
+Tiplady Road,,Geraldine,3,Canterbury,local main road,sealed,2.6,0,24,24,Fonterra Clandeboye,-44.1126,171.2244
+Main Street,72,Oxford,1,Canterbury,main road,sealed,1.9,0,24,24,Fonterra Darfield,-43.299,172.1847
+Izone Drive,,Rolleston,2,Canterbury,back road,sealed,0.6,0,24,24,Westland Rolleston,-43.5848,172.3732
+Jones Road,,Rolleston,1,Canterbury,local main road,sealed,0.2,0,24,24,Westland Rolleston,-43.5894,172.3751
+Maui Street,,Horotiu,4,Waikato,back road,sealed,0.2,0,24,24,Fonterra Te Rapa,-37.7256,175.2197
+McKee Street,,Horotiu,4,Waikato,local main road,sealed,0.1,0,24,24,Fonterra Te Rapa,-37.7271,175.2199
+Rangitaiki River Bridge,,Murupara,1,Bay of Plenty,main road,sealed,0.1,0,24,24,Fonterra Reporoa,-38.4576,176.6972
+Kereone Road,,Morrinsville,3,Waikato,main road,sealed,12,0,23,23,Fonterra Morrinsville,-37.6723,175.5542
+Whiterig Road,,Gore,3,Southland,local main road,sealed,8.8,0,23,23,Mataura Valley Milk Gore,-46.0729,168.9646
+Dudley Road Upper,,Inglewood,1,Taranaki,back road,sealed,8.5,0,23,23,Fonterra Whareroa,-39.1654,174.2101
+Mikkelsen Road,,Waihou,1,Waikato,back road,sealed,4.1,0,23,23,Fonterra Waitoa,-37.5759,175.6892
+Fairfield Road,,Hāwera,1,Taranaki,local main road,sealed,2.1,0,23,23,Fonterra Whareroa,-39.595,174.2854
+Wilkin Street,,Temuka,0,Canterbury,local main road,sealed,0.9,0,23,23,Fonterra Clandeboye,-44.247,171.2839
+Goodfellow Road,,Waihou,0,Waikato,back road,sealed,0.8,0,23,23,Fonterra Waitoa,-37.5748,175.6779
+Domain Avenue,,Temuka,0,Canterbury,local main road,sealed,0.6,0,23,23,Fonterra Clandeboye,-44.2462,171.2799
+First Avenue South,,Waihou,0,Waikato,street,sealed,0.3,0,23,23,Fonterra Waitoa,-37.5748,175.6774
+Hetherington Road,,Huntly,2,Waikato,back road,sealed,22.2,0,22,22,Open Country Horotiu,-37.5459,175.1393
+Roto o Rangi Road,,Cambridge,4,Waikato,local main road,sealed,11.3,0,22,22,Fonterra Hautapu,-37.9262,175.4763
+Koheroa Road,,Pōkeno,4,Waikato,local main road,sealed,10.8,0,22,22,Open Country Horotiu,-37.2786,175.0486
+Pinfold Road,,Woodville,1,Manawatū-Whanganui,local main road,sealed,9.5,0,22,22,Fonterra Pahiatua,-40.34,175.8801
+Rotherham Road South,70,Culverden,3,Canterbury,main road,sealed,7.7,0,22,22,Westland Rolleston,-42.7484,172.8691
+Mowbray Road,,Waharoa,1,Waikato,local main road,sealed,6.5,0,22,22,"Waharoa (Fonterra, Open Country)",-37.7587,175.7631
+Jacksons Road,,Woodbourne,2,Marlborough,local main road,sealed,3.6,0,22,22,Westland Rolleston,-41.4962,173.8771
+Boundary Road,,Invercargill,7,Southland,main road,sealed,3.4,0,22,22,Open Country Awarua,-46.4637,168.3994
+McDougalls Road,,Hinds,11,Canterbury,back road,sealed,3.3,0,22,22,Fonterra Clandeboye,-43.9201,171.4915
+Lamb Street,,Cambridge,3,Waikato,local main road,sealed,0.7,0,22,22,Fonterra Hautapu,-37.9173,175.4716
+Rotherham Road,70,Culverden,3,Canterbury,main road,sealed,0,0,22,22,Westland Rolleston,-42.7488,172.8678
+Main Rakaia Road,,Rakaia,3,Canterbury,local main road,sealed,14.8,0,21,21,Synlait Dunsandel,-43.7348,172.0493
+Mangorei Road,,New Plymouth,5,Taranaki,back road,sealed,11.2,0,21,21,Fonterra Whareroa,-39.0985,174.1001
+Whitikahu Road,,Gordonton,2,Waikato,local main road,sealed,8.7,0,21,21,Open Country Horotiu,-37.654,175.2941
+Pukekauri Road,,Waikino,2,Waikato,local main road,sealed,6.7,0,21,21,Fonterra Waitoa,-37.4213,175.7654
+Junction Road,,Hinds,12,Canterbury,back road,sealed,5.8,0,21,21,Fonterra Clandeboye,-44.0783,171.466
+Henley-Berwick Road,,Waihola,7,Otago,main road,sealed,5.4,0,16,21,Fonterra Stirling,-45.9734,170.1534
+Boundary Road,,Lincoln,3,Canterbury,local main road,sealed,5.1,0,21,21,Westland Rolleston,-43.623,172.457
+Upper Taumaha Road,,Pātea,12,Taranaki,back road,sealed,2.8,0,21,21,Fonterra Whareroa,-39.6588,174.4079
+Reporoa Road,,Reporoa,1,Waikato,back road,sealed,2.2,0,21,21,Fonterra Reporoa,-38.4316,176.3309
+Gilmour Street,,Waihī,0,Waikato,main road,sealed,0.2,0,21,21,Fonterra Waitoa,-37.3894,175.8444
+Oxford Road,72,Oxford,3,Canterbury,main road,sealed,16.7,0,20,20,Fonterra Darfield,-43.3006,172.2378
+Mataura Island Fortrose Road,,Wyndham,12,Southland,local main road,sealed,16.6,0,20,20,Fonterra Edendale,-46.435,168.7984
+Mossop Road,,Tokoroa,1,Waikato,back road,sealed,15.5,0,20,20,Olam Tokoroa,-38.2234,175.8764
+Forest Road,,Kinloch,15,Waikato,back road,sealed,14.6,0,20,20,Open Country Mokai,-38.5289,175.9204
+Te Kawa Road,,Ōtorohanga,10,Waikato,back road,sealed,13.8,0,20,20,Fonterra Te Awamutu,-38.0976,175.2274
+Mayfield Valetta Road,,Mount Somers,11,Canterbury,main road,sealed,9.3,0,20,20,Synlait Dunsandel,-43.7371,171.5334
+Boundary Road,,Otautau,14,Southland,local main road,sealed,7.4,0,20,20,Open Country Awarua,-46.2063,168.1482
+Front Miranda Road,,Ngatea,10,Waikato,main road,sealed,7.3,0,20,20,Tatua Tatuanui,-37.2372,175.3846
+Dunn Road,,Ruawai,2,Northland,back road,part gravel,6.7,0.3,20,20,Fonterra Maungaturoto,-36.1197,174.012
+Settlers Road,,Reporoa,0,Waikato,local main road,sealed,3.4,0,20,20,Fonterra Reporoa,-38.4353,176.3414
+Devery Road,,Tūātapere,14,Southland,main road,sealed,1.7,0,20,20,Open Country Awarua,-46.0535,167.827
+Pope Terrace,,Cambridge,1,Waikato,main road,sealed,1,0,20,20,Fonterra Hautapu,-37.9006,175.4718
+Brough Street,,Palmerston,1,Otago,street,sealed,0.5,0,2,20,Oceania Dairy Glenavy,-45.4797,170.7146
+Pitt Street,,Palmerston North,0,Manawatū-Whanganui,main road,sealed,0.3,0,20,20,Fonterra Longburn,-40.3588,175.6072
+Cook Street,,Cambridge,1,Waikato,main road,sealed,0.3,0,20,20,Fonterra Hautapu,-37.8999,175.4745
+Stour Street,,Palmerston,1,Otago,street,sealed,0.1,0,2,20,Oceania Dairy Glenavy,-45.4806,170.7204
+Muir Street,,Palmerston,1,Otago,street,gravel,0.1,0.1,2,20,Oceania Dairy Glenavy,-45.4806,170.7204
+Horse Range Road,,Palmerston,1,Otago,local main road,sealed,0,0,2,20,Oceania Dairy Glenavy,-45.4809,170.722
+Rakaia Terrace Road,,Rakaia,7,Canterbury,local main road,part gravel,21.7,8.6,19,19,Synlait Dunsandel,-43.6936,171.9986
+Paparoa - Oakleigh Road,,Paparoa,1,Northland,local main road,sealed,21.1,0.1,19,19,Fonterra Maungaturoto,-36.0885,174.2395
+Tutukau Road,,Reporoa,7,Waikato,local main road,sealed,20.1,0,19,19,Fonterra Reporoa,-38.4847,176.2897
+Old Coach Road,,Pukehina Beach,9,Bay of Plenty,local main road,sealed,17.7,0,19,19,Fonterra Edgecumbe,-37.8343,176.5904
+Bayley Road,,Kihikihi,11,Waikato,local main road,sealed,14.7,0,19,19,Fonterra Te Awamutu,-38.1076,175.4403
+Maungakaramea Road,,Maungatapere,8,Northland,local main road,sealed,10.5,0,19,19,Fonterra Kauri,-35.7981,174.2811
+St Leonards Road,,Culverden,1,Canterbury,local main road,sealed,9,0,19,19,Westland Rolleston,-42.7742,172.8662
+Whirinaki Road,,Murupara,3,Bay of Plenty,local main road,sealed,8.7,0,19,19,Fonterra Reporoa,-38.4728,176.7278
+Mangapai Road,,Maungakaramea,10,Northland,local main road,sealed,8,0,19,19,Fonterra Kauri,-35.8351,174.3099
+Whakamara Road,,Hāwera,9,Taranaki,back road,sealed,5.1,0,19,19,Fonterra Whareroa,-39.63,174.3792
+Walkers Road,,Rolleston,3,Canterbury,local main road,sealed,0.8,0,19,19,Westland Rolleston,-43.5995,172.3504
+Rerewhakaaitu Road,,Kāingaroa Forest,15,Waikato,local main road,sealed,0.4,0,19,19,Fonterra Reporoa,-38.3176,176.444
+Little Wanganui Bridge,67,Karamea,14,West Coast,main road,sealed,0.1,0,19,19,Westland Hokitika,-41.3749,172.0926
+Acton Road,,Rakaia,3,Canterbury,back road,sealed,19.6,0,18,18,Synlait Dunsandel,-43.7724,172.0515
+Otautau Nightcaps Road,,Otautau,3,Southland,local main road,sealed,10.3,0,18,18,Open Country Awarua,-46.1165,167.9956
+Glenkenich Road,,Tapanui,13,Otago,local main road,sealed,8.3,0,9,18,Mataura Valley Milk Gore,-45.9419,169.0969
+Wani Road,,Paeroa,5,Waikato,back road,sealed,8,0,18,18,Fonterra Waitoa,-37.3834,175.609
+Totman Road,,Tīrau,4,Waikato,local main road,sealed,7.5,0,18,18,Fonterra Tirau,-37.9395,175.754
+Waihekau Road,,Waihou,4,Waikato,back road,sealed,7.3,0,18,18,Fonterra Waitoa,-37.5994,175.7087
+Ngarua Road,,Waihou,4,Waikato,local main road,sealed,6.5,0,18,18,Fonterra Waitoa,-37.596,175.6362
+Poripori Road,,Tauriko,5,Bay of Plenty,local main road,sealed,6.2,0,18,18,Fonterra Tirau,-37.7522,176.0511
+Dalbeth Road,,Ngongotahā,4,Bay of Plenty,back road,sealed,5.8,0,18,18,Fonterra Tirau,-38.0703,176.1676
+Rerewhakaaitu Road,,Kāingaroa Forest,14,Bay of Plenty,local main road,sealed,4.8,0,18,18,Fonterra Reporoa,-38.3158,176.4562
+McCabe Road,,Waihou,1,Waikato,back road,sealed,3.2,0,18,18,Fonterra Waitoa,-37.5688,175.6841
+Pearsons Road,,Putāruru,6,Waikato,back road,sealed,2.7,0,18,18,Fonterra Lichfield,-38.0573,175.714
+Birch Road,,Reporoa,0,Waikato,back road,sealed,1.4,0,18,18,Fonterra Reporoa,-38.4329,176.3453
+Pohlen Road,,Matamata,3,Waikato,back road,sealed,1.1,0,18,18,"Waharoa (Fonterra, Open Country)",-37.785,175.7623
+Michael Street,,Rakaia,1,Canterbury,street,sealed,0.7,0,18,18,Synlait Dunsandel,-43.7566,172.0334
+Wreys Bush-Mossburn Road,,Nightcaps,7,Southland,main road,sealed,34.5,0,17,17,Open Country Awarua,-45.9939,168.1087
+Maungatautari Road,,Tīrau,9,Waikato,local main road,sealed,18.7,0,17,17,Fonterra Tirau,-37.9488,175.6558
+Hundred Line Road East,,Winton,9,Southland,local main road,sealed,12.8,0,17,17,Open Country Awarua,-46.0568,168.3126
+Tower Road,,Matamata,2,Waikato,local main road,sealed,12.5,0,17,17,"Waharoa (Fonterra, Open Country)",-37.8076,175.7936
+Corbett Road,,Reporoa,13,Waikato,local main road,sealed,9.2,0,17,17,Fonterra Reporoa,-38.3237,176.2931
+Piakoiti Road,,Waharoa,7,Waikato,back road,sealed,6.7,0,17,17,"Waharoa (Fonterra, Open Country)",-37.7497,175.6779
+Molloys Road,,Waimate,7,Canterbury,local main road,sealed,5.7,0,17,17,Fonterra Studholme,-44.7215,171.1241
+Plain Road,,Collingwood,3,Tasman,back road,gravel,5.4,5.4,0,17,Fonterra Takaka,-40.7016,172.6701
+Grove Bush Woodlands Road,,Woodlands,6,Southland,local main road,sealed,4.9,0,17,17,Fonterra Edendale,-46.3144,168.5051
+Waharoa Road East,,Matamata,1,Waikato,local main road,sealed,3.7,0,17,17,"Waharoa (Fonterra, Open Country)",-37.8017,175.769
+Maraeroa Road,,Mamaku,5,Bay of Plenty,local main road,sealed,3.1,0,17,17,Fonterra Tirau,-38.0496,176.0756
+Sing Road,,Ōhaupō,6,Waikato,back road,sealed,3.1,0,17,17,Fonterra Te Awamutu,-37.961,175.271
+Tawhiti Road,,Hāwera,1,Taranaki,local main road,sealed,2.8,0,17,17,Fonterra Whareroa,-39.5835,174.2894
+Resolution Drive,,Horotiu,5,Waikato,main road,sealed,2.2,0,17,17,Open Country Horotiu,-37.7058,175.2509
+Rawhiti Avenue,,Matamata,0,Waikato,local main road,sealed,1.4,0,17,17,"Waharoa (Fonterra, Open Country)",-37.8077,175.7745
+Princes Street,,Hāwera,1,Taranaki,local main road,sealed,1.1,0,17,17,Fonterra Whareroa,-39.5942,174.2819
+Main Street,,Edgecumbe,0,Bay of Plenty,local main road,sealed,0.9,0,17,17,Fonterra Edgecumbe,-37.9775,176.8292
+Vospers Road,,Putāruru,7,Waikato,back road,sealed,0.7,0,17,17,Fonterra Lichfield,-38.1087,175.8204
+Horsham Downs Link,,Horotiu,5,Waikato,local main road,sealed,0.5,0,17,17,Open Country Horotiu,-37.7037,175.2521
+King Street,,Temuka,0,Canterbury,main road,sealed,0.4,0,17,17,Fonterra Clandeboye,-44.2482,171.2781
+Puketitiri Road,,Taradale,13,Hawke's Bay,local main road,sealed,24.1,0,16,16,Open Country Mokai,-39.4478,176.7477
+Tahuna Road,,Huntly,8,Waikato,local main road,sealed,19,0,16,16,Open Country Horotiu,-37.4896,175.1614
+Ararua Road,,Paparoa,5,Northland,local main road,part gravel,17,9.2,16,16,Fonterra Maungaturoto,-36.1215,174.1904
+Glengarry Road,,Whirinaki,13,Hawke's Bay,back road,sealed,15,0,16,16,Open Country Mokai,-39.3995,176.7441
+Rutherfurd Road,,Taupiri,6,Waikato,back road,sealed,8.9,0,16,16,Open Country Horotiu,-37.5702,175.2363
+Rawhitiroa Road,,Eltham,1,Taranaki,local main road,sealed,8.7,0,16,16,Fonterra Whareroa,-39.4305,174.311
+Patiki Road,,Ōpunake,8,Taranaki,local main road,sealed,8.5,0,16,16,Fonterra Whareroa,-39.4985,173.9362
+Maronan Road,,Hinds,11,Canterbury,local main road,sealed,7.2,0,16,16,Fonterra Clandeboye,-43.9199,171.4914
+Te Teko Road,,Edgecumbe,1,Bay of Plenty,local main road,sealed,6.8,0,16,16,Fonterra Edgecumbe,-37.9846,176.8285
+Matuku Road,,Morrinsville,5,Waikato,back road,sealed,6.7,0,16,16,Fonterra Morrinsville,-37.6699,175.4746
+Hangawera Road,,Morrinsville,2,Waikato,back road,sealed,6.1,0,16,16,Fonterra Morrinsville,-37.6443,175.5072
+Hursthouse Road,,Pātea,13,Taranaki,back road,sealed,5.6,0,16,16,Fonterra Whareroa,-39.6492,174.4269
+Strathmore Road,,Reporoa,4,Waikato,back road,sealed,5.2,0,16,16,Fonterra Reporoa,-38.4708,176.338
+Rockdale Road,,Invercargill,5,Southland,main road,sealed,4.4,0,16,16,Open Country Awarua,-46.4433,168.3993
+Stanley Road South,,Te Aroha,4,Waikato,local main road,sealed,4.3,0,16,16,Fonterra Waitoa,-37.5775,175.7227
+Crawford Road,,Tauriko,3,Bay of Plenty,local main road,sealed,3.6,0,16,16,Fonterra Tirau,-37.732,176.0679
+Junction Road,,Te Puna,4,Bay of Plenty,back road,part gravel,2.7,1.6,16,16,Fonterra Tirau,-37.7179,176.0549
+Henderson Road,,Gordonton,6,Waikato,back road,sealed,2,0,16,16,Open Country Horotiu,-37.7012,175.2578
+Hokianga Road,,Dargaville,0,Northland,local main road,sealed,2,0,16,16,Fonterra Maungaturoto,-35.941,173.8682
+Kells Lane,,Putāruru,7,Waikato,back road,part gravel,1.1,0.1,16,16,Fonterra Lichfield,-38.1067,175.8113
+King Edward Street,,Eltham,0,Taranaki,local main road,sealed,0.9,0,16,16,Fonterra Whareroa,-39.4297,174.3081
+Coppermine Road,,Woodville,9,Manawatū-Whanganui,local main road,sealed,0.6,0,16,16,Fonterra Pahiatua,-40.2636,175.9179
+Lake Brunner Road,,Moana,17,West Coast,main road,sealed,28.7,0,15,15,Westland Hokitika,-42.733,171.4856
+Waihue Road,,Dargaville,4,Northland,local main road,part gravel,22.8,10.6,15,15,Fonterra Maungaturoto,-35.9138,173.8458
+Jack Henry Road,,Tokoroa,4,Waikato,back road,part gravel,18.1,9.2,15,15,Olam Tokoroa,-38.24,175.8363
+Miller Road,,Clinton,13,Otago,local main road,sealed,12.8,0,5,15,Mataura Valley Milk Gore,-46.108,169.2747
+Himatangi Block Road,,Foxton,11,Manawatū-Whanganui,back road,sealed,9.2,0,15,15,Fonterra Longburn,-40.4128,175.3923
+Mangawhero Road,,Ōtorohanga,2,Waikato,back road,sealed,8.8,0,15,15,Fonterra Te Awamutu,-38.2057,175.22
+Opua Road,,Ōpunake,4,Taranaki,back road,sealed,8.1,0,15,15,Fonterra Whareroa,-39.419,173.8413
+Lichfield Road,,Putāruru,6,Waikato,back road,sealed,6.7,0,15,15,Fonterra Lichfield,-38.1028,175.8029
+Old Tauranga Road,,Waihī,3,Waikato,main road,sealed,6.2,0,15,15,Fonterra Waitoa,-37.4191,175.823
+Apiti Road,,Kimbolton,2,Manawatū-Whanganui,local main road,sealed,6,0,15,15,Fonterra Longburn,-40.0418,175.7871
+Lochiel Bridge Road,,Winton,7,Southland,local main road,sealed,5.3,0,15,15,Open Country Awarua,-46.2054,168.3401
+Homestead Road,,Ōamaru,3,Otago,local main road,sealed,3.4,0,10,15,Oceania Dairy Glenavy,-45.0739,170.9452
+Redcastle Road,,Ōamaru,5,Otago,local main road,sealed,2.7,0,10,15,Oceania Dairy Glenavy,-45.058,170.9733
+Ardgowan Road,,Ōamaru,4,Otago,local main road,sealed,2.3,0,10,15,Oceania Dairy Glenavy,-45.0646,170.9671
+Allangrange Road,,Clinton,18,Otago,main road,sealed,1.7,0,9,15,Fonterra Stirling,-46.0934,169.5506
+Frankton Road,,Waihī,3,Waikato,main road,sealed,1.7,0,15,15,Fonterra Waitoa,-37.4187,175.8224
+Armadale Road,,Waharoa,9,Waikato,back road,sealed,1.6,0,15,15,"Waharoa (Fonterra, Open Country)",-37.693,175.8105
+Edward Street,,Lincoln,1,Canterbury,main road,sealed,1.5,0,15,15,Westland Rolleston,-43.6437,172.4978
+Pearson Road,,Arapuni,4,Waikato,back road,sealed,1.1,0,15,15,Fonterra Lichfield,-38.0634,175.6914
+East Belt,,Lincoln,0,Canterbury,street,sealed,0.4,0,15,15,Westland Rolleston,-43.6377,172.4881
+Allangrange Road Bridge,,Clinton,17,Otago,main road,sealed,0.2,0,9,15,Fonterra Stirling,-46.1002,169.5315
+James Street,,Lincoln,0,Canterbury,main road,sealed,0.2,0,15,15,Westland Rolleston,-43.6363,172.489
+Punt Road,,Clinton,16,Otago,main road,sealed,0.1,0,9,15,Fonterra Stirling,-46.1012,169.5282
+Parewanui Road,,Bulls,1,Manawatū-Whanganui,local main road,sealed,17.2,0,14,14,Fonterra Longburn,-40.1812,175.3714
+Top Grass Road,,Woodville,11,Manawatū-Whanganui,local main road,sealed,16.8,0,14,14,Fonterra Pahiatua,-40.2493,175.9238
+Collingwood-Bainham Main Road,,Parapara,5,Tasman,back road,sealed,16.5,0,0,14,Fonterra Takaka,-40.7292,172.6292
+Ranfurly - Patearoa Road,,Ranfurly,4,Otago,local main road,sealed,16.4,0,2,14,Oceania Dairy Glenavy,-45.1636,170.0991
+Oporo Flat Road,,Winton,8,Southland,local main road,sealed,13.3,0,14,14,Open Country Awarua,-46.2093,168.2794
+Weston - Ngapara Road,,Ōamaru,5,Otago,local main road,sealed,12.5,0,10,14,Oceania Dairy Glenavy,-45.0785,170.9088
+Poplar Road,,Hinds,9,Canterbury,back road,part gravel,12.1,4.7,14,14,Fonterra Clandeboye,-44.08,171.5386
+Miranda Road,,Kaiaua,9,Waikato,main road,sealed,11.7,0,14,14,Tatua Tatuanui,-37.1886,175.319
+Alexandra Road,,Waihou,6,Waikato,local main road,sealed,11.7,0,14,14,Fonterra Waitoa,-37.6037,175.7329
+Aria Road,,Piopio,1,Waikato,local main road,sealed,11.6,0,14,14,Fonterra Te Awamutu,-38.4764,175.0148
+Isleworth Road,,Hinds,3,Canterbury,back road,sealed,10.1,0,14,14,Fonterra Clandeboye,-44.0255,171.5839
+Huihuitaha Road,,Arapuni,3,Waikato,back road,sealed,8.4,0,14,14,Fonterra Lichfield,-38.0687,175.6824
+Old Te Kuiti Road,,Ōtorohanga,1,Waikato,local main road,sealed,7.6,0,14,14,Fonterra Te Awamutu,-38.1991,175.2111
+Dunsandel and Brookside Road,,Dunsandel,1,Canterbury,back road,sealed,7.4,0,14,14,Synlait Dunsandel,-43.667,172.1994
+Greenvale Road,,Tapanui,9,Otago,local main road,sealed,6.9,0,6,14,Mataura Valley Milk Gore,-45.9117,169.1527
+Cheal Road,,Eltham,4,Taranaki,back road,sealed,6.8,0,14,14,Fonterra Whareroa,-39.3948,174.3205
+Ohaaki Road,,Reporoa,12,Waikato,back road,sealed,5.2,0,14,14,Fonterra Reporoa,-38.54,176.3107
+Boyd Road,,Gordonton,4,Waikato,back road,sealed,4.2,0,14,14,Open Country Horotiu,-37.688,175.2715
+Calico Line,,Marton,1,Manawatū-Whanganui,main road,sealed,3.4,0,14,14,Open Country Whanganui,-40.0641,175.3856
+Zig Zag Road,,Cambridge,4,Waikato,local main road,sealed,3.4,0,14,14,Fonterra Hautapu,-37.8561,175.4536
+Thomas Road,,Waihou,2,Waikato,back road,sealed,2.7,0,14,14,Fonterra Waitoa,-37.5847,175.6584
+Horotiu Bridge Road,,Horotiu,1,Waikato,local main road,sealed,1.1,0,14,14,Open Country Horotiu,-37.6973,175.207
+Baker Road,,Egmont Village,6,Taranaki,back road,sealed,1,0,14,14,Fonterra Whareroa,-39.1264,174.0856
+Skerman Street,,Marton,1,Manawatū-Whanganui,local main road,sealed,0.7,0,14,14,Open Country Whanganui,-40.0622,175.374
+Charles Street,,Ōamaru,4,Otago,local main road,sealed,0.7,0,10,14,Oceania Dairy Glenavy,-45.0794,170.9252
+Devil's Boots Road,,Parapara,5,Tasman,back road,gravel,0.6,0.6,0,14,Fonterra Takaka,-40.7291,172.6364
+Bond Street,,Marton,1,Manawatū-Whanganui,local main road,sealed,0.5,0,14,14,Open Country Whanganui,-40.062,175.3741
+Main Street,,Ōamaru,5,Otago,local main road,sealed,0.5,0,10,14,Oceania Dairy Glenavy,-45.0787,170.9181
+Knox Street,,Ranfurly,1,Otago,street,gravel,0.4,0.4,2,14,Oceania Dairy Glenavy,-45.1216,170.0954
+Ruru Street,,Piopio,0,Waikato,local main road,sealed,0.2,0,14,14,Fonterra Te Awamutu,-38.4667,175.0156
+Ohai Clifden Highway,,Tūātapere,14,Southland,main road,sealed,20.4,0,13,13,Open Country Awarua,-46.0489,167.8199
+Riversdale-Waikaia Road,,Riversdale,2,Southland,local main road,sealed,14.5,0,13,13,Mataura Valley Milk Gore,-45.8874,168.7495
+Rangiātea Road,,Ōtorohanga,11,Waikato,back road,sealed,12.9,0,13,13,Fonterra Te Awamutu,-38.1908,175.3347
+Upper Ball Road,,Pātea,10,Taranaki,local main road,sealed,11.2,0,13,13,Fonterra Whareroa,-39.6653,174.4466
+Upper Kaharoa Road,,Pātea,3,Taranaki,back road,sealed,10.4,0,13,13,Fonterra Whareroa,-39.7463,174.5084
+Carrington Road,,Egmont Village,6,Taranaki,local main road,sealed,9.6,0,13,13,Fonterra Whareroa,-39.1263,174.0759
+Upper Kina Road,,Ōpunake,9,Taranaki,back road,sealed,8.2,0,13,13,Fonterra Whareroa,-39.3837,173.818
+Goulds Road,,Rolleston,4,Canterbury,local main road,sealed,8.1,0,13,13,Westland Rolleston,-43.6333,172.3782
+Toko Road,,Stratford,10,Taranaki,back road,sealed,7.2,0,13,13,Fonterra Whareroa,-39.3394,174.3949
+Climie Road,,Stratford,4,Taranaki,back road,sealed,6.3,0,13,13,Fonterra Whareroa,-39.3757,174.2641
+Spar Bush Winton Road,,Winton,8,Southland,back road,sealed,5.9,0,13,13,Open Country Awarua,-46.1978,168.2622
+Lower Hunter Road,,Eltham,6,Taranaki,back road,sealed,5.7,0,13,13,Fonterra Whareroa,-39.4694,174.2515
+Ryburn Road,,Ōhaupō,4,Waikato,back road,sealed,5,0,13,13,Fonterra Te Awamutu,-37.9347,175.2723
+Waverley Road,,Eureka,5,Waikato,local main road,sealed,4.3,0,13,13,Fonterra Morrinsville,-37.6983,175.4106
+Durham Road Lower,,Inglewood,3,Taranaki,back road,sealed,4.3,0,13,13,Fonterra Whareroa,-39.1795,174.2254
+Dunns Crossing Road,,Rolleston,3,Canterbury,main road,sealed,4.1,0,13,13,Westland Rolleston,-43.607,172.3565
+Okauia Springs Road,,Matamata,4,Waikato,back road,sealed,3.8,0,13,13,"Waharoa (Fonterra, Open Country)",-37.7931,175.8105
+Maraeroa Road,,Mamaku,3,Waikato,local main road,sealed,1.9,0,13,13,Fonterra Tirau,-38.072,176.076
+Bridge Street,,Eltham,1,Taranaki,main road,sealed,1.3,0,13,13,Fonterra Whareroa,-39.4305,174.2943
+Wagstaff Road,,Te Aroha,4,Waikato,back road,part gravel,0.9,0.7,13,13,Fonterra Waitoa,-37.5775,175.7234
+Waimea Street,1,New Plymouth,3,Taranaki,main road,sealed,0.9,0,13,13,Fonterra Whareroa,-39.0801,174.0574
+Brois Street,1,New Plymouth,3,Taranaki,main road,sealed,0.9,0,13,13,Fonterra Whareroa,-39.0808,174.0677
+Huatoki Street,1,New Plymouth,2,Taranaki,main road,sealed,0.7,0,13,13,Fonterra Whareroa,-39.0784,174.0765
+Tukapa Street,1,New Plymouth,3,Taranaki,main road,sealed,0.6,0,13,13,Fonterra Whareroa,-39.0797,174.0538
+Coronation Avenue,1,New Plymouth,2,Taranaki,main road,sealed,0.5,0,13,13,Fonterra Whareroa,-39.076,174.0891
+Hori Street,1,New Plymouth,2,Taranaki,main road,sealed,0.4,0,13,13,Fonterra Whareroa,-39.0776,174.0824
+Upjohn Street,1,New Plymouth,2,Taranaki,main road,sealed,0.4,0,13,13,Fonterra Whareroa,-39.0774,174.085
+Route 1,1,New Plymouth,2,Taranaki,main road,sealed,0.1,0,13,13,Fonterra Whareroa,-39.0773,174.0843
+Carrington Street,1,New Plymouth,2,Taranaki,main road,sealed,0.1,0,13,13,Fonterra Whareroa,-39.0783,174.08
+Ealing - Montalto Road,,Woodbury,16,Canterbury,back road,sealed,20.9,0,12,12,Fonterra Clandeboye,-43.9301,171.3449
+Tarata Road,,Inglewood,2,Taranaki,back road,sealed,18.6,0,12,12,Fonterra Whareroa,-39.1544,174.2336
+Te Aroha - Gordon Road,,Te Aroha,4,Waikato,back road,sealed,14.1,0,12,12,Fonterra Waitoa,-37.569,175.745
+Limehills Browns Road,,Winton,8,Southland,back road,sealed,13.4,0,12,12,Fonterra Edendale,-46.15,168.4263
+Woodlands Road,,Morrinsville,7,Waikato,back road,sealed,12.8,0,12,12,Fonterra Morrinsville,-37.6436,175.4563
+Hukerenui Road,,Hikurangi,5,Northland,local main road,sealed,12.7,0,12,12,Fonterra Kauri,-35.5936,174.2313
+Manawaru Road,,Waharoa,8,Waikato,local main road,sealed,11.9,0,12,12,"Waharoa (Fonterra, Open Country)",-37.6951,175.8044
+Oroua Valley Road,,Kimbolton,6,Manawatū-Whanganui,local main road,sealed,11.7,0,12,12,Fonterra Longburn,-40.0276,175.8324
+Bristol Road,,Inglewood,3,Taranaki,back road,sealed,10.7,0,12,12,Fonterra Whareroa,-39.1485,174.244
+Puahue Road,,Kihikihi,3,Waikato,back road,sealed,9.9,0,12,12,Fonterra Te Awamutu,-38.0198,175.3649
+Maronan - Valetta Road,,Hinds,10,Canterbury,back road,sealed,9.1,0,12,12,Fonterra Clandeboye,-43.9147,171.5246
+Mangatutu Road,,Kihikihi,20,Waikato,back road,sealed,7.5,0,12,12,Fonterra Te Awamutu,-38.1962,175.4547
+Beaconsfield Road,,Midhirst,1,Taranaki,local main road,sealed,7.4,0,12,12,Fonterra Whareroa,-39.2908,174.2765
+Drummond Heddon Bush Road,,Otautau,12,Southland,local main road,sealed,7.2,0,12,12,Open Country Awarua,-46.1399,168.1511
+Rolleston Road,,Milford Huts,8,Canterbury,back road,sealed,7.2,0,12,12,Fonterra Clandeboye,-44.2095,171.381
+Rotowaro Road,,Huntly,2,Waikato,local main road,sealed,6.7,0,12,12,Open Country Horotiu,-37.5686,175.1476
+Ngutunui Road,,Pirongia,10,Waikato,local main road,sealed,6.7,0,12,12,Fonterra Te Awamutu,-38.0651,175.1491

@@ -1,0 +1,100 @@
+road,ref,near,near_km,region,type,surface,km,km_gravel,sheds,sheds_with_estimates,towards,lat,lon
+State Highway 2,SH 2,Norsewood,5,Hawke's Bay,state highway,sealed,32.2,0,40,40,Fonterra Pahiatua,-40.0381,176.2547
+State Highway 5,SH 5,Waitahanui,18,Hawke's Bay,state highway,sealed,11.4,0,34,34,Open Country Mokai,-38.8399,176.2807
+Napier Taupō Road,SH 5,Waitahanui,16,Hawke's Bay,state highway,sealed,1.3,0,34,34,Open Country Mokai,-38.8132,176.259
+State Highway 50,SH 50,Takapau,2,Hawke's Bay,state highway,sealed,56.2,0,30,30,Fonterra Pahiatua,-40.0171,176.324
+State Highway 5,SH 5,Whirinaki,32,Hawke's Bay,state highway,sealed,56.2,0,29,29,Open Country Mokai,-39.174,176.6252
+Puketitiri Road,,Taradale,13,Hawke's Bay,local main road,sealed,24.1,0,16,16,Open Country Mokai,-39.4478,176.7477
+Glengarry Road,,Whirinaki,13,Hawke's Bay,back road,sealed,15,0,16,16,Open Country Mokai,-39.3995,176.7441
+State Highway 2,SH 2,Whirinaki,12,Hawke's Bay,state highway,sealed,100.4,0,12,12,Open Country Mokai,-39.2666,176.8819
+Eskdale Drive,SH 5,Whirinaki,2,Hawke's Bay,state highway,sealed,2.4,0,12,12,Open Country Mokai,-39.3955,176.8759
+Main North Road,SH 2,Whirinaki,2,Hawke's Bay,state highway,sealed,0.2,0,12,12,Open Country Mokai,-39.3941,176.877
+Ashley Clinton Road,,Takapau,6,Hawke's Bay,back road,sealed,7.5,0,6,6,Fonterra Pahiatua,-39.9791,176.3075
+Hawkston Road,,Whirinaki,27,Hawke's Bay,back road,part gravel,7,5,5,5,Open Country Mokai,-39.3287,176.582
+Paget Road,,Takapau,3,Hawke's Bay,back road,unknown,6.8,0,5,5,Fonterra Pahiatua,-40.0082,176.3242
+Takapau Road,SH 2,Waipukurau,2,Hawke's Bay,state highway,sealed,2.8,0,5,5,Fonterra Pahiatua,-39.9909,176.5307
+Peel Street,,Waipukurau,0,Hawke's Bay,main road,sealed,0.3,0,5,5,Fonterra Pahiatua,-39.9935,176.5573
+Herbert Street,SH 2,Waipukurau,1,Hawke's Bay,state highway,sealed,0.3,0,5,5,Fonterra Pahiatua,-39.9909,176.5581
+Bogle Brothers Esplanade,,Waipukurau,0,Hawke's Bay,main road,sealed,0.3,0,5,5,Fonterra Pahiatua,-39.9945,176.5523
+Railway Esplanade,SH 2,Waipukurau,0,Hawke's Bay,state highway,sealed,0,0,5,5,Fonterra Pahiatua,-39.9947,176.552
+Matahorua Road,,Whirinaki,19,Hawke's Bay,back road,sealed,10.8,0,4,4,Open Country Mokai,-39.2025,176.881
+Waihau Road,,Whirinaki,25,Hawke's Bay,back road,part gravel,8.2,4.3,4,4,Open Country Mokai,-39.3674,176.6062
+Hendley Road,,Whirinaki,25,Hawke's Bay,back road,part gravel,7.3,1.6,4,4,Open Country Mokai,-39.3394,176.61
+Great North Road,SH 2,Waipawa,1,Hawke's Bay,state highway,sealed,34.3,0,3,3,Fonterra Pahiatua,-39.9346,176.5936
+Taharua Road,,Waitahanui,20,Hawke's Bay,back road,sealed,14,0,3,3,Open Country Mokai,-38.8685,176.2867
+Tukituki Road,,Ongaonga,7,Hawke's Bay,back road,part gravel,11.4,4.3,3,3,Fonterra Pahiatua,-39.9391,176.3481
+Ashcott Road,,Ongaonga,7,Hawke's Bay,back road,sealed,4,0,3,3,Fonterra Pahiatua,-39.9557,176.3561
+Whenuahou Road,,Norsewood,4,Hawke's Bay,back road,sealed,3,0,3,3,Fonterra Pahiatua,-40.0627,176.2635
+High Street,SH 2,Waipawa,0,Hawke's Bay,state highway,sealed,1.1,0,3,3,Fonterra Pahiatua,-39.9386,176.5929
+Burnside Road,,Takapau,2,Hawke's Bay,back road,part gravel,10.4,2.5,2,2,Fonterra Pahiatua,-40.0111,176.3593
+Ongaonga Road,,Ongaonga,2,Hawke's Bay,back road,sealed,7.9,0,2,2,Fonterra Pahiatua,-39.9179,176.437
+Wakarara Road,,Ongaonga,5,Hawke's Bay,back road,sealed,7.1,0,2,2,Fonterra Pahiatua,-39.8683,176.4006
+Black Road,,Takapau,9,Hawke's Bay,back road,part gravel,3.9,2.5,2,2,Fonterra Pahiatua,-39.9725,176.2673
+Huiarangi Road,,Whirinaki,24,Hawke's Bay,back road,gravel,3.3,3.3,2,2,Open Country Mokai,-39.3374,176.6243
+Price Cockburn Road,,Omahu,28,Hawke's Bay,back road,gravel,3,3,2,2,Open Country Mokai,-39.3899,176.5461
+Sandy Creek Road,,Whirinaki,21,Hawke's Bay,back road,gravel,1.4,1.4,2,2,Open Country Mokai,-39.1913,176.891
+Dean Road,,Norsewood,6,Hawke's Bay,back road,gravel,1.2,1.2,2,2,Fonterra Pahiatua,-40.038,176.2695
+Putorino Station Road,,Whirinaki,27,Hawke's Bay,back road,gravel,1.2,1.2,2,2,Open Country Mokai,-39.139,176.985
+Bridge Street,,Ongaonga,1,Hawke's Bay,back road,sealed,1.1,0,2,2,Fonterra Pahiatua,-39.9149,176.4235
+Otawhao Road,,Norsewood,6,Hawke's Bay,back road,sealed,1.1,0,2,2,Fonterra Pahiatua,-40.0463,176.2718
+State Highway 2,SH 2,Hastings,7,Hawke's Bay,state highway,sealed,0,0,2,2,Fonterra Pahiatua,-39.6934,176.7934
+Taihape Road,,Omahu,2,Hawke's Bay,main road,sealed,36.1,0,1,1,Fonterra Pahiatua,-39.5808,176.7432
+Aorangi Road,,Omahu,19,Hawke's Bay,back road,sealed,10,0,1,1,Fonterra Pahiatua,-39.595,176.538
+Matheson Road,,Tikokino,10,Hawke's Bay,back road,sealed,9.9,0.4,1,1,Fonterra Pahiatua,-39.7542,176.3766
+Roys Hill Road,SH 50,Flaxmere,5,Hawke's Bay,state highway,sealed,9.3,0,1,1,Fonterra Pahiatua,-39.6219,176.7302
+Te Aute Road,,Havelock North,2,Hawke's Bay,main road,sealed,7.9,0,1,1,Fonterra Pahiatua,-39.6781,176.8572
+Hawke's Bay Expressway,SH 2,Flaxmere,1,Hawke's Bay,state highway,sealed,7.1,0,1,1,Fonterra Pahiatua,-39.6318,176.8011
+Ohurakura Road,,Whirinaki,21,Hawke's Bay,back road,sealed,7.1,0,1,1,Open Country Mokai,-39.245,176.7154
+Waimarama Road,,Havelock North,7,Hawke's Bay,main road,sealed,5.7,0,1,1,Fonterra Pahiatua,-39.7172,176.9291
+Lindsay Road,,Waipukurau,3,Hawke's Bay,back road,sealed,5.7,0,1,1,Fonterra Pahiatua,-39.9753,176.5258
+Kereru Road,,Omahu,14,Hawke's Bay,back road,sealed,5.5,0,1,1,Fonterra Pahiatua,-39.6476,176.6165
+Maraekakaho Road,SH 50,Flaxmere,10,Hawke's Bay,state highway,sealed,5.3,0,1,1,Fonterra Pahiatua,-39.6477,176.6754
+Racecourse Road,,Waipawa,3,Hawke's Bay,back road,sealed,5,0,1,1,Fonterra Pahiatua,-39.9256,176.6175
+Willowford Road,,Omahu,30,Hawke's Bay,back road,gravel,5,5,1,1,Fonterra Pahiatua,-39.4312,176.4795
+Waikoau Road,,Whirinaki,18,Hawke's Bay,back road,sealed,4.8,0,1,1,Open Country Mokai,-39.2111,176.8649
+Farndon Road,,Whakatu,1,Hawke's Bay,state highway,sealed,4.7,0,1,1,Fonterra Pahiatua,-39.5956,176.8981
+Aorangi Rd,,Tikokino,25,Hawke's Bay,back road,unknown,4.1,0,1,1,Fonterra Pahiatua,-39.5963,176.4633
+Pakipaki Road,SH 2,Hastings,7,Hawke's Bay,state highway,sealed,4,0,1,1,Fonterra Pahiatua,-39.6912,176.7927
+Snee Road,,Norsewood,7,Hawke's Bay,back road,sealed,4,0,1,1,Fonterra Pahiatua,-40.0206,176.2577
+Craggy Range Road,,Havelock North,8,Hawke's Bay,back road,part gravel,3.9,1.3,1,1,Fonterra Pahiatua,-39.7004,176.9563
+Te Mata Road,,Havelock North,0,Hawke's Bay,main road,sealed,3.8,0,1,1,Fonterra Pahiatua,-39.6703,176.8773
+Awamate Road,,Wairoa,5,Hawke's Bay,local main road,sealed,3.8,0,1,1,Open Country Mokai,-39.0191,177.3735
+Makaretu Road,,Takapau,9,Hawke's Bay,back road,sealed,3.5,0,1,1,Fonterra Pahiatua,-39.9447,176.3146
+Frasertown Road,SH 38,Frasertown,4,Hawke's Bay,state highway,sealed,3.3,0,1,1,Open Country Mokai,-39.0016,177.4134
+Boyle Road,,Norsewood,11,Hawke's Bay,back road,gravel,3.3,3.3,1,1,Fonterra Pahiatua,-39.9735,176.2283
+Berry Road,,Whirinaki,21,Hawke's Bay,back road,gravel,3.2,3.2,1,1,Open Country Mokai,-39.2217,176.7586
+Elsthorpe Road,,Ōtāne,4,Hawke's Bay,local main road,sealed,3.1,0,1,1,Fonterra Pahiatua,-39.9035,176.6711
+Rangitoto Road,,Ormondville,6,Hawke's Bay,back road,sealed,2.9,0,1,1,Fonterra Pahiatua,-40.0846,176.3187
+Pakowhai Road,,Whakatu,3,Hawke's Bay,main road,sealed,2.9,0,1,1,Fonterra Pahiatua,-39.6098,176.8624
+Tikokino Road,,Tikokino,4,Hawke's Bay,back road,sealed,2.8,0,1,1,Fonterra Pahiatua,-39.8463,176.4781
+Te Kura Road,,Ōtāne,5,Hawke's Bay,back road,sealed,2.5,0,1,1,Fonterra Pahiatua,-39.8896,176.6834
+McLeod Road,,Ongaonga,7,Hawke's Bay,back road,gravel,2.4,2.4,1,1,Fonterra Pahiatua,-39.8574,176.3729
+Plantation Road,,Ongaonga,3,Hawke's Bay,back road,sealed,2.1,0,1,1,Fonterra Pahiatua,-39.913,176.4523
+Swamp Road,,Waipawa,7,Hawke's Bay,back road,sealed,2,0,1,1,Fonterra Pahiatua,-39.9306,176.5091
+Achilles Street,SH 2,Wairoa,1,Hawke's Bay,state highway,sealed,1.8,0,1,1,Open Country Mokai,-39.0379,177.4144
+Evenden Road,,Hastings,3,Hawke's Bay,main road,sealed,1.6,0,1,1,Fonterra Pahiatua,-39.6158,176.8472
+Omahu Road,SH 50,Omahu,0,Hawke's Bay,state highway,sealed,1.5,0,1,1,Fonterra Pahiatua,-39.5853,176.7608
+High Road,,Whirinaki,23,Hawke's Bay,back road,gravel,1.4,1.4,1,1,Open Country Mokai,-39.3015,176.6457
+Wilson Cutting Road,,Takapau,11,Hawke's Bay,back road,gravel,1.4,1.4,1,1,Fonterra Pahiatua,-39.9556,176.2543
+Tuki Tuki Road,,Havelock North,7,Hawke's Bay,back road,sealed,1.4,0,1,1,Fonterra Pahiatua,-39.7125,176.9367
+Ellingham Road,,Takapau,11,Hawke's Bay,back road,gravel,1.1,1.1,1,1,Fonterra Pahiatua,-39.9428,176.266
+Napier Road,SH 51,Clive,1,Hawke's Bay,state highway,sealed,0.9,0,1,1,Fonterra Pahiatua,-39.5717,176.9192
+Ford Road,,Waipukurau,1,Hawke's Bay,back road,sealed,0.9,0,1,1,Fonterra Pahiatua,-39.9875,176.5634
+Makaroro Road,,Tikokino,3,Hawke's Bay,back road,sealed,0.9,0,1,1,Fonterra Pahiatua,-39.8496,176.4496
+Paulsen Road,,Ormondville,6,Hawke's Bay,back road,gravel,0.8,0.8,1,1,Fonterra Pahiatua,-40.0868,176.3257
+Carroll Street,SH 38,Wairoa,2,Hawke's Bay,state highway,sealed,0.4,0,1,1,Open Country Mokai,-39.0232,177.4177
+Stockade Road,,Waipawa,7,Hawke's Bay,back road,gravel,0.4,0.4,1,1,Fonterra Pahiatua,-39.9284,176.5099
+Paeroa Stock Road,,Frasertown,3,Hawke's Bay,back road,gravel,0.4,0.4,1,1,Open Country Mokai,-38.9946,177.4078
+Bridge Street,SH 2,Wairoa,1,Hawke's Bay,state highway,sealed,0.3,0,1,1,Open Country Mokai,-39.0303,177.419
+Wairoa Bridge,SH 2,Wairoa,1,Hawke's Bay,state highway,sealed,0.3,0,1,1,Open Country Mokai,-39.0327,177.4185
+Mahia Avenue,SH 38,Wairoa,2,Hawke's Bay,state highway,sealed,0.2,0,1,1,Open Country Mokai,-39.0272,177.4175
+Paul Street,SH 2,Wairoa,1,Hawke's Bay,state highway,sealed,0.2,0,1,1,Open Country Mokai,-39.0338,177.4184
+Mill Road,,Takapau,11,Hawke's Bay,back road,sealed,0.2,0,1,1,Fonterra Pahiatua,-39.9498,176.2618
+Flaxmere Avenue Roundabout,SH 2,Flaxmere,1,Hawke's Bay,state highway,sealed,0.1,0,1,1,Fonterra Pahiatua,-39.6315,176.8014
+Pohokura Road,,Whirinaki,24,Hawke's Bay,back road,gravel,0.1,0.1,1,1,Open Country Mokai,-39.1661,176.8579
+Omahu Road Roundabout,SH 2,Flaxmere,3,Hawke's Bay,state highway,sealed,0.1,0,1,1,Fonterra Pahiatua,-39.6207,176.8165
+Longlands Roundabout,SH 2,Flaxmere,4,Hawke's Bay,state highway,sealed,0.1,0,1,1,Fonterra Pahiatua,-39.6584,176.7942
+SH 2,,Wairoa,1,Hawke's Bay,state highway,sealed,0,0,1,1,Open Country Mokai,-39.0331,177.4184
+Pakipaki Roundabout,SH 2,Hastings,7,Hawke's Bay,state highway,sealed,0,0,1,1,Fonterra Pahiatua,-39.6918,176.7938
+Evenden Road Roundabout,SH 2,Hastings,4,Hawke's Bay,state highway,sealed,0,0,1,1,Fonterra Pahiatua,-39.6072,176.8374
+Korokipo Road,SH 50,Omahu,0,Hawke's Bay,state highway,sealed,0,0,1,1,Fonterra Pahiatua,-39.5835,176.7609

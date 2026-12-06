@@ -1,0 +1,541 @@
+road,ref,near,near_km,region,type,surface,km,km_gravel,sheds,sheds_with_estimates,towards,lat,lon
+Manawapou Road,,Hāwera,2,Taranaki,local main road,sealed,7,0,1211,1211,Fonterra Whareroa,-39.6084,174.2949
+South Road,SH 3;SH 45,Hāwera,1,Taranaki,state highway,sealed,114.4,0,1186,1186,Fonterra Whareroa,-39.5914,174.27
+Waihi Road,SH 3,Hāwera,2,Taranaki,state highway,sealed,6.2,0,571,571,Fonterra Whareroa,-39.5739,174.2715
+SH 3,,Hāwera,2,Taranaki,state highway,sealed,0.1,0,571,571,Fonterra Whareroa,-39.5738,174.2715
+SH 45,,Manaia,0,Taranaki,state highway,sealed,0.1,0,513,513,Fonterra Whareroa,-39.5509,174.1252
+State Highway 3,SH 3,Normanby,1,Taranaki,state highway,sealed,3.1,0,512,512,Fonterra Whareroa,-39.531,174.2732
+Boylan Road,SH 3,Normanby,3,Taranaki,state highway,sealed,5.1,0,506,506,Fonterra Whareroa,-39.5075,174.2685
+Mountain Road,SH 3A;SH 3,Eltham,5,Taranaki,state highway,sealed,45,0,487,487,Fonterra Whareroa,-39.4689,174.3012
+High Street,SH 3,Eltham,1,Taranaki,state highway,sealed,2.6,0,471,471,Fonterra Whareroa,-39.4395,174.3001
+Broadway,SH 3,Stratford,1,Taranaki,state highway,sealed,3.3,0,391,391,Fonterra Whareroa,-39.3479,174.2882
+SH 3,,Stratford,0,Taranaki,state highway,sealed,0.1,0,388,388,Fonterra Whareroa,-39.3411,174.2854
+Tasman Street,SH 45,Ōpunake,0,Taranaki,state highway,sealed,1.9,0,217,217,Fonterra Whareroa,-39.4555,173.8619
+Matai Street,SH 3,Inglewood,0,Taranaki,state highway,sealed,0.5,0,173,173,Fonterra Whareroa,-39.1594,174.2079
+Whareroa Road,,Hāwera,3,Taranaki,local main road,sealed,1.3,0,136,136,Fonterra Whareroa,-39.6111,174.2985
+Upper Rama Road,,Manaia,5,Taranaki,local main road,sealed,6.9,0,121,121,Fonterra Whareroa,-39.5421,174.066
+Skeet Road,,Manaia,9,Taranaki,local main road,sealed,24.2,0,111,111,Fonterra Whareroa,-39.4836,174.0708
+Rata Street,SH 3;SH 3A,Inglewood,0,Taranaki,state highway,sealed,1.6,0,100,100,Fonterra Whareroa,-39.1561,174.208
+Rimu Street,SH 3A,Inglewood,0,Taranaki,state highway,sealed,0.5,0,100,100,Fonterra Whareroa,-39.1559,174.208
+Auroa Road,,Manaia,10,Taranaki,back road,sealed,16.6,0,98,98,Fonterra Whareroa,-39.4818,174.044
+Eltham Road,,Kaponga,10,Taranaki,main road,sealed,29.4,0,80,80,Fonterra Whareroa,-39.4362,174.0439
+Junction Road,SH 3,Inglewood,2,Taranaki,state highway,sealed,13.2,0,72,72,Fonterra Whareroa,-39.1534,174.1891
+Scott Road,,Ohawe,2,Taranaki,local main road,sealed,2.9,0,68,68,Fonterra Whareroa,-39.5699,174.2046
+Oeo Road,,Kaponga,11,Taranaki,local main road,sealed,12.5,0,65,65,Fonterra Whareroa,-39.4305,174.022
+Manaia Road,,Manaia,1,Taranaki,local main road,sealed,17.2,0,63,63,Fonterra Whareroa,-39.5447,174.126
+Ahipaipa Road,,Ohawe,5,Taranaki,local main road,sealed,7.9,0,63,63,Fonterra Whareroa,-39.5423,174.1964
+Tauhuri Street,,Manaia,0,Taranaki,local main road,sealed,0.7,0,63,63,Fonterra Whareroa,-39.5503,174.125
+Opunake Road,,Kaponga,11,Taranaki,main road,sealed,15.5,0,62,62,Fonterra Whareroa,-39.4149,174.0221
+Wiremu Road,,Kaponga,12,Taranaki,back road,sealed,26,0,60,60,Fonterra Whareroa,-39.4111,174.0118
+Kakaramea Road,SH 3,Pātea,6,Taranaki,state highway,sealed,4.8,0,57,57,Fonterra Whareroa,-39.7104,174.4489
+Normanby Road,,Ohawe,6,Taranaki,local main road,sealed,8.8,0,56,56,Fonterra Whareroa,-39.5277,174.2001
+Taranaki Road,SH 3,Pātea,3,Taranaki,state highway,sealed,2.5,0,55,55,Fonterra Whareroa,-39.7353,174.4528
+Patea Road,SH 3,Pātea,1,Taranaki,state highway,sealed,7.3,0,52,52,Fonterra Whareroa,-39.7554,174.4867
+Egmont Street,SH 3,Pātea,0,Taranaki,state highway,sealed,1.8,0,52,52,Fonterra Whareroa,-39.7547,174.4728
+Bedford Street,SH 3,Pātea,0,Taranaki,state highway,sealed,0.7,0,52,52,Fonterra Whareroa,-39.7572,174.4753
+Patea Bridge,SH 3,Pātea,1,Taranaki,state highway,sealed,0.2,0,52,52,Fonterra Whareroa,-39.7563,174.4853
+East Road,SH 43,Stratford,2,Taranaki,state highway,sealed,16.4,0,51,51,Fonterra Whareroa,-39.3352,174.3017
+Regan Street,SH 43,Stratford,1,Taranaki,state highway,sealed,1.4,0,51,51,Fonterra Whareroa,-39.3342,174.2992
+Devon Road,SH 3,Waitara,4,Taranaki,state highway,sealed,5.8,0,50,50,Fonterra Whareroa,-39.0213,174.1946
+Main North Road,SH 3,Waitara,1,Taranaki,state highway,sealed,14.6,0,48,48,Fonterra Whareroa,-39.0095,174.2344
+Mawhitiwhiti Road,,Normanby,2,Taranaki,local main road,sealed,5,0,47,47,Fonterra Whareroa,-39.5279,174.2565
+Hastings Road,,Normanby,5,Taranaki,local main road,part gravel,18.8,2.1,42,42,Fonterra Whareroa,-39.5046,174.2282
+Princess Street Roundabout,SH 3,Waitara,1,Taranaki,state highway,sealed,0.1,0,39,39,Fonterra Whareroa,-39.001,174.2503
+Rowan Road,,Kaponga,7,Taranaki,back road,sealed,11.7,0,33,33,Fonterra Whareroa,-39.4816,174.1117
+Palmer Road,,Kaponga,5,Taranaki,back road,sealed,14.3,0,32,32,Fonterra Whareroa,-39.4717,174.1722
+State Highway 3,SH 3,Pātea,6,Taranaki,state highway,sealed,8.1,0,31,31,Fonterra Whareroa,-39.7623,174.5444
+Ōkato Roundabout,SH 45,Ōkato,0,Taranaki,state highway,sealed,0,0,29,29,Fonterra Whareroa,-39.1909,173.88
+Tariki Road South,,Midhirst,7,Taranaki,back road,sealed,8.8,0,27,27,Fonterra Whareroa,-39.2325,174.2502
+Dudley Road Upper,,Inglewood,1,Taranaki,back road,sealed,8.5,0,23,23,Fonterra Whareroa,-39.1654,174.2101
+Fairfield Road,,Hāwera,1,Taranaki,local main road,sealed,2.1,0,23,23,Fonterra Whareroa,-39.595,174.2854
+Mangorei Road,,New Plymouth,5,Taranaki,back road,sealed,11.2,0,21,21,Fonterra Whareroa,-39.0985,174.1001
+Upper Taumaha Road,,Pātea,12,Taranaki,back road,sealed,2.8,0,21,21,Fonterra Whareroa,-39.6588,174.4079
+Whakamara Road,,Hāwera,9,Taranaki,back road,sealed,5.1,0,19,19,Fonterra Whareroa,-39.63,174.3792
+Mokau Road,SH 3,Urenui,1,Taranaki,state highway,sealed,37.6,0,17,17,Fonterra Whareroa,-38.9943,174.4011
+Great North Road,SH 3,Waitōtara,5,Taranaki,state highway,sealed,12.7,0,17,17,Open Country Whanganui,-39.8127,174.7922
+Tawhiti Road,,Hāwera,1,Taranaki,local main road,sealed,2.8,0,17,17,Fonterra Whareroa,-39.5835,174.2894
+Princes Street,,Hāwera,1,Taranaki,local main road,sealed,1.1,0,17,17,Fonterra Whareroa,-39.5942,174.2819
+Nikorima Street,SH 3,Urenui,0,Taranaki,state highway,sealed,0.4,0,17,17,Fonterra Whareroa,-38.9977,174.3885
+Rawhitiroa Road,,Eltham,1,Taranaki,local main road,sealed,8.7,0,16,16,Fonterra Whareroa,-39.4305,174.311
+Patiki Road,,Ōpunake,8,Taranaki,local main road,sealed,8.5,0,16,16,Fonterra Whareroa,-39.4985,173.9362
+Hursthouse Road,,Pātea,13,Taranaki,back road,sealed,5.6,0,16,16,Fonterra Whareroa,-39.6492,174.4269
+King Edward Street,,Eltham,0,Taranaki,local main road,sealed,0.9,0,16,16,Fonterra Whareroa,-39.4297,174.3081
+Opua Road,,Ōpunake,4,Taranaki,back road,sealed,8.1,0,15,15,Fonterra Whareroa,-39.419,173.8413
+Cheal Road,,Eltham,4,Taranaki,back road,sealed,6.8,0,14,14,Fonterra Whareroa,-39.3948,174.3205
+Baker Road,,Egmont Village,6,Taranaki,back road,sealed,1,0,14,14,Fonterra Whareroa,-39.1264,174.0856
+Upper Ball Road,,Pātea,10,Taranaki,local main road,sealed,11.2,0,13,13,Fonterra Whareroa,-39.6653,174.4466
+Upper Kaharoa Road,,Pātea,3,Taranaki,back road,sealed,10.4,0,13,13,Fonterra Whareroa,-39.7463,174.5084
+Carrington Road,,Egmont Village,6,Taranaki,local main road,sealed,9.6,0,13,13,Fonterra Whareroa,-39.1263,174.0759
+Upper Kina Road,,Ōpunake,9,Taranaki,back road,sealed,8.2,0,13,13,Fonterra Whareroa,-39.3837,173.818
+Toko Road,,Stratford,10,Taranaki,back road,sealed,7.2,0,13,13,Fonterra Whareroa,-39.3394,174.3949
+Climie Road,,Stratford,4,Taranaki,back road,sealed,6.3,0,13,13,Fonterra Whareroa,-39.3757,174.2641
+Lower Hunter Road,,Eltham,6,Taranaki,back road,sealed,5.7,0,13,13,Fonterra Whareroa,-39.4694,174.2515
+Durham Road Lower,,Inglewood,3,Taranaki,back road,sealed,4.3,0,13,13,Fonterra Whareroa,-39.1795,174.2254
+Bridge Street,,Eltham,1,Taranaki,main road,sealed,1.3,0,13,13,Fonterra Whareroa,-39.4305,174.2943
+State Highway 3,SH 3,New Plymouth,3,Taranaki,state highway,sealed,0.9,0,13,13,Fonterra Whareroa,-39.0789,174.0957
+Waimea Street,1,New Plymouth,3,Taranaki,main road,sealed,0.9,0,13,13,Fonterra Whareroa,-39.0801,174.0574
+Brois Street,1,New Plymouth,3,Taranaki,main road,sealed,0.9,0,13,13,Fonterra Whareroa,-39.0808,174.0677
+Huatoki Street,1,New Plymouth,2,Taranaki,main road,sealed,0.7,0,13,13,Fonterra Whareroa,-39.0784,174.0765
+Tukapa Street,1,New Plymouth,3,Taranaki,main road,sealed,0.6,0,13,13,Fonterra Whareroa,-39.0797,174.0538
+Coronation Avenue,1,New Plymouth,2,Taranaki,main road,sealed,0.5,0,13,13,Fonterra Whareroa,-39.076,174.0891
+Hori Street,1,New Plymouth,2,Taranaki,main road,sealed,0.4,0,13,13,Fonterra Whareroa,-39.0776,174.0824
+Upjohn Street,1,New Plymouth,2,Taranaki,main road,sealed,0.4,0,13,13,Fonterra Whareroa,-39.0774,174.085
+Route 1,1,New Plymouth,2,Taranaki,main road,sealed,0.1,0,13,13,Fonterra Whareroa,-39.0773,174.0843
+Carrington Street,1,New Plymouth,2,Taranaki,main road,sealed,0.1,0,13,13,Fonterra Whareroa,-39.0783,174.08
+Tarata Road,,Inglewood,2,Taranaki,back road,sealed,18.6,0,12,12,Fonterra Whareroa,-39.1544,174.2336
+Bristol Road,,Inglewood,3,Taranaki,back road,sealed,10.7,0,12,12,Fonterra Whareroa,-39.1485,174.244
+Beaconsfield Road,,Midhirst,1,Taranaki,local main road,sealed,7.4,0,12,12,Fonterra Whareroa,-39.2908,174.2765
+Bedford Road North,,Inglewood,4,Taranaki,back road,sealed,3.7,0,12,12,Fonterra Whareroa,-39.1871,174.1803
+Victoria Street,,Kaponga,0,Taranaki,main road,sealed,1.6,0,12,12,Fonterra Whareroa,-39.4293,174.1494
+Dudley Road Lower,,Inglewood,1,Taranaki,back road,sealed,1.1,0,12,12,Fonterra Whareroa,-39.1649,174.211
+Meremere Road,,Hāwera,9,Taranaki,back road,sealed,12.3,0,11,11,Fonterra Whareroa,-39.6157,174.3808
+Pukearuhe Road,,Urenui,6,Taranaki,back road,sealed,10,0,11,11,Fonterra Whareroa,-38.9698,174.45
+Durham Road Upper,,Inglewood,3,Taranaki,street,sealed,8,0,11,11,Fonterra Whareroa,-39.1835,174.2207
+Salisbury Road,,Midhirst,2,Taranaki,back road,sealed,6.6,0,11,11,Fonterra Whareroa,-39.2848,174.2875
+Ohangai Road,,Hāwera,3,Taranaki,local main road,sealed,6.3,0,11,11,Fonterra Whareroa,-39.5626,174.3034
+Barrett Road,1,New Plymouth,5,Taranaki,main road,sealed,4.6,0,11,11,Fonterra Whareroa,-39.0773,174.0342
+Te Arei Road West,,Lepperton,3,Taranaki,back road,sealed,2.8,0,11,11,Fonterra Whareroa,-39.0363,174.2025
+Omata Road,1,New Plymouth,4,Taranaki,main road,sealed,2,0,11,11,Fonterra Whareroa,-39.0758,174.0402
+Thomason Road,,Egmont Village,2,Taranaki,back road,sealed,0.8,0,11,11,Fonterra Whareroa,-39.1364,174.1279
+Egmont Road,,Egmont Village,1,Taranaki,main road,sealed,14.3,0,10,10,Fonterra Whareroa,-39.1405,174.1462
+Lincoln Road,,Inglewood,3,Taranaki,back road,sealed,8.5,0,10,10,Fonterra Whareroa,-39.1392,174.238
+Upper Glenn Road,,Manaia,4,Taranaki,back road,sealed,5.6,0,10,10,Fonterra Whareroa,-39.543,174.0816
+Lower Duthie Road,,Kaponga,7,Taranaki,back road,sealed,5.3,0,10,10,Fonterra Whareroa,-39.4838,174.1967
+Weraroa Road,SH 3,Waverley,0,Taranaki,state highway,sealed,1.5,0,10,10,Fonterra Whareroa,-39.7645,174.6289
+Humphries Street,,Inglewood,1,Taranaki,street,sealed,0.7,0,10,10,Fonterra Whareroa,-39.1521,174.2139
+Ihaia Road,,Ōpunake,1,Taranaki,back road,sealed,9.3,0,9,9,Fonterra Whareroa,-39.4504,173.8654
+Richmond Road,,Lepperton,2,Taranaki,back road,sealed,9.2,0,9,9,Fonterra Whareroa,-39.0371,174.2103
+Kohi Road,,Waverley,2,Taranaki,back road,sealed,7,0,9,9,Fonterra Whareroa,-39.767,174.602
+Ngatimaru Road,,Waitara,1,Taranaki,local main road,sealed,5.6,0,9,9,Fonterra Whareroa,-39.0047,174.2534
+Inaha Road,,Manaia,4,Taranaki,back road,sealed,5.4,0,9,9,Fonterra Whareroa,-39.5597,174.1666
+Albert Road,,Egmont Village,2,Taranaki,back road,sealed,3.9,0,9,9,Fonterra Whareroa,-39.1376,174.1277
+Lepper Road Upper,,Egmont Village,4,Taranaki,back road,sealed,3.4,0,9,9,Fonterra Whareroa,-39.1824,174.1577
+Cardiff Road,,Stratford,5,Taranaki,back road,sealed,3,0,9,9,Fonterra Whareroa,-39.3576,174.2284
+Te Arei Road East,,Lepperton,2,Taranaki,back road,sealed,2.5,0,9,9,Fonterra Whareroa,-39.0392,174.2166
+Turuturu Road,,Hāwera,3,Taranaki,back road,sealed,1.9,0,9,9,Fonterra Whareroa,-39.5618,174.3004
+Princess Street,,Waitara,1,Taranaki,local main road,sealed,0.8,0,9,9,Fonterra Whareroa,-39.0015,174.2508
+Mangawhero Road,,Manaia,8,Taranaki,back road,sealed,8.7,0,8,8,Fonterra Whareroa,-39.4836,174.0829
+Mid Kahui Road,,Ōpunake,15,Taranaki,back road,sealed,8.7,0,8,8,Fonterra Whareroa,-39.3265,173.8162
+Watino Road,,Ōpunake,6,Taranaki,back road,part gravel,7.3,0.4,8,8,Fonterra Whareroa,-39.4831,173.9159
+Mid Parihaka Road,,Ōkato,12,Taranaki,back road,sealed,5.9,0,8,8,Fonterra Whareroa,-39.2877,173.8113
+York Road,,Midhirst,2,Taranaki,back road,sealed,5.1,0,8,8,Fonterra Whareroa,-39.2761,174.2589
+Mid Puniho Road,,Ōkato,4,Taranaki,back road,sealed,3.8,0,8,8,Fonterra Whareroa,-39.2018,173.8328
+Austin Road,,Normanby,4,Taranaki,back road,sealed,3.6,0,8,8,Fonterra Whareroa,-39.549,174.3162
+Glover Road,,Hāwera,3,Taranaki,local main road,sealed,2.4,0,8,8,Fonterra Whareroa,-39.567,174.257
+Waitara Road,,Lepperton,3,Taranaki,back road,sealed,1.3,0,8,8,Fonterra Whareroa,-39.0442,174.2364
+Bird Road,,Stratford,3,Taranaki,back road,sealed,9.3,0,7,7,Fonterra Whareroa,-39.3605,174.304
+Maata Road,,Eltham,2,Taranaki,back road,sealed,8.3,0,7,7,Fonterra Whareroa,-39.4482,174.2988
+Pembroke Road,,Stratford,1,Taranaki,back road,sealed,8.2,0,7,7,Fonterra Whareroa,-39.3328,174.2821
+Fraser Road,,Normanby,3,Taranaki,back road,sealed,8.1,0,7,7,Fonterra Whareroa,-39.529,174.3122
+Lower Ngariki Road,,Ōpunake,12,Taranaki,back road,sealed,6.3,0,7,7,Fonterra Whareroa,-39.3526,173.8179
+Lower Kaweora Road,,Ōpunake,4,Taranaki,back road,sealed,5.3,0,7,7,Fonterra Whareroa,-39.4431,173.9014
+Rotokare Road,,Eltham,3,Taranaki,back road,sealed,4.1,0,7,7,Fonterra Whareroa,-39.4552,174.3076
+Middle Puniho Road,,Ōkato,6,Taranaki,back road,sealed,3.6,0,7,7,Fonterra Whareroa,-39.2471,173.9022
+Bayly Road,,Ōkato,9,Taranaki,back road,sealed,3.3,0,7,7,Fonterra Whareroa,-39.2478,173.8079
+Davis Road,,Inglewood,5,Taranaki,back road,sealed,1.3,0,7,7,Fonterra Whareroa,-39.1167,174.2209
+Bertrand Road West,,Lepperton,4,Taranaki,back road,sealed,1,0,7,7,Fonterra Whareroa,-39.0484,174.2503
+Peat Road,,Waverley,4,Taranaki,back road,sealed,1,0,7,7,Fonterra Whareroa,-39.7729,174.5905
+Egmont Street,,Kaponga,1,Taranaki,local main road,sealed,0.7,0,7,7,Fonterra Whareroa,-39.4225,174.1485
+Croydon Road,,Midhirst,4,Taranaki,back road,sealed,9,0,6,6,Fonterra Whareroa,-39.258,174.26
+Surrey Road,,Midhirst,6,Taranaki,back road,part gravel,7.3,2,6,6,Fonterra Whareroa,-39.2386,174.2397
+Wortley Road,,Inglewood,5,Taranaki,back road,sealed,6.4,0,6,6,Fonterra Whareroa,-39.111,174.224
+Kent Road,,Egmont Village,3,Taranaki,back road,sealed,6.3,0,6,6,Fonterra Whareroa,-39.1407,174.1132
+Ihupuku Road,,Waverley,3,Taranaki,back road,sealed,6,0,6,6,Fonterra Whareroa,-39.7789,174.6014
+Radnor Road,,Midhirst,1,Taranaki,back road,sealed,5.9,0,6,6,Fonterra Whareroa,-39.2976,174.268
+Taikatu Road,,Manaia,8,Taranaki,back road,sealed,5.6,0,6,6,Fonterra Whareroa,-39.5497,174.0257
+Omuturangi Road,,Manaia,10,Taranaki,back road,sealed,5.6,0,6,6,Fonterra Whareroa,-39.5378,174.0067
+Waingongoro Road,,Stratford,6,Taranaki,back road,part gravel,5.5,1.7,6,6,Fonterra Whareroa,-39.3454,174.2206
+Upper Stuart Road,,Eltham,5,Taranaki,back road,sealed,4.8,0,6,6,Fonterra Whareroa,-39.4009,174.262
+Timaru Road Lower,,Ōkato,5,Taranaki,back road,sealed,3.8,0.1,6,6,Fonterra Whareroa,-39.1566,173.9153
+Ratapiko Road,,Midhirst,11,Taranaki,back road,sealed,3.6,0,6,6,Fonterra Whareroa,-39.2069,174.3309
+Wilson Road,,Pātea,6,Taranaki,back road,sealed,3.6,0,6,6,Fonterra Whareroa,-39.7094,174.449
+Matangarara Road,,Hāwera,1,Taranaki,back road,sealed,3.6,0,6,6,Fonterra Whareroa,-39.5917,174.2993
+Bertrand Road,,Lepperton,4,Taranaki,back road,sealed,2.3,0,6,6,Fonterra Whareroa,-39.0474,174.2553
+Collins Street,,Hāwera,1,Taranaki,main road,sealed,0.5,0,6,6,Fonterra Whareroa,-39.595,174.2854
+High Street,,Hāwera,1,Taranaki,local main road,sealed,0.3,0,6,6,Fonterra Whareroa,-39.5909,174.2908
+High Road,,Hāwera,1,Taranaki,back road,sealed,0.3,0,6,6,Fonterra Whareroa,-39.5915,174.2935
+Ararata Road,,Hāwera,3,Taranaki,back road,sealed,8.7,0,5,5,Fonterra Whareroa,-39.5673,174.3097
+Hursthouse Road,,Inglewood,1,Taranaki,back road,sealed,8.4,0,5,5,Fonterra Whareroa,-39.1436,174.2073
+Hurford Road,,Ōakura,5,Taranaki,back road,sealed,8,0,5,5,Fonterra Whareroa,-39.125,174.0182
+Mid Arawhata Road,,Ōpunake,7,Taranaki,back road,sealed,7.5,0,5,5,Fonterra Whareroa,-39.3886,173.868
+Ingahape Road,,Hāwera,11,Taranaki,back road,sealed,7.5,0,5,5,Fonterra Whareroa,-39.6347,174.3934
+Newall Road,,Ōkato,8,Taranaki,back road,sealed,7.4,0,5,5,Fonterra Whareroa,-39.2482,173.8151
+Everett Road,,Inglewood,7,Taranaki,back road,sealed,7.1,0,5,5,Fonterra Whareroa,-39.1312,174.2796
+Manutahi Road,,Lepperton,2,Taranaki,local main road,sealed,7,0,5,5,Fonterra Whareroa,-39.0655,174.1926
+Norfolk Road Upper,,Inglewood,5,Taranaki,back road,sealed,6.6,0,5,5,Fonterra Whareroa,-39.2012,174.2292
+Finnerty Road,,Eltham,4,Taranaki,back road,sealed,5.7,0,5,5,Fonterra Whareroa,-39.3899,174.2989
+Norfolk Road Lower,,Inglewood,5,Taranaki,back road,sealed,5.2,0,5,5,Fonterra Whareroa,-39.1957,174.238
+Upper Waiteika Road,,Ōpunake,7,Taranaki,back road,sealed,5.1,0,5,5,Fonterra Whareroa,-39.4328,173.9414
+Ketemarae Road,,Normanby,3,Taranaki,local main road,sealed,4.5,0,5,5,Fonterra Whareroa,-39.5585,174.2518
+Opourapa Road,,Ōkato,15,Taranaki,back road,sealed,4.5,0,5,5,Fonterra Whareroa,-39.3147,173.8193
+Rakaupiko Road,,Pātea,2,Taranaki,back road,part gravel,4.2,0.4,5,5,Fonterra Whareroa,-39.7508,174.4959
+Inland North Road,,Waitara,5,Taranaki,local main road,sealed,4.2,0,5,5,Fonterra Whareroa,-39.033,174.2829
+Hukatere Road,,Pātea,5,Taranaki,back road,part gravel,4,0.6,5,5,Fonterra Whareroa,-39.7335,174.5207
+Saunders Road,,Ōkato,6,Taranaki,local main road,sealed,3.8,0,5,5,Fonterra Whareroa,-39.2329,173.9169
+Kaihihi Road Lower,,Ōkato,1,Taranaki,back road,sealed,3.8,0,5,5,Fonterra Whareroa,-39.1906,173.8673
+Upper Puniho Road,,Ōkato,7,Taranaki,back road,sealed,3.7,0,5,5,Fonterra Whareroa,-39.2494,173.9115
+Upper Newall Road,,Ōkato,9,Taranaki,back road,sealed,3.5,0,5,5,Fonterra Whareroa,-39.2658,173.9055
+Hill Road,,Egmont Village,3,Taranaki,back road,sealed,3.4,0,5,5,Fonterra Whareroa,-39.167,174.1207
+Paora Road,,Ōkato,6,Taranaki,back road,sealed,2.3,0,5,5,Fonterra Whareroa,-39.209,173.8196
+Stanley Road,,Stratford,5,Taranaki,back road,sealed,2.3,0,5,5,Fonterra Whareroa,-39.3043,174.3266
+Plymouth Road,,Ōakura,9,Taranaki,local main road,sealed,8.1,0,4,4,Fonterra Whareroa,-39.1769,174.0263
+Ngutuwera Road,,Waitōtara,1,Taranaki,back road,sealed,7.3,0,4,4,Open Country Whanganui,-39.7936,174.7283
+Tikorangi Road East,,Lepperton,6,Taranaki,back road,sealed,4.5,0,4,4,Fonterra Whareroa,-39.0484,174.2822
+Tariki Road North,,Inglewood,11,Taranaki,back road,sealed,4.4,0,4,4,Fonterra Whareroa,-39.1793,174.3323
+Waverley Beach Road,,Waverley,3,Taranaki,back road,sealed,4.3,0,4,4,Fonterra Whareroa,-39.7911,174.6237
+Leith Road,,Ōkato,2,Taranaki,back road,sealed,4.2,0,4,4,Fonterra Whareroa,-39.1756,173.888
+Carrington Road,,Ōkato,7,Taranaki,local main road,sealed,4.1,0,4,4,Fonterra Whareroa,-39.2376,173.9317
+Stent Road,,Ōkato,7,Taranaki,back road,sealed,3.8,0,4,4,Fonterra Whareroa,-39.2338,173.8135
+Hampton Road,,Ōkato,1,Taranaki,back road,part gravel,3.7,0.3,4,4,Fonterra Whareroa,-39.1848,173.8723
+Manihi Road,,Ōpunake,12,Taranaki,back road,sealed,3.7,0,4,4,Fonterra Whareroa,-39.3589,173.7924
+Namu Road,,Ōpunake,2,Taranaki,back road,sealed,3.6,0,4,4,Fonterra Whareroa,-39.4343,173.8499
+Lower Waiteika Road,,Ōpunake,3,Taranaki,back road,sealed,3.6,0,4,4,Fonterra Whareroa,-39.4734,173.8804
+Mana Road,,Midhirst,11,Taranaki,back road,part gravel,3.5,0.5,4,4,Fonterra Whareroa,-39.2125,174.3429
+Lower Parihaka Road,,Ōkato,13,Taranaki,back road,sealed,3.4,0,4,4,Fonterra Whareroa,-39.2898,173.7915
+Wataroa Road,,Ōkato,11,Taranaki,back road,sealed,3.2,0,4,4,Fonterra Whareroa,-39.2732,173.8151
+Kaimata Road South,,Inglewood,10,Taranaki,back road,sealed,3.2,0,4,4,Fonterra Whareroa,-39.2014,174.3085
+Raupuha Road,,Stratford,13,Taranaki,back road,sealed,3.2,0,4,4,Fonterra Whareroa,-39.3613,174.4317
+Tipoka Road,,Ōkato,15,Taranaki,back road,gravel,3.1,3.1,4,4,Fonterra Whareroa,-39.3065,173.7891
+Turangi Road Upper,,Onaero,3,Taranaki,back road,sealed,3.1,0,4,4,Fonterra Whareroa,-38.9958,174.3143
+Lower Glenn Road,,Manaia,4,Taranaki,back road,sealed,2.8,0,4,4,Fonterra Whareroa,-39.5459,174.0785
+Lower Kahui Road,,Ōpunake,15,Taranaki,back road,sealed,2.7,0,4,4,Fonterra Whareroa,-39.3274,173.8037
+Monmouth Road,,Stratford,3,Taranaki,back road,sealed,2.5,0,4,4,Fonterra Whareroa,-39.3174,174.2731
+Porikapa Road,,Ōkato,7,Taranaki,back road,sealed,2.3,0,4,4,Fonterra Whareroa,-39.2232,173.8168
+Ngaro Road,,Inglewood,8,Taranaki,back road,sealed,2.2,0,4,4,Fonterra Whareroa,-39.211,174.2693
+Hurworth Road,,Egmont Village,7,Taranaki,street,sealed,1.6,0,4,4,Fonterra Whareroa,-39.1303,174.0646
+Derby Road,,Midhirst,6,Taranaki,back road,part gravel,1.3,0.5,4,4,Fonterra Whareroa,-39.2755,174.2035
+Chester Street,,Waverley,1,Taranaki,street,sealed,0.7,0,4,4,Fonterra Whareroa,-39.7574,174.6346
+Ross Road,,Midhirst,8,Taranaki,back road,sealed,0.6,0,4,4,Fonterra Whareroa,-39.2161,174.2692
+Trent Street,,Waitōtara,0,Taranaki,local main road,sealed,0.4,0,4,4,Open Country Whanganui,-39.8039,174.736
+Ball Road,,Pātea,9,Taranaki,local main road,sealed,0,0,4,4,Fonterra Whareroa,-39.687,174.4312
+Ōhura Road,SH 43,Stratford,20,Taranaki,state highway,sealed,13.9,0,3,3,Fonterra Whareroa,-39.2878,174.5058
+Skinner Road,,Eltham,5,Taranaki,back road,sealed,5.6,0,3,3,Fonterra Whareroa,-39.3912,174.3421
+Upper Pitone Road,,Ōkato,4,Taranaki,back road,sealed,5.3,0,3,3,Fonterra Whareroa,-39.1798,173.92
+Karahaki Road,,Waverley,4,Taranaki,back road,sealed,4.9,0,3,3,Fonterra Whareroa,-39.7577,174.5839
+Dover Road,,Ōkato,2,Taranaki,back road,sealed,4.7,0,3,3,Fonterra Whareroa,-39.1886,173.8985
+Warea Road,,Ōkato,7,Taranaki,back road,sealed,4.7,0,3,3,Fonterra Whareroa,-39.2385,173.8278
+Lower Pitone Road,,Ōkato,3,Taranaki,back road,sealed,4.4,0,3,3,Fonterra Whareroa,-39.1665,173.8993
+Allen Road,,Hāwera,13,Taranaki,back road,sealed,4.3,0,3,3,Fonterra Whareroa,-39.5733,174.4354
+Mangatangi Road,,Waverley,3,Taranaki,back road,sealed,4.2,0,3,3,Fonterra Whareroa,-39.7382,174.6413
+Denbigh Road,,Midhirst,1,Taranaki,back road,sealed,4.1,0,3,3,Fonterra Whareroa,-39.2845,174.2624
+Nopera Road,,Ōpunake,10,Taranaki,back road,sealed,4.1,0,3,3,Fonterra Whareroa,-39.5143,173.9447
+Pungarehu Road,,Ōkato,12,Taranaki,back road,sealed,3.9,0,3,3,Fonterra Whareroa,-39.2754,173.7971
+Frankley Road,,Egmont Village,8,Taranaki,local main road,sealed,3.8,0,3,3,Fonterra Whareroa,-39.1341,174.0509
+Kokiri Road,,Manaia,4,Taranaki,back road,sealed,3.8,0,3,3,Fonterra Whareroa,-39.5229,174.159
+Kirihau Road,,Ōakura,6,Taranaki,street,sealed,3.6,0,3,3,Fonterra Whareroa,-39.1544,174.0089
+Rugby Road,,Inglewood,7,Taranaki,back road,sealed,3.6,0,3,3,Fonterra Whareroa,-39.2158,174.2361
+Brookes Road,,Stratford,3,Taranaki,back road,sealed,3.4,0,3,3,Fonterra Whareroa,-39.3608,174.2967
+Upper Okotuku Road,,Waverley,4,Taranaki,back road,sealed,3.3,0,3,3,Open Country Whanganui,-39.7736,174.6758
+Dalziell Road,,Normanby,6,Taranaki,back road,sealed,3.2,0,3,3,Fonterra Whareroa,-39.4818,174.2792
+Waiinu Beach Road,,Waitōtara,1,Taranaki,local main road,sealed,3.1,0,3,3,Open Country Whanganui,-39.8142,174.7247
+Garsed Road,,Pātea,7,Taranaki,back road,sealed,3,0,3,3,Fonterra Whareroa,-39.7023,174.4453
+Makino Road,,Pātea,13,Taranaki,back road,sealed,3,0,3,3,Fonterra Whareroa,-39.6388,174.4949
+Whenuku Road,,Normanby,3,Taranaki,back road,sealed,2.8,0,3,3,Fonterra Whareroa,-39.5493,174.2487
+Ronald Road,,Stratford,7,Taranaki,back road,sealed,2.8,0,3,3,Fonterra Whareroa,-39.3886,174.2368
+Goodwin Road,,Ōkato,5,Taranaki,back road,sealed,2.8,0,3,3,Fonterra Whareroa,-39.2343,173.8749
+Cross Road,,Midhirst,6,Taranaki,back road,part gravel,2.7,0.4,3,3,Fonterra Whareroa,-39.2955,174.3396
+Bedford Road South,,Midhirst,6,Taranaki,back road,sealed,2.7,0,3,3,Fonterra Whareroa,-39.251,174.2121
+Mokoia Road,,Hāwera,8,Taranaki,back road,sealed,2.6,0,3,3,Fonterra Whareroa,-39.6283,174.3683
+Ngarongo Road,,Normanby,1,Taranaki,back road,sealed,2.5,0,3,3,Fonterra Whareroa,-39.5465,174.2748
+Upper Herengawe Road,,Waverley,2,Taranaki,back road,sealed,2.5,0,3,3,Fonterra Whareroa,-39.7582,174.6543
+Sutherland Road,,Manaia,0,Taranaki,back road,sealed,2.4,0,3,3,Fonterra Whareroa,-39.5538,174.1211
+Ruakere Road,,Ōkato,6,Taranaki,back road,sealed,2.4,0,3,3,Fonterra Whareroa,-39.2272,173.8224
+Lower Stuart Road,,Eltham,3,Taranaki,back road,part gravel,2.1,1.6,3,3,Fonterra Whareroa,-39.4303,174.2734
+Turu Road,,Ōpunake,10,Taranaki,back road,sealed,2.1,0,3,3,Fonterra Whareroa,-39.3674,173.8312
+Wingrove Road,,Eltham,8,Taranaki,back road,gravel,2.1,2.1,3,3,Fonterra Whareroa,-39.3837,174.376
+Lower Kina Road,,Ōpunake,9,Taranaki,back road,sealed,2,0,3,3,Fonterra Whareroa,-39.3854,173.8107
+Rainie Road,,Ohawe,3,Taranaki,back road,sealed,1.9,0,3,3,Fonterra Whareroa,-39.5646,174.1841
+Douglas Road,,Stratford,16,Taranaki,back road,sealed,1.9,0,3,3,Fonterra Whareroa,-39.3035,174.4662
+Lower Inaha Road,,Manaia,4,Taranaki,back road,sealed,1.7,0,3,3,Fonterra Whareroa,-39.5604,174.1668
+Spence Road,,Pātea,7,Taranaki,back road,sealed,1.7,0,3,3,Fonterra Whareroa,-39.705,174.4359
+Celia Street,,Stratford,2,Taranaki,main road,sealed,1.5,0,3,3,Fonterra Whareroa,-39.349,174.27
+Lower Taumaha Road,,Hāwera,12,Taranaki,back road,sealed,1.4,0,3,3,Fonterra Whareroa,-39.6618,174.3928
+Puketapu Road,,Ōpunake,8,Taranaki,back road,sealed,1.3,0,3,3,Fonterra Whareroa,-39.5057,173.9286
+Campbell Road,,Eltham,5,Taranaki,back road,sealed,0.9,0,3,3,Fonterra Whareroa,-39.4651,174.3371
+Kaiapoi Road,,Midhirst,3,Taranaki,back road,sealed,0.8,0,3,3,Fonterra Whareroa,-39.2756,174.2914
+Ihupuku Street,,Waitōtara,0,Taranaki,local main road,sealed,0.5,0,3,3,Open Country Whanganui,-39.8065,174.734
+Tauranga a Ika Street,,Manaia,0,Taranaki,back road,sealed,0.4,0,3,3,Fonterra Whareroa,-39.5506,174.1217
+Rua Road,,Ōpunake,9,Taranaki,back road,gravel,0.4,0.4,3,3,Fonterra Whareroa,-39.3765,173.8523
+Kiri Road,,Ōpunake,10,Taranaki,main road,sealed,0.2,0,3,3,Fonterra Whareroa,-39.436,173.9784
+Upland Road,,Egmont Village,2,Taranaki,back road,sealed,9.7,0,2,2,Fonterra Whareroa,-39.1578,174.1581
+Wilford Road,,Pātea,14,Taranaki,back road,sealed,5.1,0,2,2,Fonterra Whareroa,-39.6419,174.529
+Corbett Road,,Lepperton,4,Taranaki,local main road,sealed,4.9,0,2,2,Fonterra Whareroa,-39.0474,174.1721
+Waiau Road,,Onaero,1,Taranaki,back road,sealed,4.6,0,2,2,Fonterra Whareroa,-38.9989,174.3363
+Lennox Road,,Waverley,6,Taranaki,back road,sealed,4.5,0,2,2,Fonterra Whareroa,-39.8049,174.6643
+Block Eight Road,,Waitōtara,6,Taranaki,back road,sealed,4.4,0,2,2,Open Country Whanganui,-39.7528,174.7176
+Maude Road,,Egmont Village,4,Taranaki,back road,sealed,4.3,0,2,2,Fonterra Whareroa,-39.1755,174.1145
+King Road,,Egmont Village,2,Taranaki,back road,part gravel,3.9,0.6,2,2,Fonterra Whareroa,-39.1386,174.172
+Otauto Road,,Pātea,4,Taranaki,back road,sealed,3.8,0,2,2,Fonterra Whareroa,-39.7249,174.5061
+Kaimata Road North,,Inglewood,7,Taranaki,back road,sealed,3.5,0,2,2,Fonterra Whareroa,-39.1549,174.2924
+Tempsky Road,,Normanby,5,Taranaki,back road,sealed,3.4,0,2,2,Fonterra Whareroa,-39.5046,174.2282
+Lower Normanby Road,,Manaia,2,Taranaki,local main road,sealed,3.3,0,2,2,Fonterra Whareroa,-39.5534,174.1004
+Rangikura Road,,Pātea,6,Taranaki,back road,part gravel,3.1,0.8,2,2,Fonterra Whareroa,-39.765,174.5426
+Waitangi Road,,Waverley,4,Taranaki,back road,sealed,3.1,0,2,2,Fonterra Whareroa,-39.7419,174.6693
+Makara Road,,Midhirst,8,Taranaki,back road,sealed,2.9,0,2,2,Fonterra Whareroa,-39.2413,174.3277
+Mangaone Road,,Inglewood,10,Taranaki,back road,part gravel,2.9,0.2,2,2,Fonterra Whareroa,-39.1507,174.3212
+Ackworth Road,,Lepperton,4,Taranaki,back road,sealed,2.8,0,2,2,Fonterra Whareroa,-39.0838,174.2378
+Upper Ngariki Road,,Ōpunake,13,Taranaki,back road,gravel,2.7,2.7,2,2,Fonterra Whareroa,-39.3404,173.9043
+Bredow Road,,Stratford,16,Taranaki,back road,part gravel,2.7,0.6,2,2,Fonterra Whareroa,-39.3151,174.4646
+Upper Duthie Road,,Kaponga,4,Taranaki,back road,sealed,2.7,0,2,2,Fonterra Whareroa,-39.4064,174.1963
+Sole Road,,Stratford,5,Taranaki,back road,sealed,2.7,0,2,2,Fonterra Whareroa,-39.3786,174.3088
+Flint Road East,,Stratford,2,Taranaki,street,sealed,2.6,0,2,2,Fonterra Whareroa,-39.3208,174.297
+Ahu Ahu Road,,Ōakura,3,Taranaki,back road,sealed,2.5,0,2,2,Fonterra Whareroa,-39.1405,173.93
+Moumahaki Road,,Waitōtara,5,Taranaki,back road,sealed,2.5,0,2,2,Open Country Whanganui,-39.7725,174.6946
+Rahotu Road,,Ōpunake,14,Taranaki,back road,sealed,2.5,0,2,2,Fonterra Whareroa,-39.3358,173.79
+Parahaki Road,,Waverley,2,Taranaki,back road,sealed,2.5,0,2,2,Fonterra Whareroa,-39.7599,174.608
+Mangapoua Road,,Normanby,3,Taranaki,back road,sealed,2.5,0,2,2,Fonterra Whareroa,-39.5584,174.2889
+Dorset Road,,New Plymouth,5,Taranaki,back road,sealed,2.4,0,2,2,Fonterra Whareroa,-39.0783,174.1322
+Oru Road,,Eltham,5,Taranaki,back road,sealed,2.4,0,2,2,Fonterra Whareroa,-39.4199,174.3613
+Lower Ball Road,,Pātea,8,Taranaki,back road,sealed,2.4,0,2,2,Fonterra Whareroa,-39.6939,174.4273
+Te Roti Road,,Normanby,3,Taranaki,back road,sealed,2.3,0,2,2,Fonterra Whareroa,-39.5088,174.2671
+Hoani Road,,Ōkato,2,Taranaki,back road,sealed,2.3,0,2,2,Fonterra Whareroa,-39.2002,173.8641
+Tuna Road,,Midhirst,4,Taranaki,back road,part gravel,2.3,1,2,2,Fonterra Whareroa,-39.2757,174.3017
+Johns Road,,Inglewood,7,Taranaki,back road,sealed,2.3,0,2,2,Fonterra Whareroa,-39.2148,174.2341
+Witiora Road,,Ōpunake,10,Taranaki,back road,sealed,2.2,0,2,2,Fonterra Whareroa,-39.3734,173.8026
+Hu Road,,Eltham,8,Taranaki,back road,sealed,2.1,0,2,2,Fonterra Whareroa,-39.4212,174.3945
+Epiha Road Upper,,Waitara,5,Taranaki,back road,sealed,2.1,0,2,2,Fonterra Whareroa,-39.0033,174.2922
+Otaraoa Road,,Waitara,3,Taranaki,back road,sealed,2,0,2,2,Fonterra Whareroa,-38.9956,174.2737
+Division Road,,Ohawe,5,Taranaki,back road,sealed,2,0,2,2,Fonterra Whareroa,-39.5418,174.1964
+Lower Kiri Road,,Ōpunake,10,Taranaki,back road,sealed,1.9,0,2,2,Fonterra Whareroa,-39.434,173.9784
+Lower Arawhata Road,,Ōpunake,6,Taranaki,back road,sealed,1.9,0,2,2,Fonterra Whareroa,-39.4099,173.8228
+Brewer Road,,Waitōtara,4,Taranaki,back road,sealed,1.9,0,2,2,Open Country Whanganui,-39.7916,174.6909
+Ahuroa Road,,Stratford,11,Taranaki,back road,sealed,1.9,0,2,2,Fonterra Whareroa,-39.3246,174.4059
+Parsons Road,,Pātea,4,Taranaki,back road,sealed,1.8,0,2,2,Fonterra Whareroa,-39.7403,174.5165
+Upper Mangawhero Road,,Kaponga,7,Taranaki,back road,sealed,1.8,0,2,2,Fonterra Whareroa,-39.4039,174.0816
+Matarikoriko Road,,Lepperton,3,Taranaki,back road,sealed,1.7,0,2,2,Fonterra Whareroa,-39.0349,174.2317
+Bayly Road,,Stratford,13,Taranaki,back road,gravel,1.7,1.7,2,2,Fonterra Whareroa,-39.3543,174.4351
+Greenwood Road,,Ōakura,5,Taranaki,back road,sealed,1.7,0,2,2,Fonterra Whareroa,-39.1395,173.9081
+Manganui Road,,Midhirst,4,Taranaki,street,part gravel,1.7,0.3,2,2,Fonterra Whareroa,-39.2526,174.2693
+Hawken Road,,Waitōtara,3,Taranaki,back road,sealed,1.7,0,2,2,Open Country Whanganui,-39.8299,174.7222
+Rutland Road,,Midhirst,3,Taranaki,back road,sealed,1.6,0,2,2,Fonterra Whareroa,-39.2621,174.251
+Whitehead Lane,,Pātea,3,Taranaki,back road,part gravel,1.5,0.8,2,2,Fonterra Whareroa,-39.7372,174.4551
+Kairau Road East,,Lepperton,3,Taranaki,back road,sealed,1.5,0,2,2,Fonterra Whareroa,-39.0354,174.2272
+Lower Manutahi Road,,Pātea,10,Taranaki,back road,sealed,1.5,0,2,2,Fonterra Whareroa,-39.6784,174.4069
+Hone Road,,Ōpunake,8,Taranaki,back road,sealed,1.5,0,2,2,Fonterra Whareroa,-39.496,173.9317
+Little Oeo Road,,Ōpunake,12,Taranaki,back road,sealed,1.5,0,2,2,Fonterra Whareroa,-39.5014,173.9876
+Waiwakaiho Road,,Egmont Village,5,Taranaki,street,sealed,1.5,0,2,2,Fonterra Whareroa,-39.0967,174.1437
+Hassard Street,,Manaia,1,Taranaki,street,part gravel,1.4,0.3,2,2,Fonterra Whareroa,-39.5517,174.1313
+Manutahi Station Road,,Pātea,12,Taranaki,back road,sealed,1.4,0,2,2,Fonterra Whareroa,-39.6635,174.4122
+Crown Road,,Stratford,14,Taranaki,back road,sealed,1.4,0.1,2,2,Fonterra Whareroa,-39.3255,174.4411
+Karamea Street,,New Plymouth,5,Taranaki,street,sealed,1.3,0,2,2,Fonterra Whareroa,-39.0866,174.0403
+Wirihana Road,,Ohawe,4,Taranaki,back road,sealed,1.3,0,2,2,Fonterra Whareroa,-39.5578,174.2335
+Mangatete Road,,Ōkato,4,Taranaki,back road,sealed,1.3,0,2,2,Fonterra Whareroa,-39.2252,173.8966
+Mataikahawai Road,,Ōpunake,3,Taranaki,back road,sealed,1.3,0,2,2,Fonterra Whareroa,-39.4787,173.8836
+Rimutauteka Road,,Inglewood,9,Taranaki,back road,sealed,1.3,0,2,2,Fonterra Whareroa,-39.1279,174.3094
+Pikituroa Road,,Normanby,2,Taranaki,street,sealed,1.2,0,2,2,Fonterra Whareroa,-39.5468,174.2598
+Kearin Road,,Manaia,3,Taranaki,street,sealed,1.2,0,2,2,Fonterra Whareroa,-39.5554,174.1539
+Hurley Road,,Pātea,12,Taranaki,back road,sealed,1.2,0,2,2,Fonterra Whareroa,-39.6456,174.4968
+Horoi Road,,Eltham,5,Taranaki,back road,sealed,1.1,0,2,2,Fonterra Whareroa,-39.4262,174.3599
+Tiromoana Road,,Eltham,5,Taranaki,back road,sealed,1.1,0,2,2,Fonterra Whareroa,-39.4633,174.3431
+Weld Road Lower,,Ōakura,5,Taranaki,back road,sealed,1.1,0,2,2,Fonterra Whareroa,-39.1539,173.9273
+Peters Road,,Egmont Village,5,Taranaki,back road,sealed,1.1,0,2,2,Fonterra Whareroa,-39.1933,174.1401
+Onaero River Road,,Onaero,1,Taranaki,back road,sealed,1.1,0,2,2,Fonterra Whareroa,-39.0004,174.3655
+Hunts Road,,Hāwera,8,Taranaki,back road,sealed,1,0,2,2,Fonterra Whareroa,-39.62,174.3651
+Collingwood Street,,Eltham,1,Taranaki,street,sealed,1,0,2,2,Fonterra Whareroa,-39.4251,174.2938
+Mangawara Road,,Egmont Village,1,Taranaki,back road,sealed,1,0,2,2,Fonterra Whareroa,-39.1424,174.131
+Poto Road,,Stratford,7,Taranaki,back road,sealed,1,0,2,2,Fonterra Whareroa,-39.3609,174.2114
+Feaver Road,,Ōpunake,6,Taranaki,back road,sealed,0.9,0,2,2,Fonterra Whareroa,-39.4045,173.8938
+Brophy Road,,Ōkato,4,Taranaki,back road,sealed,0.9,0,2,2,Fonterra Whareroa,-39.1761,173.8384
+Crompton Road,,Pātea,10,Taranaki,back road,sealed,0.9,0,2,2,Fonterra Whareroa,-39.6703,174.4326
+Thomas Road,,Manaia,4,Taranaki,back road,sealed,0.8,0,2,2,Fonterra Whareroa,-39.5186,174.1308
+Katewheta Road,,Hāwera,7,Taranaki,back road,sealed,0.7,0,2,2,Fonterra Whareroa,-39.5834,174.3663
+Templer Street,,Eltham,2,Taranaki,street,part gravel,0.7,0.1,2,2,Fonterra Whareroa,-39.4152,174.2896
+Coast Road,,Ōkato,11,Taranaki,back road,sealed,0.7,0,2,2,Fonterra Whareroa,-39.2456,173.7737
+Orlando Street,,Stratford,2,Taranaki,street,sealed,0.5,0,2,2,Fonterra Whareroa,-39.3536,174.2925
+Te Maire Road,,Pātea,14,Taranaki,back road,sealed,0.5,0,2,2,Fonterra Whareroa,-39.6374,174.5286
+Cemetery Road,,Manaia,1,Taranaki,back road,sealed,0.4,0,2,2,Fonterra Whareroa,-39.5568,174.1304
+Poplar Grove,,New Plymouth,4,Taranaki,local main road,sealed,0.4,0,2,2,Fonterra Whareroa,-39.0829,174.0459
+Wallath Road,,New Plymouth,4,Taranaki,local main road,sealed,0.3,0,2,2,Fonterra Whareroa,-39.0832,174.0479
+Clifford Road,,Eltham,2,Taranaki,street,sealed,0.3,0,2,2,Fonterra Whareroa,-39.421,174.2896
+Urutī Road,,Urenui,14,Taranaki,back road,sealed,7.3,0,1,1,Fonterra Whareroa,-38.9577,174.5388
+Otaraoa Road,,Onaero,12,Taranaki,back road,sealed,6.8,0,1,1,Fonterra Whareroa,-39.105,174.3511
+Okau Road,,Mōkau,19,Taranaki,local main road,sealed,6.3,0,1,1,Fonterra Whareroa,-38.8693,174.6292
+Okoki Road,,Urenui,5,Taranaki,back road,sealed,5.5,0,1,1,Fonterra Whareroa,-39.0028,174.449
+Ngawhini Road,,Normanby,5,Taranaki,back road,sealed,5.4,0,1,1,Fonterra Whareroa,-39.5438,174.3271
+Braemore Road,,Waverley,7,Taranaki,back road,gravel,4.3,4.3,1,1,Fonterra Whareroa,-39.7064,174.6612
+Waihapa Road,,Eltham,9,Taranaki,back road,part gravel,4.3,1.6,1,1,Fonterra Whareroa,-39.375,174.3915
+Alfred Road,,Egmont Village,1,Taranaki,street,sealed,4.2,0,1,1,Fonterra Whareroa,-39.1524,174.1377
+Upper Ihaia Road,,Ōpunake,12,Taranaki,back road,sealed,4,0,1,1,Fonterra Whareroa,-39.3681,173.9491
+Mangatoro Road,,Mōkau,19,Taranaki,street,gravel,3.8,3.8,1,1,Fonterra Whareroa,-38.8711,174.6496
+Oxford Road,,Ōkato,3,Taranaki,local main road,sealed,3.8,0,1,1,Fonterra Whareroa,-39.2143,173.904
+Henson Road,,Waitōtara,5,Taranaki,back road,gravel,3.5,3.5,1,1,Open Country Whanganui,-39.7567,174.7398
+Gordon Road,,Stratford,13,Taranaki,back road,gravel,3.4,3.4,1,1,Fonterra Whareroa,-39.3078,174.4303
+Cape Road,,Ōkato,13,Taranaki,back road,sealed,3.2,0,1,1,Fonterra Whareroa,-39.2816,173.7875
+Kaipi Road,,Egmont Village,2,Taranaki,back road,sealed,3,0,1,1,Fonterra Whareroa,-39.1271,174.1381
+Clifford Road,,Pātea,10,Taranaki,back road,part gravel,2.9,0.5,1,1,Fonterra Whareroa,-39.6625,174.4837
+Warwick Road,,Stratford,1,Taranaki,street,sealed,2.7,0,1,1,Fonterra Whareroa,-39.3488,174.2968
+Lower Winks Road,,Manaia,2,Taranaki,back road,sealed,2.7,0,1,1,Fonterra Whareroa,-39.5524,174.1432
+Denby Road,,Hāwera,1,Taranaki,street,sealed,2.7,0,1,1,Fonterra Whareroa,-39.5916,174.2695
+Hutiwai Road,,Mōkau,13,Taranaki,street,part gravel,2.7,1.6,1,1,Fonterra Whareroa,-38.8181,174.6017
+Suffolk Road South,,Inglewood,6,Taranaki,street,part gravel,2.7,1.5,1,1,Fonterra Whareroa,-39.1685,174.2702
+Smart Road,,New Plymouth,5,Taranaki,back road,sealed,2.6,0,1,1,Fonterra Whareroa,-39.0886,174.1165
+Wawiri Road,,Stratford,11,Taranaki,back road,sealed,2.5,0,1,1,Fonterra Whareroa,-39.3128,174.4067
+Putahi Road,,Pātea,7,Taranaki,back road,part gravel,2.4,1.2,1,1,Fonterra Whareroa,-39.7293,174.5443
+Upper Kaweora Road,,Ōpunake,11,Taranaki,back road,sealed,2.4,0,1,1,Fonterra Whareroa,-39.3898,173.962
+Airport Drive,,Lepperton,5,Taranaki,local main road,sealed,2.3,0,1,1,Fonterra Whareroa,-39.0276,174.1701
+MidParihaka Road,,Ōkato,11,Taranaki,back road,sealed,2.3,0,1,1,Fonterra Whareroa,-39.2925,173.8743
+Kokako Road,,Waverley,5,Taranaki,back road,sealed,2.2,0,1,1,Fonterra Whareroa,-39.7602,174.5711
+Little Tempsky Road,,Normanby,8,Taranaki,back road,sealed,2,0,1,1,Fonterra Whareroa,-39.4864,174.2122
+Block Nine Road,,Waitōtara,4,Taranaki,back road,sealed,2,0,1,1,Open Country Whanganui,-39.7661,174.7383
+Lysaght Road,,Hāwera,8,Taranaki,back road,part gravel,1.9,0.3,1,1,Fonterra Whareroa,-39.6027,174.3744
+Carrs Road,,Urenui,2,Taranaki,back road,sealed,1.8,0,1,1,Fonterra Whareroa,-38.9858,174.4118
+Kaipikari Road Upper,,Urenui,1,Taranaki,back road,sealed,1.8,0,1,1,Fonterra Whareroa,-38.9992,174.3796
+Little Lepper Road,,Inglewood,3,Taranaki,back road,sealed,1.8,0,1,1,Fonterra Whareroa,-39.1301,174.2036
+Lower Puniho Road,,Ōkato,5,Taranaki,back road,sealed,1.7,0,1,1,Fonterra Whareroa,-39.1983,173.8276
+Omahuru Road,,Normanby,5,Taranaki,back road,sealed,1.7,0,1,1,Fonterra Whareroa,-39.5014,174.2346
+Tihi Road,,Hāwera,9,Taranaki,back road,sealed,1.7,0,1,1,Fonterra Whareroa,-39.5752,174.3864
+Medlicott Road,,Waverley,6,Taranaki,back road,gravel,1.7,1.7,1,1,Fonterra Whareroa,-39.7187,174.5969
+Paetaia Road,,Waitōtara,3,Taranaki,back road,part gravel,1.6,0.7,1,1,Open Country Whanganui,-39.8182,174.7624
+Lower King Road,,Lepperton,5,Taranaki,back road,sealed,1.6,0,1,1,Fonterra Whareroa,-39.0765,174.164
+Ohanga Road,,Onaero,1,Taranaki,local main road,sealed,1.6,0,1,1,Fonterra Whareroa,-39.0078,174.3542
+Lower Herengawe Road,,Waverley,2,Taranaki,back road,gravel,1.6,1.6,1,1,Fonterra Whareroa,-39.775,174.6495
+Neill Road,,Kaponga,3,Taranaki,back road,sealed,1.5,0,1,1,Fonterra Whareroa,-39.4511,174.171
+Minarapa Road,,Ōkato,3,Taranaki,back road,part gravel,1.5,0.1,1,1,Fonterra Whareroa,-39.1841,173.8422
+Perth Road,,Ōkato,2,Taranaki,back road,sealed,1.5,0,1,1,Fonterra Whareroa,-39.1742,173.8789
+Upper Manutahi Road,,Pātea,12,Taranaki,back road,sealed,1.5,0,1,1,Fonterra Whareroa,-39.6588,174.4289
+Upper Katene Road,,Normanby,2,Taranaki,back road,sealed,1.5,0,1,1,Fonterra Whareroa,-39.518,174.2688
+Onewhaia Road,,Normanby,3,Taranaki,back road,sealed,1.5,0,1,1,Fonterra Whareroa,-39.5076,174.2672
+Whakatau Road,,Normanby,5,Taranaki,back road,sealed,1.5,0,1,1,Fonterra Whareroa,-39.5173,174.3216
+Melville Road,,Kaponga,2,Taranaki,back road,sealed,1.5,0,1,1,Fonterra Whareroa,-39.4242,174.1371
+Paraite Road,,Lepperton,5,Taranaki,back road,sealed,1.5,0,1,1,Fonterra Whareroa,-39.044,174.1538
+Kelly Street,,Inglewood,1,Taranaki,street,sealed,1.4,0,1,1,Fonterra Whareroa,-39.1573,174.1968
+Lower Okotuku Road,,Waverley,4,Taranaki,back road,gravel,1.4,1.4,1,1,Open Country Whanganui,-39.7823,174.6744
+Nopera Road,,Urenui,9,Taranaki,back road,sealed,1.4,0,1,1,Fonterra Whareroa,-38.9404,174.4695
+Lepper Road Lower,,Inglewood,2,Taranaki,back road,sealed,1.4,0,1,1,Fonterra Whareroa,-39.1454,174.1893
+Nolan Road,,Hāwera,4,Taranaki,back road,sealed,1.4,0,1,1,Fonterra Whareroa,-39.5978,174.2413
+Buchanan Road,,Hāwera,7,Taranaki,back road,sealed,1.4,0,1,1,Fonterra Whareroa,-39.5718,174.3629
+Mahoetahi Road,,Waitara,4,Taranaki,back road,sealed,1.4,0,1,1,Fonterra Whareroa,-39.008,174.1949
+Wills Road,,Lepperton,5,Taranaki,street,sealed,1.3,0,1,1,Fonterra Whareroa,-39.0296,174.1605
+Anderson Road,,Eltham,1,Taranaki,back road,sealed,1.3,0,1,1,Fonterra Whareroa,-39.4176,174.3123
+Rongomai Road,,Ōkato,7,Taranaki,back road,part gravel,1.3,0.8,1,1,Fonterra Whareroa,-39.2047,173.7977
+Upper Kahui Road,,Ōkato,13,Taranaki,back road,sealed,1.3,0,1,1,Fonterra Whareroa,-39.3083,173.9154
+Urekawa Road,,Pātea,6,Taranaki,back road,part gravel,1.3,0.3,1,1,Fonterra Whareroa,-39.7201,174.5264
+New Road,,Stratford,12,Taranaki,back road,gravel,1.3,1.3,1,1,Fonterra Whareroa,-39.3393,174.4243
+Weld Road Upper,,Ōakura,5,Taranaki,back road,sealed,1.3,0,1,1,Fonterra Whareroa,-39.1569,173.9306
+Elsham Road,,Lepperton,2,Taranaki,back road,sealed,1.3,0,1,1,Fonterra Whareroa,-39.0779,174.2203
+Lower Kaharoa Road,,Pātea,2,Taranaki,back road,sealed,1.2,0,1,1,Fonterra Whareroa,-39.7593,174.4988
+Mangaotea Road,,Midhirst,9,Taranaki,back road,sealed,1.2,0,1,1,Fonterra Whareroa,-39.2162,174.3053
+Wairau Road,,Ōakura,1,Taranaki,back road,sealed,1.2,0,1,1,Fonterra Whareroa,-39.1245,173.9593
+White Road,,Waitōtara,5,Taranaki,back road,part gravel,1.2,1,1,1,Open Country Whanganui,-39.7634,174.7089
+De Havilland Drive,,Lepperton,5,Taranaki,local main road,sealed,1.1,0,1,1,Fonterra Whareroa,-39.0395,174.1568
+Albion Road,,Ōkato,3,Taranaki,back road,sealed,1.1,0,1,1,Fonterra Whareroa,-39.1829,173.9149
+Harvey Road,,Ōkato,14,Taranaki,back road,sealed,1.1,0,1,1,Fonterra Whareroa,-39.2881,173.7695
+Kohiti Road,,Manaia,6,Taranaki,back road,sealed,1.1,0,1,1,Fonterra Whareroa,-39.5256,174.1862
+Rowe Road,,Urenui,13,Taranaki,back road,gravel,1.1,1.1,1,1,Fonterra Whareroa,-38.92,174.4996
+Pukengahu Road,,Eltham,8,Taranaki,back road,gravel,1.1,1.1,1,1,Fonterra Whareroa,-39.3884,174.3808
+Hydro Road,,Egmont Village,5,Taranaki,back road,part gravel,1.1,0.3,1,1,Fonterra Whareroa,-39.1061,174.1182
+Grant Road,,Hāwera,2,Taranaki,street,sealed,1,0,1,1,Fonterra Whareroa,-39.5774,174.3024
+Umutahi Road,,Normanby,7,Taranaki,back road,sealed,1,0,1,1,Fonterra Whareroa,-39.4819,174.2445
+Wallscourt Place,,Normanby,0,Taranaki,back road,sealed,1,0,1,1,Fonterra Whareroa,-39.5352,174.2744
+Stuart Road,,Eltham,4,Taranaki,back road,gravel,1,0.9,1,1,Fonterra Whareroa,-39.4566,174.2779
+Morgans Road,,Egmont Village,8,Taranaki,back road,part gravel,1,0.8,1,1,Fonterra Whareroa,-39.1822,174.062
+Tate Road,,Waitara,2,Taranaki,back road,sealed,0.9,0,1,1,Fonterra Whareroa,-39.007,174.2123
+Pheney Road,,Ōakura,7,Taranaki,back road,sealed,0.9,0,1,1,Fonterra Whareroa,-39.1126,174.0335
+Waipapa Road,,Waitara,2,Taranaki,back road,sealed,0.9,0,1,1,Fonterra Whareroa,-39.0122,174.2495
+Nash Road,,Stratford,2,Taranaki,back road,sealed,0.9,0,1,1,Fonterra Whareroa,-39.3552,174.294
+Wilson Road,,Urenui,1,Taranaki,back road,part gravel,0.9,0.2,1,1,Fonterra Whareroa,-39.0041,174.4023
+Geary Road,,Pātea,12,Taranaki,back road,sealed,0.9,0,1,1,Fonterra Whareroa,-39.6685,174.3875
+Paihini Road,,Ōpunake,12,Taranaki,back road,gravel,0.9,0.9,1,1,Fonterra Whareroa,-39.5128,173.9764
+Paerewa Road,,Waverley,2,Taranaki,back road,part gravel,0.9,0.4,1,1,Fonterra Whareroa,-39.7507,174.6165
+Timaru Road Upper,,Ōkato,4,Taranaki,back road,sealed,0.9,0,1,1,Fonterra Whareroa,-39.1651,173.918
+Henwood Road,,Lepperton,5,Taranaki,local main road,sealed,0.8,0,1,1,Fonterra Whareroa,-39.0627,174.1509
+Burgon Road,,Ohawe,5,Taranaki,back road,sealed,0.8,0,1,1,Fonterra Whareroa,-39.5381,174.2115
+Dingle Road,,Manaia,7,Taranaki,back road,sealed,0.8,0,1,1,Fonterra Whareroa,-39.5487,174.0442
+Kelly Road,,Lepperton,3,Taranaki,back road,sealed,0.8,0,1,1,Fonterra Whareroa,-39.0705,174.2434
+Brecon Road South,,Stratford,2,Taranaki,back road,sealed,0.8,0,1,1,Fonterra Whareroa,-39.3537,174.2807
+Manawapou Road,,Pātea,10,Taranaki,back road,part gravel,0.8,0.4,1,1,Fonterra Whareroa,-39.6871,174.3965
+Lower Katene Road,,Normanby,3,Taranaki,back road,sealed,0.8,0,1,1,Fonterra Whareroa,-39.537,174.2435
+Kaihihi Road Upper,,Ōkato,1,Taranaki,back road,sealed,0.8,0,1,1,Fonterra Whareroa,-39.1907,173.8674
+Dryden Road,,Pātea,7,Taranaki,back road,sealed,0.8,0,1,1,Fonterra Whareroa,-39.7743,174.5494
+Waikaramarama Road,,Urenui,15,Taranaki,back road,gravel,0.8,0.8,1,1,Fonterra Whareroa,-38.9046,174.5079
+Lincoln East Road,,Inglewood,5,Taranaki,back road,sealed,0.8,0,1,1,Fonterra Whareroa,-39.1279,174.2596
+Barry Road,,Lepperton,6,Taranaki,back road,sealed,0.8,0,1,1,Fonterra Whareroa,-39.1032,174.2558
+Snell Road,,Onaero,5,Taranaki,back road,sealed,0.8,0,1,1,Fonterra Whareroa,-39.0202,174.3073
+Aui Street,,Kaponga,8,Taranaki,back road,gravel,0.8,0.8,1,1,Fonterra Whareroa,-39.4086,174.0595
+Ngamotu Road,,Waverley,5,Taranaki,back road,sealed,0.8,0,1,1,Fonterra Whareroa,-39.7169,174.6124
+Nukumaru Station Road,,Waitōtara,6,Taranaki,local main road,unknown,0.8,0,1,1,Open Country Whanganui,-39.8212,174.7994
+Livingstone Lane,,Pātea,2,Taranaki,back road,sealed,0.8,0,1,1,Fonterra Whareroa,-39.7436,174.4624
+Mataro Road,,Urenui,2,Taranaki,back road,sealed,0.8,0,1,1,Fonterra Whareroa,-39.0051,174.3719
+Tai Road,,Ōpunake,8,Taranaki,back road,sealed,0.8,0,1,1,Fonterra Whareroa,-39.3995,173.8093
+Standish Road,,Stratford,6,Taranaki,back road,sealed,0.7,0,1,1,Fonterra Whareroa,-39.3163,174.3409
+Bayly Street,,Waitara,2,Taranaki,street,sealed,0.7,0,1,1,Fonterra Whareroa,-38.9962,174.2521
+McLean Road,,Ohawe,3,Taranaki,street,sealed,0.7,0,1,1,Fonterra Whareroa,-39.557,174.2055
+Croydon Road,,Ōakura,2,Taranaki,back road,sealed,0.7,0,1,1,Fonterra Whareroa,-39.1083,173.9779
+Cross Road,,Lepperton,2,Taranaki,back road,sealed,0.7,0,1,1,Fonterra Whareroa,-39.0711,174.2302
+Nowell Road,,Hāwera,3,Taranaki,back road,sealed,0.7,0,1,1,Fonterra Whareroa,-39.6129,174.2892
+Sangster Road,,Eltham,8,Taranaki,local main road,sealed,0.7,0,1,1,Fonterra Whareroa,-39.4312,174.3926
+Burgess Road,,Ōkato,8,Taranaki,back road,sealed,0.7,0,1,1,Fonterra Whareroa,-39.2408,173.8074
+Dawson Road,,Ōkato,14,Taranaki,back road,sealed,0.7,0,1,1,Fonterra Whareroa,-39.3159,173.8716
+Pakaraka Road,,Waitōtara,6,Taranaki,back road,sealed,0.7,0,1,1,Open Country Whanganui,-39.8139,174.7966
+Pukeone Road,,Waitōtara,3,Taranaki,back road,gravel,0.7,0.7,1,1,Open Country Whanganui,-39.8276,174.7054
+Powerhouse Road,,Pātea,4,Taranaki,back road,sealed,0.7,0,1,1,Fonterra Whareroa,-39.7293,174.4439
+Awai Road,,Lepperton,4,Taranaki,street,gravel,0.7,0.7,1,1,Fonterra Whareroa,-39.0887,174.1807
+Barclay Road,,Midhirst,7,Taranaki,back road,sealed,0.7,0,1,1,Fonterra Whareroa,-39.3244,174.1905
+Hicks Road,,Hāwera,6,Taranaki,back road,sealed,0.7,0,1,1,Fonterra Whareroa,-39.6288,174.329
+Siggs Road,,Ohawe,3,Taranaki,back road,sealed,0.7,0,1,1,Fonterra Whareroa,-39.576,174.1667
+Kapuni Road,,Ohawe,4,Taranaki,back road,gravel,0.7,0.7,1,1,Fonterra Whareroa,-39.576,174.1591
+Hawera Road,,Hāwera,4,Taranaki,back road,gravel,0.7,0.7,1,1,Fonterra Whareroa,-39.6212,174.3118
+Hobb Road,,Pātea,8,Taranaki,back road,gravel,0.7,0.7,1,1,Fonterra Whareroa,-39.6825,174.4627
+Conway Road,,Eltham,1,Taranaki,street,sealed,0.7,0,1,1,Fonterra Whareroa,-39.4335,174.2957
+Rogers Road,,Eltham,5,Taranaki,back road,sealed,0.7,0,1,1,Fonterra Whareroa,-39.4675,174.2719
+Black Road,,Lepperton,4,Taranaki,back road,part gravel,0.7,0.6,1,1,Fonterra Whareroa,-39.0426,174.2525
+Faull Road,,Waitara,4,Taranaki,back road,sealed,0.6,0,1,1,Fonterra Whareroa,-39.0312,174.2692
+Beach Road,,New Plymouth,6,Taranaki,local main road,sealed,0.6,0,1,1,Fonterra Whareroa,-39.0873,174.0211
+Beach Road,,Hāwera,3,Taranaki,back road,sealed,0.6,0,1,1,Fonterra Whareroa,-39.6118,174.273
+Windsor Road,,Inglewood,2,Taranaki,back road,sealed,0.6,0,1,1,Fonterra Whareroa,-39.172,174.1946
+Lander Road,,Hāwera,7,Taranaki,back road,sealed,0.6,0,1,1,Fonterra Whareroa,-39.5834,174.3663
+Anglers Avenue,,Ōkato,11,Taranaki,street,sealed,0.6,0,1,1,Fonterra Whareroa,-39.2429,173.7771
+Manganui Road,,Lepperton,6,Taranaki,back road,sealed,0.6,0,1,1,Fonterra Whareroa,-39.0742,174.2779
+Joll Road,,Pātea,12,Taranaki,back road,sealed,0.6,0,1,1,Fonterra Whareroa,-39.6537,174.4507
+Muggeridge Road,,Hāwera,12,Taranaki,back road,sealed,0.6,0,1,1,Fonterra Whareroa,-39.6595,174.3912
+Page Street,,Hāwera,9,Taranaki,back road,gravel,0.6,0.6,1,1,Fonterra Whareroa,-39.6334,174.369
+Hauroto Road,,Ohawe,2,Taranaki,back road,sealed,0.6,0,1,1,Fonterra Whareroa,-39.5837,174.2277
+Union Road,,Lepperton,6,Taranaki,back road,sealed,0.5,0,1,1,Fonterra Whareroa,-39.0827,174.147
+Urupa Road,,Hāwera,9,Taranaki,street,sealed,0.5,0,1,1,Fonterra Whareroa,-39.5874,174.3834
+McKenna Road,,Pātea,5,Taranaki,back road,sealed,0.5,0,1,1,Fonterra Whareroa,-39.7195,174.4537
+Iti Road,,Ōpunake,10,Taranaki,back road,gravel,0.5,0.5,1,1,Fonterra Whareroa,-39.3683,173.8503
+Oturi Road,,Waverley,0,Taranaki,back road,sealed,0.5,0,1,1,Fonterra Whareroa,-39.7643,174.6303
+Korito Road,,Egmont Village,5,Taranaki,back road,sealed,0.5,0,1,1,Fonterra Whareroa,-39.1708,174.0923
+Ferguson Road,,Onaero,5,Taranaki,back road,sealed,0.5,0,1,1,Fonterra Whareroa,-39.0361,174.3438
+Upper Kiri Road,,Ōpunake,13,Taranaki,back road,sealed,0.5,0,1,1,Fonterra Whareroa,-39.4025,173.9944
+Victoria Road,,Ōakura,1,Taranaki,back road,sealed,0.5,0,1,1,Fonterra Whareroa,-39.1118,173.9616
+Village Settlement Road,,Waverley,5,Taranaki,back road,gravel,0.5,0.5,1,1,Open Country Whanganui,-39.7568,174.6832
+Glentworth Street,,Eltham,1,Taranaki,street,sealed,0.5,0,1,1,Fonterra Whareroa,-39.4349,174.2926
+Ruakere Road Extension,,Ōkato,5,Taranaki,back road,sealed,0.5,0,1,1,Fonterra Whareroa,-39.2278,173.8441
+Old South Road,,Hāwera,8,Taranaki,back road,sealed,0.4,0,1,1,Fonterra Whareroa,-39.6283,174.3683
+Suffolk Road North,,Inglewood,5,Taranaki,back road,sealed,0.4,0,1,1,Fonterra Whareroa,-39.1563,174.2638
+Wybourne Road,,Pātea,5,Taranaki,back road,gravel,0.4,0.4,1,1,Fonterra Whareroa,-39.7641,174.5361
+Waiiti Road,,Urenui,12,Taranaki,back road,sealed,0.4,0,1,1,Fonterra Whareroa,-38.9224,174.4897
+Kaipikari Road Lower,,Urenui,1,Taranaki,back road,sealed,0.4,0,1,1,Fonterra Whareroa,-38.9965,174.377
+Matthew Road,,Waitōtara,4,Taranaki,back road,sealed,0.4,0,1,1,Open Country Whanganui,-39.7727,174.7044
+Forbes Road,,Normanby,4,Taranaki,back road,sealed,0.4,0,1,1,Fonterra Whareroa,-39.5268,174.226
+Mitchell Road,,Manaia,1,Taranaki,back road,gravel,0.4,0.4,1,1,Fonterra Whareroa,-39.5498,174.1139
+Makowhai Road,,Hāwera,4,Taranaki,back road,sealed,0.4,0,1,1,Fonterra Whareroa,-39.5822,174.3237
+Cornwall Road,,Eltham,3,Taranaki,back road,sealed,0.4,0,1,1,Fonterra Whareroa,-39.4057,174.3015
+Tape Road,,Lepperton,6,Taranaki,back road,gravel,0.4,0.4,1,1,Fonterra Whareroa,-39.0788,174.1507
+Katikarā Close,,Ōkato,6,Taranaki,back road,sealed,0.4,0,1,1,Fonterra Whareroa,-39.1356,173.8875
+Inuawai Road,,Normanby,7,Taranaki,back road,sealed,0.3,0,1,1,Fonterra Whareroa,-39.5169,174.2021
+Butler Road,,Manaia,1,Taranaki,back road,gravel,0.3,0.3,1,1,Fonterra Whareroa,-39.5559,174.1211
+Rewa Street,,Inglewood,1,Taranaki,street,sealed,0.3,0,1,1,Fonterra Whareroa,-39.1566,174.1917
+Ruakere Road Extn,,Ōkato,5,Taranaki,back road,gravel,0.3,0.3,1,1,Fonterra Whareroa,-39.2251,173.8464
+Ashley Road,,Lepperton,2,Taranaki,back road,part gravel,0.3,0.2,1,1,Fonterra Whareroa,-39.0725,174.1976
+Young Road,,Ōpunake,2,Taranaki,back road,sealed,0.3,0,1,1,Fonterra Whareroa,-39.4546,173.8838
+Taylor Road,,Stratford,4,Taranaki,street,sealed,0.3,0,1,1,Fonterra Whareroa,-39.3737,174.2986
+Raleigh Street,,Waitara,2,Taranaki,local main road,sealed,0.2,0,1,1,Fonterra Whareroa,-39.0151,174.2173
+Katotauru Road,,Manaia,6,Taranaki,back road,sealed,0.2,0,1,1,Fonterra Whareroa,-39.5257,174.1832
+Old South Road,,Ōkato,0,Taranaki,local main road,sealed,0.2,0,1,1,Fonterra Whareroa,-39.1925,173.8781
+Old Mountain Road,,Midhirst,6,Taranaki,back road,sealed,0.2,0,1,1,Fonterra Whareroa,-39.2371,174.2444
+Percy Street,,Pātea,5,Taranaki,street,gravel,0.2,0.2,1,1,Fonterra Whareroa,-39.7125,174.4543
+Old Normanby Road,,Manaia,5,Taranaki,back road,sealed,0.2,0,1,1,Fonterra Whareroa,-39.5343,174.1838
+Goodson Road,,Hāwera,3,Taranaki,street,sealed,0.2,0,1,1,Fonterra Whareroa,-39.5681,174.2543
+Ekuarangi Place,,Ōakura,1,Taranaki,street,sealed,0.2,0,1,1,Fonterra Whareroa,-39.1293,173.9613
+Johnson Road,,Urenui,7,Taranaki,street,sealed,0.2,0,1,1,Fonterra Whareroa,-38.9607,174.4492
+Tainui Terrace,,Inglewood,1,Taranaki,street,sealed,0.1,0,1,1,Fonterra Whareroa,-39.1589,174.1912
+Upper Hunter Road,,Eltham,5,Taranaki,back road,sealed,0.1,0,1,1,Fonterra Whareroa,-39.4255,174.2512
+Ta Paora Drive,,Lepperton,6,Taranaki,street,sealed,0.1,0,1,1,Fonterra Whareroa,-39.021,174.156
+Pahakahaka Drive,,Ōakura,1,Taranaki,street,sealed,0.1,0,1,1,Fonterra Whareroa,-39.1285,173.9622
+Green's Lane,,Ōpunake,14,Taranaki,street,sealed,0.1,0,1,1,Fonterra Whareroa,-39.3335,173.8053
+Mamaku Road,,Waitara,4,Taranaki,back road,sealed,0.1,0,1,1,Fonterra Whareroa,-39.0341,174.2515
+Egmont Street,,Normanby,0,Taranaki,street,sealed,0,0,1,1,Fonterra Whareroa,-39.5404,174.2743
+Otaraoa Road Tunnel,,Onaero,13,Taranaki,back road,unknown,0,0,1,1,Fonterra Whareroa,-39.1119,174.3551
+Parihaka Road,,Ōkato,11,Taranaki,back road,sealed,0,0,1,1,Fonterra Whareroa,-39.2927,173.8722

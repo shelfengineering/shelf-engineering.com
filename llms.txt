@@ -49,6 +49,10 @@ We probed 679 Auckland businesses across 7 verticals against Gemini, OpenAI, Cla
 - NZ Tanker Roads (https://shelfengineering.com/tanker-roads/): An estimate of which New Zealand roads milk tankers use, modelled from regional council dairy shed records, milk factory locations and OpenStreetMap roads; routes are modelled, not observed
 - VoicedRPG (https://voicedrpg.shelfengineering.com): A voice-acted narrative RPG engine built across eight iterations — playable now, with v1–v7 kept live as an evolution showcase
 
+## Open data
+
+- [NZ Tanker Roads data](https://shelfengineering.com/tanker-roads/data/): Road-by-road CSV files, one per region, of New Zealand roads on a modelled milk tanker route: road name, nearest town, type, sealed or gravel, length, and dairy sheds served. A proxy for rural roads with regular heavy traffic, based on the anecdote that tanker roads are kept in better order. It does not measure road condition or closures. File list: https://shelfengineering.com/tanker-roads/data/index.json
+
 ## Values
 
 - Education first: we explain new concepts clearly, we don't sell fear

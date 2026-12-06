@@ -19,6 +19,7 @@
 <meta name="twitter:title" content="Which roads does the milk tanker use? | NZ Tanker Roads">
 <meta name="twitter:description" content="Nobody publishes milk tanker routes in New Zealand, so this map works them out from council dairy shed records, milk factory locations and OpenStreetMap roads.">
 <meta name="color-scheme" content="light dark">
+<link rel="alternate" type="text/csv" title="All tanker roads" href="data/new-zealand.csv">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
@@ -128,6 +129,7 @@ a { color: inherit; text-decoration-color: var(--ink-3); text-underline-offset: 
     <p class="lede">Nobody publishes tanker routes. This map works them out: every dairy shed a regional council has on public record (plus estimates where records are missing) is sent along the quickest road to its nearest milk factory, and each stretch of road is coloured by how many sheds' milk passes over it.</p>
   </header>
 
+  <noscript><p class="src">The map needs JavaScript. The same roads are listed as plain files: <a href="data/">tanker road data</a>.</p></noscript>
   <div class="figures" id="figures"></div>
 
   <div class="regionbar"><span class="ctl-label">Jump to a region</span><div class="regions" id="regions"></div></div>
@@ -170,6 +172,7 @@ a { color: inherit; text-decoration-color: var(--ink-3); text-underline-offset: 
   </div>
 
   <p class="src" id="src"></p>
+  <p class="src">The same roads as plain files, for spreadsheets, route planners and AI agents: <a href="data/">tanker road data</a>.</p>
   <p class="src">Shed records are council open data and stay &copy; the councils named above: Waikato, Taranaki and Horizons publish theirs under CC BY 4.0, Bay of Plenty under CC BY-ND, the others under their own terms. Holder names were never downloaded. Road, coast and river data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, under the Open Database License, and the road file this page loads is offered under the same licence. Herd counts: <a href="https://www.dairynz.co.nz/media/oglesqfm/nz-dairy-statistics-24-25.pdf">DairyNZ, New Zealand Dairy Statistics 2024/25</a>.</p>
   <p class="src">A <a href="/projects/">Shelf Engineering project</a>, built with Claude. This is a model, not a record of where any tanker drives, and it is not connected to any dairy company.</p>
 </div>

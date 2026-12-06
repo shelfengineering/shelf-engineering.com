@@ -1,0 +1,718 @@
+road,ref,near,near_km,region,type,surface,km,km_gravel,sheds,sheds_with_estimates,towards,lat,lon
+Bluff Highway,SH 1,Invercargill,10,Southland,state highway,sealed,14.6,0,471,471,Open Country Awarua,-46.4992,168.3722
+Dee Street,SH 6,Invercargill,0,Southland,state highway,sealed,2.6,0,382,382,Open Country Awarua,-46.4108,168.3473
+Clyde Street,SH 1,Invercargill,0,Southland,state highway,sealed,1.9,0,382,382,Open Country Awarua,-46.4147,168.3473
+Drury Lane,,Invercargill,3,Southland,local main road,sealed,1.2,0,382,382,Open Country Awarua,-46.3887,168.3416
+Gloucester Street,,Invercargill,4,Southland,local main road,sealed,1,0,382,382,Open Country Awarua,-46.3759,168.3416
+Bay Road,,Invercargill,2,Southland,local main road,sealed,0.6,0,382,382,Open Country Awarua,-46.3892,168.3469
+SH 1,,Invercargill,0,Southland,state highway,sealed,0,0,382,382,Open Country Awarua,-46.413,168.3472
+Ballast Road,,Gore,4,Southland,back road,sealed,0.2,0,237,303,Mataura Valley Milk Gore,-46.0825,168.9886
+Pease Street,,Gore,4,Southland,back road,sealed,0.1,0,237,303,Mataura Valley Milk Gore,-46.083,168.9892
+Wallacetown Lorneville Highway,SH 99,Wallacetown,2,Southland,state highway,sealed,3.2,0,200,200,Open Country Awarua,-46.3383,168.3189
+Steel Road,,Invercargill,5,Southland,local main road,sealed,2.8,0,200,200,Open Country Awarua,-46.3692,168.3273
+West Plains Road,,Invercargill,5,Southland,local main road,sealed,1.5,0,200,200,Open Country Awarua,-46.3691,168.3366
+Riverton Wallacetown Highway,SH 99,Wallacetown,1,Southland,state highway,sealed,23.3,0,199,199,Open Country Awarua,-46.3265,168.2842
+Dalry Street,SH 99,Wallacetown,0,Southland,state highway,sealed,0.6,0,199,199,Open Country Awarua,-46.3302,168.2923
+North Road,,Edendale,0,Southland,main road,part gravel,1.3,0.3,196,196,Fonterra Edendale,-46.3109,168.7853
+Winton Lorneville Highway,SH 6,Wallacetown,5,Southland,state highway,sealed,17.2,0,182,182,Open Country Awarua,-46.3444,168.3475
+Winton Lorneville Road,SH 6,Wallacetown,5,Southland,state highway,sealed,4.3,0,182,182,Open Country Awarua,-46.3417,168.3474
+North Road,SH 6,Invercargill,5,Southland,state highway,sealed,2.7,0,182,182,Open Country Awarua,-46.3687,168.3474
+SH 6,,Wallacetown,5,Southland,state highway,sealed,0,0,182,182,Open Country Awarua,-46.3447,168.3476
+Waipahi Highway,SH 1,Gore,4,Southland,state highway,sealed,17.4,0,142,161,Mataura Valley Milk Gore,-46.0812,168.9886
+Dipton-Winton Highway,SH 6;SH 96,Winton,1,Southland,state highway,sealed,27.1,0,132,132,Open Country Awarua,-46.1288,168.3245
+Great North Road,SH 6;SH 96,Winton,0,Southland,state highway,sealed,2.5,0,132,132,Open Country Awarua,-46.1374,168.3268
+Dipton Winton Highway,SH 6;SH 96,Winton,1,Southland,state highway,sealed,0.1,0,132,132,Open Country Awarua,-46.1315,168.3252
+Seaward Road,,Edendale,0,Southland,main road,sealed,1.1,0,114,114,Fonterra Edendale,-46.3115,168.7846
+Railway Esplanade,SH 1,Gore,1,Southland,state highway,sealed,1,0,114,114,Mataura Valley Milk Gore,-46.0983,168.9531
+Mataura River Bridge,SH 1,Gore,0,Southland,state highway,sealed,0.3,0,114,114,Mataura Valley Milk Gore,-46.0988,168.9488
+Waikaka Valley Highway,SH 90,Gore,5,Southland,state highway,sealed,11.9,0,68,113,Mataura Valley Milk Gore,-46.0766,169.0027
+Waimea Highway,SH 94,Gore,1,Southland,state highway,sealed,27.4,0,108,108,Mataura Valley Milk Gore,-46.0863,168.9429
+Hokonui Drive,SH 94,Gore,1,Southland,state highway,sealed,1.2,0,108,108,Mataura Valley Milk Gore,-46.0934,168.9443
+Norfolk Street,,Gore,0,Southland,street,sealed,0.2,0,108,108,Mataura Valley Milk Gore,-46.0984,168.9479
+SH 1,,Gore,0,Southland,state highway,sealed,0.1,0,108,108,Mataura Valley Milk Gore,-46.0987,168.9484
+Irwell Street,,Gore,0,Southland,street,sealed,0,0,108,108,Mataura Valley Milk Gore,-46.0977,168.9461
+Gropers Bush Thornbury Road,,Riverton / Aparima,9,Southland,main road,sealed,8,0,84,84,Open Country Awarua,-46.2772,168.0786
+Winton-Wreys Bush Highway,SH 96,Winton,2,Southland,state highway,sealed,26.2,0,82,82,Open Country Awarua,-46.1251,168.3043
+Edendale Woodlands Highway,SH 1,Edendale,1,Southland,state highway,sealed,19.8,0,82,82,Fonterra Edendale,-46.3099,168.7717
+Salford Street,,Edendale,1,Southland,main road,sealed,0.7,0,82,82,Fonterra Edendale,-46.3103,168.7768
+SH 1,,Edendale,1,Southland,state highway,sealed,0,0,82,82,Fonterra Edendale,-46.3093,168.7762
+Edendale Seaward Downs Road,,Edendale,1,Southland,main road,sealed,7.1,0,81,81,Fonterra Edendale,-46.3213,168.7811
+Newcastle Street,SH 94,Riversdale,1,Southland,state highway,sealed,1.2,0,81,81,Mataura Valley Milk Gore,-45.8978,168.7394
+Motu Rimu Road,,Invercargill,9,Southland,main road,sealed,8,0,76,76,Open Country Awarua,-46.4829,168.3939
+Riverton Otautau Road,,Otautau,11,Southland,main road,sealed,20.3,0,71,71,Open Country Awarua,-46.2341,168.0474
+Lumsden-Riversdale Highway,SH 94,Riversdale,2,Southland,state highway,sealed,30.2,0,68,68,Mataura Valley Milk Gore,-45.8874,168.7315
+Pioneer Highway,SH 1,Edendale,2,Southland,state highway,sealed,11.8,0,65,65,Fonterra Edendale,-46.2959,168.7914
+Main Street,,Otautau,0,Southland,main road,sealed,2.4,0,61,61,Open Country Awarua,-46.1415,167.9961
+Otautau Wreys Bush Road,,Otautau,2,Southland,main road,sealed,11.8,0,58,58,Open Country Awarua,-46.1287,167.9869
+Argyle Otahuti Road,,Wallacetown,4,Southland,local main road,sealed,16.8,0,44,44,Open Country Awarua,-46.314,168.2497
+Seaward Downs Gorge Road,,Edendale,8,Southland,local main road,sealed,13,0,42,42,Fonterra Edendale,-46.385,168.7526
+Gorge Road Invercargill Highway,,Kennington,7,Southland,main road,sealed,17.6,0,40,40,Open Country Awarua,-46.4509,168.4618
+Five Rivers Lumsden Highway,SH 6;SH 94,Lumsden,1,Southland,state highway,sealed,13,0,39,39,Mataura Valley Milk Gore,-45.7254,168.4357
+Flora Road,SH 6;SH 94,Lumsden,0,Southland,state highway,sealed,1.5,0,39,39,Mataura Valley Milk Gore,-45.7352,168.44
+Lumsden Riversdale Highway,SH 94,Lumsden,1,Southland,state highway,sealed,0.1,0,39,39,Mataura Valley Milk Gore,-45.7413,168.4518
+Otautau Tuatapere Road,,Otautau,2,Southland,main road,sealed,29.1,0,36,36,Open Country Awarua,-46.1268,167.9771
+Waikaka Road,,Gore,10,Southland,local main road,sealed,14.4,0,25,36,Mataura Valley Milk Gore,-46.0341,169.0308
+Lorne Dacre Road,SH 98,Woodlands,6,Southland,state highway,sealed,10.9,0,36,36,Fonterra Edendale,-46.3159,168.6019
+Brydone Glencoe Road,,Edendale,7,Southland,local main road,sealed,17.5,0,34,34,Fonterra Edendale,-46.2519,168.7911
+Edendale Wyndham Road,,Edendale,2,Southland,main road,sealed,3.1,0,33,33,Fonterra Edendale,-46.3147,168.8064
+Ferry Road,,Edendale,0,Southland,main road,sealed,0.8,0,33,33,Fonterra Edendale,-46.3118,168.7856
+Mataura Island Road,,Edendale,8,Southland,local main road,sealed,6.7,0,29,29,Fonterra Edendale,-46.3894,168.7737
+Glencoe Highway,SH 96,Edendale,19,Southland,state highway,sealed,7.9,0,28,28,Fonterra Edendale,-46.1897,168.6221
+Mckinnon Road,,Gore,4,Southland,back road,part gravel,2.7,1,28,28,Mataura Valley Milk Gore,-46.0806,168.983
+Talbot Street,,Gore,4,Southland,back road,sealed,0,0,28,28,Mataura Valley Milk Gore,-46.0813,168.9832
+Mossburn Lumsden Highway,SH 94,Lumsden,3,Southland,state highway,sealed,15.9,0,27,27,Mataura Valley Milk Gore,-45.7164,168.4284
+Rimu Seaward Downs Road,,Edendale,8,Southland,main road,sealed,15.4,0,25,25,Fonterra Edendale,-46.3818,168.7522
+Glenkenich Road,,Gore,13,Southland,local main road,sealed,7.9,0,14,25,Mataura Valley Milk Gore,-45.995,169.0322
+Ferry Street,,Wyndham,1,Southland,main road,sealed,1.9,0,25,25,Fonterra Edendale,-46.3229,168.8323
+Orepuki Riverton Highway,SH 99,Riverton / Aparima,1,Southland,state highway,sealed,26.5,0,24,24,Open Country Awarua,-46.3545,168.0101
+Palmerston Street,SH 99,Riverton / Aparima,1,Southland,state highway,sealed,1.5,0,24,24,Open Country Awarua,-46.3453,168.0237
+Downing Street,SH 99,Riverton / Aparima,1,Southland,state highway,sealed,0.4,0,24,24,Open Country Awarua,-46.3427,168.0212
+High Street,SH 99,Riverton / Aparima,1,Southland,state highway,sealed,0.2,0,24,24,Open Country Awarua,-46.3419,168.021
+Whiterig Road,,Gore,3,Southland,local main road,sealed,8.8,0,23,23,Mataura Valley Milk Gore,-46.0729,168.9646
+Boundary Road,,Invercargill,7,Southland,main road,sealed,3.4,0,22,22,Open Country Awarua,-46.4637,168.3994
+Mataura Island Fortrose Road,,Wyndham,12,Southland,local main road,sealed,16.6,0,20,20,Fonterra Edendale,-46.435,168.7984
+Winton - Hedgehope Highway,SH 96,Woodlands,17,Southland,state highway,sealed,16.5,0,20,20,Fonterra Edendale,-46.2069,168.5463
+Boundary Road,,Otautau,14,Southland,local main road,sealed,7.4,0,20,20,Open Country Awarua,-46.2063,168.1482
+Devery Road,,Tūātapere,14,Southland,main road,sealed,1.7,0,20,20,Open Country Awarua,-46.0535,167.827
+Otautau Nightcaps Road,,Otautau,3,Southland,local main road,sealed,10.3,0,18,18,Open Country Awarua,-46.1165,167.9956
+Wreys Bush-Mossburn Road,,Nightcaps,7,Southland,main road,sealed,34.5,0,17,17,Open Country Awarua,-45.9939,168.1087
+Hundred Line Road East,,Winton,9,Southland,local main road,sealed,12.8,0,17,17,Open Country Awarua,-46.0568,168.3126
+Grove Bush Woodlands Road,,Woodlands,6,Southland,local main road,sealed,4.9,0,17,17,Fonterra Edendale,-46.3144,168.5051
+Devon Street,SH 94,Mossburn,1,Southland,state highway,sealed,1,0,17,17,Mataura Valley Milk Gore,-45.671,168.2421
+Rockdale Road,,Invercargill,5,Southland,main road,sealed,4.4,0,16,16,Open Country Awarua,-46.4433,168.3993
+Lochiel Bridge Road,,Winton,7,Southland,local main road,sealed,5.3,0,15,15,Open Country Awarua,-46.2054,168.3401
+Oporo Flat Road,,Winton,8,Southland,local main road,sealed,13.3,0,14,14,Open Country Awarua,-46.2093,168.2794
+Ohai Clifden Highway,,Tūātapere,14,Southland,main road,sealed,20.4,0,13,13,Open Country Awarua,-46.0489,167.8199
+Riversdale-Waikaia Road,,Riversdale,2,Southland,local main road,sealed,14.5,0,13,13,Mataura Valley Milk Gore,-45.8874,168.7495
+Spar Bush Winton Road,,Winton,8,Southland,back road,sealed,5.9,0,13,13,Open Country Awarua,-46.1978,168.2622
+Limehills Browns Road,,Winton,8,Southland,back road,sealed,13.4,0,12,12,Fonterra Edendale,-46.15,168.4263
+Drummond Heddon Bush Road,,Otautau,12,Southland,local main road,sealed,7.2,0,12,12,Open Country Awarua,-46.1399,168.1511
+Tussock Creek Grove Bush Road,,Woodlands,9,Southland,local main road,sealed,5.9,0,12,12,Fonterra Edendale,-46.2932,168.4796
+Woodstock Road,,Woodlands,7,Southland,back road,sealed,4.3,0,12,12,Fonterra Edendale,-46.3059,168.6032
+Holmes Street,,Mossburn,0,Southland,main road,sealed,0.6,0,12,12,Mataura Valley Milk Gore,-45.6677,168.2338
+Tuatapere Orepuki Highway,SH 99,Tūātapere,16,Southland,state highway,sealed,17.7,0,11,11,Open Country Awarua,-46.2726,167.7293
+Knapdale Road,,Gore,12,Southland,local main road,sealed,9,0,11,11,Mataura Valley Milk Gore,-45.9948,168.917
+East Road,SH 1,Invercargill,4,Southland,state highway,sealed,5.3,0,11,11,Open Country Awarua,-46.4061,168.3936
+Stafford Street,SH 99,Tūātapere,17,Southland,state highway,sealed,0.9,0,11,11,Open Country Awarua,-46.284,167.7371
+Tay Street Roundabout,SH 1,Invercargill,4,Southland,state highway,sealed,0,0,11,11,Open Country Awarua,-46.4062,168.3935
+Wyndham Road,,Wyndham,1,Southland,main road,sealed,9.4,0,10,10,Fonterra Edendale,-46.3218,168.8596
+Dacre Morton Mains Road,,Woodlands,8,Southland,local main road,sealed,6.6,0,10,10,Fonterra Edendale,-46.3304,168.6381
+Transmission Line Road,,Nightcaps,13,Southland,local main road,sealed,3.9,0,10,10,Open Country Awarua,-46.0365,168.1644
+Thornbury Waimatuku Road,,Wallacetown,10,Southland,local main road,sealed,3.5,0,10,10,Open Country Awarua,-46.2988,168.1638
+Waimea Valley Road,,Riversdale,11,Southland,local main road,part gravel,27,3,9,9,Mataura Valley Milk Gore,-45.9925,168.803
+Wyndham Mokoreta Road,,Wyndham,2,Southland,local main road,sealed,22.8,0,9,9,Fonterra Edendale,-46.3297,168.8709
+Mandeville Kingston Crossing Road,,Riversdale,8,Southland,local main road,sealed,18.5,0,9,9,Mataura Valley Milk Gore,-45.968,168.7718
+Avondale Road,,Nightcaps,9,Southland,local main road,part gravel,14.8,2.2,9,9,Open Country Awarua,-46.0061,168.1342
+Fairfax Isla Bank Road,,Otautau,13,Southland,local main road,sealed,6.1,0,9,9,Open Country Awarua,-46.2063,168.1359
+Kapuka South Road,,Woodlands,14,Southland,back road,sealed,4.7,0,9,9,Open Country Awarua,-46.4736,168.624
+Curran Road,,Invercargill,3,Southland,local main road,sealed,3.1,0,9,9,Open Country Awarua,-46.4295,168.3116
+Stead Street,,Invercargill,3,Southland,main road,sealed,2.3,0,9,9,Open Country Awarua,-46.4264,168.3185
+Bond Street,,Invercargill,1,Southland,main road,sealed,1.2,0,9,9,Open Country Awarua,-46.4229,168.3413
+Tweed Street,,Invercargill,1,Southland,main road,sealed,0.3,0,9,9,Open Country Awarua,-46.4185,168.3371
+Malta Street,,Wyndham,0,Southland,street,sealed,0.3,0,9,9,Fonterra Edendale,-46.3274,168.8537
+Cardigan Road,,Wyndham,0,Southland,local main road,sealed,0.2,0,9,9,Fonterra Edendale,-46.3282,168.8537
+South Hillend Dipton Road,,Winton,10,Southland,local main road,sealed,13.3,0,8,8,Open Country Awarua,-46.0549,168.3093
+Kaiwera Road,,Gore,12,Southland,local main road,sealed,13.1,0,7,8,Mataura Valley Milk Gore,-46.1055,169.1016
+Josephville-Saint Patricks Road,,Balfour,7,Southland,local main road,sealed,6.8,0,8,8,Mataura Valley Milk Gore,-45.8041,168.5146
+Dipton Castle Rock Road,,Balfour,18,Southland,local main road,sealed,6.3,0,8,8,Open Country Awarua,-45.8974,168.3662
+Otamita Road,,Gore,10,Southland,local main road,sealed,4.4,0,8,8,Mataura Valley Milk Gore,-46.008,168.9179
+Langford Road,,Winton,11,Southland,local main road,sealed,3.4,0,8,8,Open Country Awarua,-46.057,168.2562
+Dipton Castlerock Road,,Balfour,18,Southland,local main road,sealed,0,0,8,8,Open Country Awarua,-45.8987,168.367
+Otama Road,,Gore,13,Southland,local main road,sealed,12.4,0,7,7,Mataura Valley Milk Gore,-45.9838,168.9103
+Lawson Road,,Woodlands,12,Southland,back road,part gravel,9.5,5.7,7,7,Open Country Awarua,-46.4634,168.5873
+Clifden Highway,SH 99,Tūātapere,12,Southland,state highway,sealed,8.6,0,7,7,Open Country Awarua,-46.0275,167.7182
+Hundred Line Road West,,Nightcaps,11,Southland,local main road,sealed,7.8,0,7,7,Open Country Awarua,-46.0569,168.1018
+Mabel Woodstock Road,,Woodlands,9,Southland,back road,sealed,6.5,0,7,7,Fonterra Edendale,-46.2746,168.5623
+Wairio Wreys Bush Road,,Nightcaps,6,Southland,back road,sealed,6.3,0,7,7,Open Country Awarua,-46.0135,168.071
+Woods Road,,Winton,6,Southland,back road,sealed,4.3,0,7,7,Open Country Awarua,-46.1733,168.2545
+Woodlands South Road,,Woodlands,1,Southland,local main road,sealed,4.1,0,7,7,Fonterra Edendale,-46.3586,168.5565
+Main Street,SH 1,Mataura,1,Southland,state highway,sealed,1.9,0,7,7,Fonterra Edendale,-46.2002,168.8546
+Flemington Road,,Woodlands,1,Southland,local main road,sealed,0.6,0,7,7,Fonterra Edendale,-46.3571,168.5525
+Mill Road North,,Kennington,3,Southland,local main road,sealed,10.4,0,6,6,Open Country Awarua,-46.3807,168.4164
+Ellis Road,,Lumsden,7,Southland,local main road,sealed,10.2,0,6,6,Mataura Valley Milk Gore,-45.6797,168.4264
+Rakahouka Hedgehope Road,,Woodlands,11,Southland,local main road,sealed,9.5,0,6,6,Fonterra Edendale,-46.2572,168.5242
+Lindsay Calcium Road,,Otautau,12,Southland,local main road,sealed,5.1,0,6,6,Open Country Awarua,-46.2063,168.1273
+Gregory Road,,Wyndham,25,Southland,back road,gravel,2.9,2.9,6,6,Fonterra Edendale,-46.5539,168.8156
+Main Street,SH 1,Gore,1,Southland,state highway,sealed,2,0,6,6,Mataura Valley Milk Gore,-46.1058,168.9409
+Half Mile Road,SH 99,Tūātapere,1,Southland,state highway,sealed,1.1,0,6,6,Open Country Awarua,-46.1299,167.6831
+Orawia Road,,Tūātapere,1,Southland,main road,sealed,0.7,0,6,6,Open Country Awarua,-46.1262,167.6931
+Bridge Street,SH 99,Tūātapere,0,Southland,state highway,sealed,0.2,0,6,6,Open Country Awarua,-46.1315,167.6895
+Bridge Street,SH 93,Mataura,0,Southland,state highway,sealed,0.2,0,6,6,Fonterra Edendale,-46.1946,168.8677
+Medway Street,SH 1,Gore,0,Southland,state highway,sealed,0.2,0,6,6,Mataura Valley Milk Gore,-46.0989,168.9464
+SH 1;SH 94,,Gore,0,Southland,state highway,sealed,0,0,6,6,Mataura Valley Milk Gore,-46.099,168.946
+Wyndham Letterbox Road,,Wyndham,1,Southland,local main road,sealed,14,0,5,5,Fonterra Edendale,-46.3371,168.8473
+Tokanui Gorge Road Highway,,Wyndham,26,Southland,main road,sealed,11.8,0,5,5,Fonterra Edendale,-46.5626,168.839
+Fortrose Otara Road,,Wyndham,28,Southland,local main road,sealed,11.1,0,5,5,Fonterra Edendale,-46.579,168.826
+Wilsons Crossing Road,,Wallacetown,10,Southland,local main road,sealed,10.3,0,5,5,Open Country Awarua,-46.252,168.3412
+Main Wendonside Road,,Riversdale,10,Southland,back road,part gravel,9.7,1.7,5,5,Mataura Valley Milk Gore,-45.8111,168.7399
+Rimu Road,,Kennington,1,Southland,main road,sealed,9.1,0,5,5,Open Country Awarua,-46.396,168.4578
+Island Edendale Road,,Wyndham,2,Southland,local main road,sealed,8.4,0,5,5,Fonterra Edendale,-46.3367,168.8199
+Mayfield Road,,Winton,10,Southland,back road,sealed,8,0,5,5,Open Country Awarua,-46.099,168.2095
+Centre Road,,Riverton / Aparima,5,Southland,back road,part gravel,6.9,0.7,5,5,Open Country Awarua,-46.3087,168.0151
+Gladfield Road,,Otautau,12,Southland,back road,sealed,6.5,0,5,5,Open Country Awarua,-46.1263,168.1496
+Waikouro Wairio Road,,Nightcaps,10,Southland,back road,part gravel,6.2,5.5,5,5,Open Country Awarua,-46.0541,167.9947
+Jewitt Road,,Winton,19,Southland,back road,gravel,5.9,5.9,5,5,Fonterra Edendale,-46.1763,168.5591
+Gore - Mataura Highway,SH 1,Gore,4,Southland,state highway,sealed,5.7,0,5,5,Mataura Valley Milk Gore,-46.1339,168.9195
+Kennington Waimatua Road,,Kennington,2,Southland,main road,sealed,5.7,0,5,5,Open Country Awarua,-46.4047,168.4535
+Browns Otapiri Road,,Winton,9,Southland,back road,part gravel,5.7,0.7,5,5,Fonterra Edendale,-46.1057,168.4316
+Centre Bush Otapiri Road,,Winton,11,Southland,back road,sealed,5.3,0,5,5,Open Country Awarua,-46.0465,168.3604
+Riverside Road,,Winton,3,Southland,local main road,sealed,4.8,0,5,5,Open Country Awarua,-46.1203,168.2909
+Wreys Bush-Nightcaps Highway,SH 96,Nightcaps,7,Southland,state highway,sealed,4.7,0,5,5,Open Country Awarua,-46.0001,168.104
+Oteramika Road,,Invercargill,4,Southland,main road,sealed,4.4,0,5,5,Open Country Awarua,-46.4173,168.4016
+Mitchell Road,,Riverton / Aparima,11,Southland,back road,gravel,4.3,4.3,5,5,Open Country Awarua,-46.2495,168.0387
+Morton Mains Gorge Road,,Woodlands,12,Southland,back road,sealed,2.9,0,5,5,Fonterra Edendale,-46.3995,168.6893
+St Ronans Road North,,Edendale,10,Southland,back road,gravel,2.4,2.4,5,5,Fonterra Edendale,-46.2936,168.6599
+Tanner Road,,Winton,8,Southland,back road,sealed,1.4,0,5,5,Fonterra Edendale,-46.1151,168.424
+Murchison Road,,Woodlands,19,Southland,back road,gravel,1.2,1.2,5,5,Fonterra Edendale,-46.1882,168.574
+Gore Mataura Highway,SH 1,Gore,2,Southland,state highway,sealed,1.1,0,5,5,Mataura Valley Milk Gore,-46.1153,168.9337
+Balaclava Street,,Wyndham,0,Southland,local main road,sealed,0.8,0,5,5,Fonterra Edendale,-46.3269,168.8493
+Moray Terrace,,Wyndham,27,Southland,local main road,sealed,0.5,0,5,5,Fonterra Edendale,-46.5727,168.7962
+Neva Street,,Wyndham,28,Southland,local main road,sealed,0.2,0,5,5,Fonterra Edendale,-46.5766,168.8007
+Firth Street,,Wyndham,28,Southland,local main road,sealed,0.1,0,5,5,Fonterra Edendale,-46.5756,168.799
+Wreys Bush - Nightcaps Highway,SH 96,Nightcaps,7,Southland,state highway,sealed,0,0,5,5,Open Country Awarua,-46.0003,168.1089
+Te Anau Mossburn Highway,SH 94,Mossburn,0,Southland,state highway,sealed,52.6,0,4,4,Mataura Valley Milk Gore,-45.6666,168.2311
+Chewings Road,,Mossburn,5,Southland,back road,gravel,11.5,11.5,4,4,Mataura Valley Milk Gore,-45.678,168.176
+Mossburn Five Rivers Road,SH 97,Mossburn,7,Southland,state highway,sealed,10.4,0,4,4,Mataura Valley Milk Gore,-45.643,168.3185
+Dipton Castle Rock Road,,Lumsden,4,Southland,local main road,sealed,10.2,0,4,4,Mataura Valley Milk Gore,-45.7264,168.393
+Old Coach Road,SH 93,Mataura,2,Southland,state highway,sealed,10.1,0,4,4,Fonterra Edendale,-46.1845,168.8829
+Tiwai Road,,Invercargill,10,Southland,local main road,sealed,9.3,0,4,4,Open Country Awarua,-46.4913,168.4125
+Dipton Mossburn Road,,Lumsden,18,Southland,local main road,sealed,8.1,0,4,4,Open Country Awarua,-45.8815,168.3371
+Tramway Road West,,Edendale,5,Southland,back road,part gravel,6.9,4.4,4,4,Fonterra Edendale,-46.3577,168.7663
+Isla Bank Flints Bush Road,,Riverton / Aparima,13,Southland,back road,gravel,5.9,5.9,4,4,Open Country Awarua,-46.2684,168.1437
+Woodlands Morton Mains Road,,Woodlands,8,Southland,local main road,sealed,5.6,0,4,4,Fonterra Edendale,-46.3551,168.6461
+South Hillend Road,,Winton,14,Southland,back road,sealed,5.5,0,4,4,Open Country Awarua,-46.057,168.1972
+Longbush South Road,,Kennington,8,Southland,back road,part gravel,5.2,4.6,4,4,Open Country Awarua,-46.4506,168.5062
+Kennington Roslyn Bush Road,,Kennington,1,Southland,local main road,sealed,5.1,0,4,4,Open Country Awarua,-46.3846,168.4537
+Branxholme Makarewa Road,,Wallacetown,4,Southland,local main road,sealed,4.7,0,4,4,Open Country Awarua,-46.3116,168.3376
+Round Hill Wakapatu Road,,Riverton / Aparima,15,Southland,back road,sealed,4.7,0,4,4,Open Country Awarua,-46.3336,167.8218
+Railway Road,,Woodlands,8,Southland,back road,gravel,4.6,4.6,4,4,Fonterra Edendale,-46.3424,168.6462
+Hishon Road,,Winton,12,Southland,back road,part gravel,4.6,0.7,4,4,Open Country Awarua,-46.0346,168.3113
+Drummond Oreti Road,,Winton,6,Southland,local main road,sealed,4.3,0,4,4,Open Country Awarua,-46.1252,168.2534
+Lower Scotts Gap Road,,Otautau,8,Southland,back road,sealed,4.3,0,4,4,Open Country Awarua,-46.0934,167.9303
+Mataura Island Titiroa Road,,Wyndham,12,Southland,back road,gravel,4.3,4.3,4,4,Fonterra Edendale,-46.4255,168.7713
+Hillas Road,,Mossburn,5,Southland,back road,part gravel,3.8,1.5,4,4,Mataura Valley Milk Gore,-45.6418,168.292
+Gap Road West,,Winton,2,Southland,back road,sealed,3.7,0,4,4,Open Country Awarua,-46.1617,168.3302
+Wendon Valley Road,,Tapanui,19,Southland,local main road,sealed,3.6,0,4,4,Mataura Valley Milk Gore,-45.9161,169.0155
+Mokotua Road,,Woodlands,9,Southland,back road,sealed,3.1,0,4,4,Open Country Awarua,-46.4405,168.5833
+Waianiwa Spar Bush Road,,Wallacetown,8,Southland,back road,sealed,3,0,4,4,Open Country Awarua,-46.2677,168.2516
+Feldwick Road,,Tūātapere,15,Southland,back road,part gravel,3,1.5,4,4,Open Country Awarua,-46.0332,167.8183
+Otatara Road,,Invercargill,4,Southland,local main road,sealed,2.4,0,4,4,Open Country Awarua,-46.405,168.2971
+Mcillwraith Road,,Mataura,1,Southland,back road,sealed,2.2,0,4,4,Fonterra Edendale,-46.1968,168.8489
+Beck Road,,Balfour,2,Southland,local main road,sealed,2,0,4,4,Mataura Valley Milk Gore,-45.8432,168.6133
+Benmore Road,,Winton,21,Southland,back road,gravel,1.6,1.6,4,4,Open Country Awarua,-45.9521,168.3345
+Evans Road,,Invercargill,7,Southland,back road,sealed,1.5,0,4,4,Open Country Awarua,-46.4506,168.419
+Kana Street,SH 93,Mataura,1,Southland,state highway,sealed,1.5,0,4,4,Fonterra Edendale,-46.1904,168.8733
+Main Street,,Nightcaps,4,Southland,local main road,sealed,0.8,0,4,4,Open Country Awarua,-46.0069,168.0298
+Main Street,,Tapanui,19,Southland,local main road,sealed,0.6,0,4,4,Mataura Valley Milk Gore,-45.9221,169.0154
+Lincoln Road,,Wallacetown,7,Southland,local main road,sealed,0.5,0,4,4,Open Country Awarua,-46.272,168.2511
+SH 93,,Mataura,0,Southland,state highway,sealed,0,0,4,4,Fonterra Edendale,-46.1946,168.8689
+Otautau Drummond Road,,Otautau,1,Southland,local main road,sealed,13,0,3,3,Open Country Awarua,-46.1334,168.0034
+Longridge Road,,Balfour,2,Southland,local main road,sealed,12.6,0,3,3,Mataura Valley Milk Gore,-45.8173,168.5921
+Lillburn Monowai Road,,Tūātapere,14,Southland,back road,part gravel,12,9.3,3,3,Open Country Awarua,-46.002,167.6692
+Hokonui School Road,,Winton,13,Southland,back road,part gravel,7.3,2.3,3,3,Fonterra Edendale,-46.1321,168.4881
+Clifden Blackmount Road,,Tūātapere,13,Southland,main road,sealed,7.1,0,3,3,Open Country Awarua,-46.0208,167.7252
+Ferry Road,,Invercargill,6,Southland,local main road,part gravel,6.8,1.8,3,3,Open Country Awarua,-46.3933,168.2787
+Colyer Road,,Invercargill,9,Southland,back road,gravel,6.6,6.6,3,3,Open Country Awarua,-46.4923,168.3808
+Birchwood Wairio Road,,Nightcaps,3,Southland,back road,sealed,6.4,0,3,3,Open Country Awarua,-46.0003,168.0273
+Bayswater Road,,Otautau,2,Southland,local main road,sealed,6.3,0,3,3,Open Country Awarua,-46.127,168.009
+Collinson Road,,Wallacetown,9,Southland,back road,part gravel,5.8,1.6,3,3,Open Country Awarua,-46.2664,168.3635
+Spar Bush Bay Road,,Wallacetown,11,Southland,back road,part gravel,5.8,2.4,3,3,Open Country Awarua,-46.2377,168.249
+Papatotara Road,,Tūātapere,2,Southland,back road,sealed,5.8,0,3,3,Open Country Awarua,-46.1339,167.6662
+Greenvale Road,,Tapanui,19,Southland,local main road,sealed,5.6,0,3,3,Mataura Valley Milk Gore,-45.9148,169.0141
+Lillburn Valley Road,,Tūātapere,12,Southland,back road,sealed,5,0,3,3,Open Country Awarua,-46.0275,167.699
+Dipton Bush Road,,Lumsden,22,Southland,back road,sealed,4.9,0,3,3,Open Country Awarua,-45.9155,168.3283
+Oughton Road,,Wyndham,5,Southland,back road,sealed,4.9,0,3,3,Fonterra Edendale,-46.2845,168.8677
+Weir Road,,Wallacetown,5,Southland,back road,part gravel,4.9,0.6,3,3,Open Country Awarua,-46.2973,168.2507
+Drain Road,,Winton,8,Southland,back road,gravel,4.8,4.8,3,3,Open Country Awarua,-46.1964,168.2523
+Ermedale Road,,Otautau,11,Southland,back road,gravel,4.8,4.8,3,3,Open Country Awarua,-46.2393,167.9834
+Clifden Gorge Road,,Ohai,15,Southland,back road,gravel,4.8,4.8,3,3,Open Country Awarua,-46.0206,167.8039
+Craig Road,,Mataura,6,Southland,back road,part gravel,4.7,2.2,3,3,Fonterra Edendale,-46.2135,168.7988
+Ota Creek Road,,Edendale,4,Southland,back road,gravel,4.7,4.7,3,3,Fonterra Edendale,-46.28,168.7979
+North Chatton Road,,Gore,12,Southland,local main road,sealed,4.6,0,3,3,Mataura Valley Milk Gore,-45.9857,168.9348
+Otahuti Road,,Wallacetown,13,Southland,back road,gravel,4.5,4.5,3,3,Open Country Awarua,-46.2346,168.1882
+Glenure Road,,Balfour,1,Southland,local main road,sealed,4.5,0,3,3,Mataura Valley Milk Gore,-45.8459,168.5822
+Springhills Tussock Creek Road,,Winton,15,Southland,local main road,sealed,4.4,0,3,3,Fonterra Edendale,-46.2422,168.4506
+Rimu South Road,,Kennington,9,Southland,back road,gravel,4.2,4.2,3,3,Open Country Awarua,-46.4483,168.5406
+Riversdale Pyramid Road,,Riversdale,5,Southland,local main road,sealed,4.1,0,3,3,Mataura Valley Milk Gore,-45.907,168.8108
+Break Neck Road,,Lumsden,20,Southland,back road,gravel,3.8,3.8,3,3,Open Country Awarua,-45.8932,168.3202
+Welsh Road,,Kennington,9,Southland,back road,gravel,3.6,3.6,3,3,Open Country Awarua,-46.4662,168.5063
+Oreti Plains Road,,Winton,7,Southland,back road,gravel,3.6,3.6,3,3,Open Country Awarua,-46.1341,168.2397
+Ryan Road,,Winton,6,Southland,local main road,sealed,3.6,0,3,3,Open Country Awarua,-46.089,168.2947
+Waituna Morton Mains Road,,Woodlands,7,Southland,back road,gravel,3.5,3.5,3,3,Fonterra Edendale,-46.3595,168.6427
+Scott Road,,Winton,15,Southland,back road,gravel,3.3,3.3,3,3,Fonterra Edendale,-46.1488,168.5131
+Grove Burn Road,,Tūātapere,2,Southland,back road,sealed,3.2,0,3,3,Open Country Awarua,-46.1247,167.663
+Garden Gully Road,,Tapanui,14,Southland,back road,gravel,3.2,3.2,2,3,Mataura Valley Milk Gore,-45.9402,169.0864
+Millar Road,,Woodlands,14,Southland,back road,gravel,3.1,3.1,3,3,Fonterra Edendale,-46.2347,168.5374
+Henderson Road,,Winton,10,Southland,back road,sealed,3.1,0,3,3,Fonterra Edendale,-46.0794,168.4224
+Kapuka North Road,,Woodlands,12,Southland,back road,part gravel,3,1.5,3,3,Open Country Awarua,-46.4589,168.6239
+Dunn and Cody Road,,Riversdale,5,Southland,back road,gravel,3,3,3,3,Mataura Valley Milk Gore,-45.8984,168.6845
+Walker Road,,Woodlands,7,Southland,back road,gravel,2.8,2.8,3,3,Fonterra Edendale,-46.4026,168.6045
+Waicola Road,,Nightcaps,8,Southland,back road,gravel,2.7,2.7,3,3,Open Country Awarua,-46.0337,167.9891
+Darragh Road,,Otautau,8,Southland,back road,gravel,2.7,2.7,3,3,Open Country Awarua,-46.1978,168.0727
+Mcfetridge Road,,Winton,9,Southland,back road,sealed,2.7,0,3,3,Open Country Awarua,-46.1355,168.2062
+Waituna Gorge Road,,Woodlands,17,Southland,back road,gravel,2.6,2.6,3,3,Open Country Awarua,-46.5008,168.6353
+Looney Road,,Winton,12,Southland,back road,sealed,2.6,0,3,3,Open Country Awarua,-46.042,168.2562
+Morton Mains Kamahi Road,,Edendale,5,Southland,back road,gravel,2.5,2.5,3,3,Fonterra Edendale,-46.3278,168.7205
+Scenic Reserve Road,,Edendale,5,Southland,back road,sealed,2.5,0,3,3,Fonterra Edendale,-46.3261,168.7255
+Lorne Dacre Road,SH 98,Kennington,6,Southland,state highway,sealed,2.4,0,3,3,Open Country Awarua,-46.347,168.4162
+Craig Road,,Wyndham,15,Southland,back road,gravel,2.4,2.4,3,3,Fonterra Edendale,-46.3981,169.0209
+Pukearuhe Road,,Winton,14,Southland,back road,sealed,2.2,0,3,3,Open Country Awarua,-46.0131,168.3418
+Longwood Road,,Riverton / Aparima,5,Southland,local main road,sealed,2.1,0,3,3,Open Country Awarua,-46.3439,167.9532
+Taramoa Road,,Wallacetown,2,Southland,back road,sealed,2.1,0,3,3,Open Country Awarua,-46.328,168.2629
+Waihopai Downs Road,,Woodlands,4,Southland,back road,gravel,2,2,3,3,Fonterra Edendale,-46.3927,168.5634
+Winton Channel Road,,Winton,14,Southland,back road,gravel,2,1.9,3,3,Open Country Awarua,-46.0142,168.3595
+Paulins Bush Road,,Riverton / Aparima,12,Southland,back road,gravel,1.8,1.8,3,3,Open Country Awarua,-46.2724,168.129
+Queen Street,,Balfour,0,Southland,local main road,sealed,1.4,0,3,3,Mataura Valley Milk Gore,-45.843,168.5847
+Mimihau School Road,,Wyndham,3,Southland,back road,sealed,1.2,0,3,3,Fonterra Edendale,-46.3329,168.8923
+O'Connell Road,,Riverton / Aparima,9,Southland,back road,gravel,1.2,1.2,3,3,Open Country Awarua,-46.2729,168.07
+Murphy Road North,,Invercargill,7,Southland,back road,gravel,0.9,0.9,3,3,Open Country Awarua,-46.4505,168.4205
+Liemen Street,,Otautau,1,Southland,local main road,sealed,0.9,0,3,3,Open Country Awarua,-46.135,168.0014
+Eastbourne Park Road,,Riverton / Aparima,12,Southland,back road,gravel,0.9,0.9,3,3,Open Country Awarua,-46.276,168.1389
+Dryridge Road,,Lumsden,6,Southland,local main road,gravel,0.9,0.9,3,3,Mataura Valley Milk Gore,-45.7964,168.4461
+Glencoe Highway,SH 96,Mataura,6,Southland,state highway,sealed,12.2,0,2,2,Fonterra Edendale,-46.1875,168.7909
+Crawford Road,,Mataura,1,Southland,local main road,part gravel,11.4,0.6,2,2,Fonterra Edendale,-46.1983,168.8816
+Otapiri Gorge Road,,Winton,13,Southland,back road,sealed,11.1,0.4,2,2,Fonterra Edendale,-46.0648,168.4567
+Waimatuku Bush Road,,Wallacetown,8,Southland,back road,gravel,10,10,2,2,Open Country Awarua,-46.3793,168.2019
+Old Coach Road,SH 93,Gore,17,Southland,state highway,sealed,9.8,0,2,2,Mataura Valley Milk Gore,-46.2016,169.1011
+Woodslea Downs Road,,Wyndham,14,Southland,back road,gravel,9.2,9.2,2,2,Fonterra Edendale,-46.4537,168.8224
+Niagara Tokanui Highway,,Wyndham,27,Southland,main road,sealed,8.4,0,2,2,Fonterra Edendale,-46.5638,168.9483
+Pyramid Waiparu Road,,Riversdale,6,Southland,back road,gravel,8.4,8.4,2,2,Mataura Valley Milk Gore,-45.8988,168.8235
+Aparima Road,,Nightcaps,10,Southland,back road,gravel,7.4,7.4,2,2,Open Country Awarua,-46.0568,168.0557
+Pebbly Hill Road,,Edendale,16,Southland,back road,gravel,7.3,7.3,2,2,Fonterra Edendale,-46.2211,168.6216
+Clement Road,,Gore,14,Southland,back road,gravel,6.6,6.6,1,2,Mataura Valley Milk Gore,-46.152,169.1071
+Terrace Road,,Balfour,4,Southland,local main road,sealed,6.2,0,2,2,Mataura Valley Milk Gore,-45.8125,168.6305
+Waterloo Road,,Mossburn,7,Southland,back road,sealed,6,0,2,2,Mataura Valley Milk Gore,-45.7185,168.1741
+Tokanui Gorge Road Highway,,Woodlands,18,Southland,main road,sealed,5.9,0,2,2,Fonterra Edendale,-46.477,168.7032
+Mitchell Road,,Wyndham,10,Southland,back road,gravel,5.8,5.8,2,2,Fonterra Edendale,-46.4172,168.852
+Waimatuku Flat Road,,Wallacetown,9,Southland,back road,part gravel,5.8,3,2,2,Open Country Awarua,-46.2947,168.1791
+Papatotara Coast Road,,Tūātapere,8,Southland,back road,sealed,5.8,0,2,2,Open Country Awarua,-46.167,167.5948
+Lowther Road,,Lumsden,9,Southland,back road,sealed,5.6,0,2,2,Mataura Valley Milk Gore,-45.6578,168.426
+East Chatton Road,,Gore,13,Southland,back road,sealed,5.5,0,2,2,Mataura Valley Milk Gore,-45.9949,169.0142
+North Makarewa Grove Bush Road,,Woodlands,9,Southland,back road,part gravel,5.3,2.8,2,2,Fonterra Edendale,-46.2922,168.4781
+Ward Road,,Riverton / Aparima,7,Southland,local main road,sealed,5.3,0,2,2,Open Country Awarua,-46.3302,167.941
+Lochiel Branxholme Road,,Wallacetown,4,Southland,local main road,sealed,5.2,0,2,2,Open Country Awarua,-46.2945,168.3033
+Omutu Road,,Otautau,11,Southland,back road,gravel,5.2,5.2,2,2,Open Country Awarua,-46.2315,168.0481
+Otama Flat Road,,Gore,13,Southland,back road,gravel,5.2,5.2,2,2,Mataura Valley Milk Gore,-45.9987,168.8646
+Miller Road,,Kennington,19,Southland,back road,gravel,4.8,4.8,2,2,Open Country Awarua,-46.5286,168.6051
+Pahia Round Hill Road,,Riverton / Aparima,16,Southland,back road,gravel,4.7,4.7,2,2,Open Country Awarua,-46.3324,167.8114
+Sandstone Kingston Crossing Road,,Balfour,4,Southland,back road,sealed,4.6,0,2,2,Mataura Valley Milk Gore,-45.8755,168.6144
+Waituna Lagoon Road,,Woodlands,18,Southland,back road,gravel,4.5,4.5,2,2,Open Country Awarua,-46.5074,168.6413
+Marshall Road,,Kennington,16,Southland,back road,gravel,4.4,4.4,2,2,Open Country Awarua,-46.5213,168.5428
+Forest Hill Crossing Road,,Winton,7,Southland,back road,sealed,4.4,0,2,2,Open Country Awarua,-46.2052,168.3418
+Hedley Road,,Mataura,8,Southland,back road,gravel,4.4,4.4,2,2,Fonterra Edendale,-46.2065,168.7629
+Glenlapa Road,,Waikaia,12,Southland,back road,gravel,4.1,4.1,2,2,Mataura Valley Milk Gore,-45.7348,168.6917
+Old Dunedin Road,,Woodlands,7,Southland,local main road,part gravel,4,0.3,2,2,Fonterra Edendale,-46.3135,168.6132
+Harbour Endowment Road,,Winton,15,Southland,back road,gravel,4,4,2,2,Open Country Awarua,-46.0098,168.2629
+Sinclair Road,,Nightcaps,7,Southland,back road,part gravel,3.9,1.1,2,2,Open Country Awarua,-45.944,168.1138
+Waipounamu Road,,Riversdale,6,Southland,back road,sealed,3.8,0,2,2,Mataura Valley Milk Gore,-45.8436,168.7388
+Pike Road,,Winton,14,Southland,local main road,part gravel,3.8,2.1,2,2,Open Country Awarua,-46.0256,168.2549
+Bridge Inn Road,,Kennington,6,Southland,back road,gravel,3.7,3.7,2,2,Open Country Awarua,-46.3387,168.4535
+Limestone Plains Road,,Riverton / Aparima,13,Southland,back road,sealed,3.7,0,2,2,Open Country Awarua,-46.245,168.106
+Dunearn Road,,Nightcaps,13,Southland,local main road,gravel,3.7,3.7,2,2,Open Country Awarua,-46.0069,168.1962
+Woodlands Invercargill Highway,SH 1,Woodlands,0,Southland,state highway,sealed,3.3,0,2,2,Fonterra Edendale,-46.3571,168.5476
+Matheson Road,,Wyndham,18,Southland,back road,gravel,3.2,3.2,2,2,Fonterra Edendale,-46.4341,169.0241
+Mckenzie Road,,Winton,8,Southland,back road,sealed,3.1,0,2,2,Fonterra Edendale,-46.1372,168.4336
+Forbes Road,,Winton,10,Southland,back road,part gravel,2.9,1.7,2,2,Open Country Awarua,-46.2268,168.3411
+Gold Creek Road,,Gore,9,Southland,back road,sealed,2.9,0,2,2,Mataura Valley Milk Gore,-46.0158,168.9713
+Moore Road,,Edendale,7,Southland,back road,gravel,2.8,2.8,2,2,Fonterra Edendale,-46.3124,168.6985
+Waipounamu Bridge Road,,Riversdale,5,Southland,back road,sealed,2.8,0,2,2,Mataura Valley Milk Gore,-45.8617,168.7661
+Clearwater Road,,Woodlands,11,Southland,back road,gravel,2.7,2.7,2,2,Open Country Awarua,-46.4575,168.5744
+Masseys Tramway Road,,Kennington,10,Southland,back road,gravel,2.7,2.7,2,2,Open Country Awarua,-46.475,168.4991
+Hilda Road,,Edendale,4,Southland,back road,gravel,2.7,2.7,2,2,Fonterra Edendale,-46.2842,168.7612
+Lang Road,,Lumsden,18,Southland,back road,gravel,2.7,2.7,2,2,Open Country Awarua,-45.8681,168.306
+Kemp Road,,Woodlands,14,Southland,back road,gravel,2.6,2.6,2,2,Fonterra Edendale,-46.4239,168.6987
+Mckenzie Road,,Winton,10,Southland,back road,gravel,2.6,2.6,2,2,Open Country Awarua,-46.2285,168.367
+Cross Road,,Edendale,10,Southland,local main road,sealed,2.6,0,2,2,Fonterra Edendale,-46.2862,168.6597
+Dunrobin Road,,Mossburn,9,Southland,back road,sealed,2.6,0,2,2,Mataura Valley Milk Gore,-45.7424,168.1813
+Ashers Road,,Woodlands,16,Southland,back road,gravel,2.5,2.5,2,2,Open Country Awarua,-46.4828,168.6578
+Lowe Road,,Edendale,11,Southland,back road,gravel,2.5,2.5,2,2,Fonterra Edendale,-46.3993,168.7206
+Pine Bush Forestvale Road,,Wyndham,16,Southland,back road,gravel,2.5,2.5,2,2,Fonterra Edendale,-46.4694,168.8042
+Breeze Road,,Wallacetown,7,Southland,back road,gravel,2.5,2.5,2,2,Open Country Awarua,-46.2845,168.3413
+Collie Road,,Nightcaps,8,Southland,back road,gravel,2.5,2.5,2,2,Open Country Awarua,-46.0315,167.9827
+Jaffray Road,,Riversdale,13,Southland,back road,gravel,2.5,2.5,2,2,Mataura Valley Milk Gore,-45.9793,168.8736
+Longford Road,,Invercargill,3,Southland,street,gravel,2.4,2.4,2,2,Open Country Awarua,-46.4098,168.3036
+Egerton Road,,Winton,3,Southland,back road,sealed,2.4,0,2,2,Open Country Awarua,-46.1617,168.3454
+Channel Road,,Woodlands,14,Southland,back road,gravel,2.4,2.4,2,2,Fonterra Edendale,-46.2508,168.4571
+Crampton Road,,Nightcaps,8,Southland,back road,gravel,2.4,2.4,2,2,Open Country Awarua,-45.9308,168.1141
+Wallis Road,,Waikaia,11,Southland,back road,gravel,2.4,2.4,2,2,Mataura Valley Milk Gore,-45.7921,168.7401
+Freshford Plains Station Road,,Waikaia,10,Southland,local main road,sealed,2.4,0,2,2,Mataura Valley Milk Gore,-45.7597,168.7255
+Anderson Road,,Winton,15,Southland,back road,gravel,2.3,2.3,2,2,Open Country Awarua,-46.0081,168.3755
+Lauderdale Bush Road,,Mataura,8,Southland,back road,gravel,2.3,2.3,2,2,Fonterra Edendale,-46.2625,168.8891
+Church Road,,Winton,14,Southland,back road,gravel,2.3,2.3,2,2,Open Country Awarua,-46.088,168.1637
+Chartlea Park Road,,Lumsden,7,Southland,back road,gravel,2.3,2.3,2,2,Mataura Valley Milk Gore,-45.8032,168.4517
+Hills Road,,Woodlands,8,Southland,back road,gravel,2.2,2.2,2,2,Fonterra Edendale,-46.392,168.6344
+Waiarikiki Mimihau Road,,Wyndham,4,Southland,back road,sealed,2.2,0,2,2,Fonterra Edendale,-46.3238,168.9037
+Woodlaw Road,,Nightcaps,9,Southland,back road,gravel,2.2,2.2,2,2,Open Country Awarua,-46.0477,168.0247
+Livingstone Road,,Riverton / Aparima,5,Southland,back road,sealed,2.2,0,2,2,Open Country Awarua,-46.3198,168.0721
+Pahiwi Balfour Road,,Balfour,7,Southland,back road,sealed,2.2,0,2,2,Mataura Valley Milk Gore,-45.8969,168.5527
+Swain Road,,Edendale,6,Southland,back road,gravel,2.1,2.1,2,2,Fonterra Edendale,-46.3299,168.7105
+Drakes Hill Road,,Woodlands,8,Southland,back road,gravel,2.1,2.1,2,2,Fonterra Edendale,-46.4199,168.6125
+Mccallum Road,,Wallacetown,9,Southland,back road,gravel,2.1,2.1,2,2,Open Country Awarua,-46.252,168.3222
+Hanning Road,,Woodlands,10,Southland,back road,gravel,2,2,2,2,Fonterra Edendale,-46.281,168.4769
+Opio Road,,Nightcaps,5,Southland,back road,gravel,2,2,2,2,Open Country Awarua,-45.9926,168.087
+O'Shannessy Road,,Winton,6,Southland,back road,gravel,2,2,2,2,Open Country Awarua,-46.1958,168.3426
+Hamish Road,,Otautau,7,Southland,back road,gravel,2,2,2,2,Open Country Awarua,-46.0831,168.0009
+Ballyhooley Road,,Winton,10,Southland,back road,gravel,1.9,1.9,2,2,Open Country Awarua,-46.1298,168.1958
+Stewart Road,,Nightcaps,9,Southland,back road,gravel,1.8,1.8,2,2,Open Country Awarua,-46.0343,168.1083
+Glenure-Saint Patricks Road,,Balfour,8,Southland,back road,gravel,1.8,1.8,2,2,Mataura Valley Milk Gore,-45.8025,168.5004
+School Road,,Balfour,6,Southland,back road,gravel,1.8,1.8,2,2,Mataura Valley Milk Gore,-45.871,168.6441
+McKay Road,,Riversdale,2,Southland,street,gravel,1.7,1.7,2,2,Mataura Valley Milk Gore,-45.8981,168.7201
+Waituna Road,,Woodlands,10,Southland,back road,gravel,1.6,1.6,2,2,Open Country Awarua,-46.4404,168.5916
+O'Neil Road,,Invercargill,7,Southland,back road,gravel,1.6,1.6,2,2,Open Country Awarua,-46.459,168.3994
+Glencairn Road,,Lumsden,13,Southland,back road,gravel,1.6,1.6,2,2,Open Country Awarua,-45.8392,168.3569
+Hodgson Road,,Woodlands,17,Southland,back road,gravel,1.5,1.5,2,2,Open Country Awarua,-46.5015,168.6158
+Wendonside Church Road North,,Waikaia,11,Southland,back road,gravel,1.5,1.5,2,2,Mataura Valley Milk Gore,-45.7461,168.7108
+Lynch Road,,Nightcaps,8,Southland,back road,gravel,1.4,1.4,2,2,Open Country Awarua,-46.0343,168.0853
+Hazlett Road East,,Riverton / Aparima,13,Southland,back road,gravel,1.4,1.4,2,2,Open Country Awarua,-46.2599,168.129
+Bath Road,,Invercargill,9,Southland,back road,sealed,1.3,0,2,2,Open Country Awarua,-46.4768,168.4247
+Downs Road North,,Mataura,7,Southland,back road,gravel,1.3,1.3,2,2,Fonterra Edendale,-46.2106,168.7826
+Fraser Road,,Wallacetown,12,Southland,back road,gravel,1.3,1.3,2,2,Open Country Awarua,-46.2769,168.1582
+Gap Road East,,Winton,2,Southland,back road,sealed,1.2,0,2,2,Open Country Awarua,-46.1617,168.331
+Endowment Road,,Kennington,6,Southland,back road,gravel,1.2,1.2,2,2,Open Country Awarua,-46.4427,168.424
+Terrace Road,,Mataura,6,Southland,back road,gravel,1.2,1.2,2,2,Fonterra Edendale,-46.2369,168.8164
+Carmichael Road,,Riverton / Aparima,10,Southland,back road,gravel,1.2,1.2,2,2,Open Country Awarua,-46.2694,168.059
+McDonald Road,,Nightcaps,20,Southland,back road,gravel,1.2,1.2,2,2,Open Country Awarua,-45.9096,168.2803
+Tapper Road,,Kennington,8,Southland,street,gravel,1,1,2,2,Open Country Awarua,-46.4423,168.5175
+Mill Road,,Mataura,8,Southland,back road,sealed,1,0,2,2,Fonterra Edendale,-46.2625,168.8891
+Maher Road,,Waikaia,11,Southland,back road,gravel,1,1,2,2,Mataura Valley Milk Gore,-45.7461,168.7108
+Halcrow Road,,Woodlands,8,Southland,back road,gravel,0.9,0.9,2,2,Fonterra Edendale,-46.316,168.6337
+Fortune Road,,Riversdale,8,Southland,back road,gravel,0.9,0.9,2,2,Mataura Valley Milk Gore,-45.9572,168.7998
+Gerrard Road,,Lumsden,13,Southland,back road,gravel,0.9,0.9,2,2,Open Country Awarua,-45.8416,168.3556
+Nicholson Road,,Edendale,6,Southland,street,gravel,0.8,0.8,2,2,Fonterra Edendale,-46.2671,168.8108
+Chilton Road,,Otautau,13,Southland,back road,gravel,0.8,0.8,2,2,Open Country Awarua,-46.1882,168.151
+Edwards Road,,Lumsden,8,Southland,back road,gravel,0.8,0.8,2,2,Mataura Valley Milk Gore,-45.7034,168.3588
+Round Hill Road,,Riversdale,8,Southland,back road,gravel,0.6,0.6,2,2,Mataura Valley Milk Gore,-45.9559,168.8044
+Wilson Road South,,Invercargill,9,Southland,back road,sealed,0.5,0,2,2,Open Country Awarua,-46.4768,168.4206
+Homestead Road,,Edendale,4,Southland,back road,gravel,0.1,0.1,2,2,Fonterra Edendale,-46.2843,168.7606
+Blakie Road,,Wallacetown,7,Southland,back road,gravel,0,0,2,2,Open Country Awarua,-46.2845,168.3461
+Heddon Bush Road,,Nightcaps,11,Southland,back road,sealed,0,0,2,2,Open Country Awarua,-46.0382,168.1428
+Otama Valley Road,,Riversdale,10,Southland,back road,part gravel,14.3,5.1,1,1,Mataura Valley Milk Gore,-45.9274,168.8723
+Kakapo Road,,Te Anau,8,Southland,back road,part gravel,10.3,0.9,1,1,Mataura Valley Milk Gore,-45.4124,167.8218
+Otara Haldane Road,,Wyndham,35,Southland,local main road,sealed,10.1,0,1,1,Fonterra Edendale,-46.6351,168.9679
+Lagoon Creek Road,,Te Anau,16,Southland,back road,gravel,9.9,9.9,1,1,Mataura Valley Milk Gore,-45.5092,167.8801
+Wilderness Road,,Te Anau,11,Southland,back road,gravel,8.8,8.8,1,1,Mataura Valley Milk Gore,-45.4727,167.8394
+Haldane Curio Bay Road,,Wyndham,39,Southland,local main road,part gravel,6.9,0.7,1,1,Fonterra Edendale,-46.6497,169.0553
+Glendhu Road,,Mataura,1,Southland,local main road,sealed,6.2,0,1,1,Fonterra Edendale,-46.1883,168.8685
+Awarua Bay Road,,Bluff,10,Southland,back road,gravel,6.1,6.1,1,1,Open Country Awarua,-46.5647,168.469
+Fox Road,,Wyndham,19,Southland,back road,gravel,6.1,6.1,1,1,Fonterra Edendale,-46.5007,168.8931
+Gallagher Road,,Mossburn,4,Southland,back road,gravel,6,6,1,1,Mataura Valley Milk Gore,-45.6426,168.2085
+Endowment Road,,Woodlands,18,Southland,back road,gravel,5.7,5.7,1,1,Fonterra Edendale,-46.2038,168.6028
+Plains Station Road,,Balfour,7,Southland,local main road,sealed,5.7,0,1,1,Mataura Valley Milk Gore,-45.8018,168.6619
+Downs Road South,,Edendale,4,Southland,back road,gravel,5.4,5.4,1,1,Fonterra Edendale,-46.2936,168.7386
+Pinnacle Road,,Gore,6,Southland,back road,part gravel,5.3,4.4,1,1,Mataura Valley Milk Gore,-46.0523,168.9944
+Steffan Road,,Balfour,1,Southland,local main road,sealed,5.1,0,1,1,Mataura Valley Milk Gore,-45.8464,168.5721
+Lumsden-Dipton Highway,SH 6,Lumsden,9,Southland,state highway,sealed,4.8,0,1,1,Mataura Valley Milk Gore,-45.8161,168.407
+Reid MacAuley Road,,Mossburn,2,Southland,back road,part gravel,4.6,2.9,1,1,Mataura Valley Milk Gore,-45.6855,168.2397
+Irthing Road,,Lumsden,16,Southland,back road,gravel,4.6,4.5,1,1,Mataura Valley Milk Gore,-45.5911,168.4224
+Nine Mile Road,,Riversdale,8,Southland,back road,sealed,4.6,0,1,1,Mataura Valley Milk Gore,-45.9459,168.6583
+Crooked Road,,Balfour,8,Southland,back road,part gravel,4.6,1.1,1,1,Mataura Valley Milk Gore,-45.9051,168.6358
+Benio Road,,Gore,5,Southland,back road,gravel,4.5,4.5,1,1,Mataura Valley Milk Gore,-46.082,169.0093
+Donald Road,,Gore,14,Southland,back road,gravel,4.4,4.4,1,1,Mataura Valley Milk Gore,-46.0025,169.0637
+Blackhill Road,,Riversdale,13,Southland,back road,part gravel,4.4,2.5,1,1,Mataura Valley Milk Gore,-45.9491,168.8903
+Pahia Wakapatu Road,,Riverton / Aparima,21,Southland,back road,part gravel,3.9,1.9,1,1,Open Country Awarua,-46.3344,167.7512
+Robertson Road,,Riversdale,16,Southland,back road,gravel,3.8,3.8,1,1,Mataura Valley Milk Gore,-45.923,168.9517
+Woods Road,,Wyndham,7,Southland,back road,gravel,3.7,3.7,1,1,Fonterra Edendale,-46.3318,168.9358
+Casey Road,,Wyndham,33,Southland,back road,gravel,3.6,3.6,1,1,Fonterra Edendale,-46.6309,168.8435
+Okapua Road,,Gore,14,Southland,back road,gravel,3.4,3.4,1,1,Mataura Valley Milk Gore,-45.9686,168.9399
+Wyndham Valley Road,,Wyndham,7,Southland,back road,gravel,3.3,3.3,1,1,Fonterra Edendale,-46.381,168.9093
+The Narrows Road,,Riverton / Aparima,5,Southland,back road,gravel,3.3,3.3,1,1,Open Country Awarua,-46.3075,167.9877
+Boggyburn Road,,Winton,9,Southland,back road,gravel,2.9,2.9,1,1,Open Country Awarua,-46.0702,168.3699
+Benmore Otapiri Road,,Winton,16,Southland,back road,gravel,2.9,2.9,1,1,Open Country Awarua,-46.008,168.3875
+Morrison Road,,Gore,9,Southland,back road,gravel,2.9,2.9,1,1,Mataura Valley Milk Gore,-46.0311,169.0104
+Anderson Road,,Winton,10,Southland,back road,sealed,2.8,0,1,1,Fonterra Edendale,-46.157,168.4541
+Aspinall Road,,Winton,16,Southland,street,gravel,2.8,2.8,1,1,Fonterra Edendale,-46.2134,168.4989
+Pakura Road,,Mataura,7,Southland,back road,gravel,2.8,2.8,1,1,Fonterra Edendale,-46.229,168.7887
+North Road,,Otautau,3,Southland,back road,gravel,2.7,2.7,1,1,Open Country Awarua,-46.1577,168.0225
+Shepherd Road,,Edendale,15,Southland,back road,gravel,2.7,2.7,1,1,Fonterra Edendale,-46.4449,168.7252
+Kamahi Road West,,Edendale,2,Southland,back road,gravel,2.7,2.7,1,1,Fonterra Edendale,-46.33,168.7776
+Dunsdale Valley Road,,Winton,21,Southland,back road,gravel,2.7,2.7,1,1,Fonterra Edendale,-46.174,168.5894
+Jenkins Road,,Tūātapere,2,Southland,back road,gravel,2.7,2.6,1,1,Open Country Awarua,-46.1418,167.7051
+Selbie Road,,Mossburn,14,Southland,back road,gravel,2.7,2.6,1,1,Mataura Valley Milk Gore,-45.6015,168.3907
+Chittock Road,,Gore,10,Southland,back road,gravel,2.7,2.7,1,1,Mataura Valley Milk Gore,-46.0136,168.9815
+McDonald Road,,Gore,9,Southland,back road,gravel,2.7,2.7,1,1,Mataura Valley Milk Gore,-46.0831,169.0617
+Jacks Hill Road,,Wyndham,26,Southland,back road,gravel,2.7,2.5,1,1,Fonterra Edendale,-46.5617,168.8546
+Coal Pit Road,,Wyndham,2,Southland,back road,sealed,2.6,0,1,1,Fonterra Edendale,-46.3178,168.8286
+Benmore Kauana Road,,Winton,16,Southland,back road,gravel,2.6,2.6,1,1,Open Country Awarua,-46.0024,168.3528
+Horwell Road,,Woodlands,10,Southland,back road,gravel,2.5,2.5,1,1,Fonterra Edendale,-46.2848,168.6229
+Shand Road,,Winton,12,Southland,back road,sealed,2.5,0,1,1,Fonterra Edendale,-46.0603,168.4267
+Pryde Road,,Gore,11,Southland,back road,gravel,2.5,2.5,1,1,Mataura Valley Milk Gore,-46.0061,169.0108
+Honeywood Road,,Lumsden,8,Southland,back road,gravel,2.5,2.5,1,1,Mataura Valley Milk Gore,-45.785,168.3591
+Trig Road,,Edendale,7,Southland,back road,gravel,2.4,2.4,1,1,Fonterra Edendale,-46.3722,168.7603
+Charlton Road,,Gore,3,Southland,main road,sealed,2.4,0,1,1,Mataura Valley Milk Gore,-46.1147,168.9109
+Woodlands Cemetery Road,,Woodlands,1,Southland,back road,gravel,2.4,2.4,1,1,Fonterra Edendale,-46.3559,168.5414
+Walker Road,,Lumsden,6,Southland,back road,gravel,2.4,2.3,1,1,Mataura Valley Milk Gore,-45.7755,168.4948
+Wairio Church Road,,Nightcaps,7,Southland,back road,gravel,2.4,2.4,1,1,Open Country Awarua,-46.0298,168.0702
+Purvis Road,,Ohai,6,Southland,back road,gravel,2.4,2.4,1,1,Open Country Awarua,-45.9857,167.9482
+Graham Road,,Wyndham,29,Southland,back road,gravel,2.4,2.4,1,1,Fonterra Edendale,-46.5893,168.9187
+Winton Substation Road,,Winton,7,Southland,local main road,sealed,2.4,0,1,1,Open Country Awarua,-46.1994,168.303
+Horman Road,,Kennington,9,Southland,back road,gravel,2.3,2.3,1,1,Open Country Awarua,-46.3053,168.4372
+Taylor Road East,,Kennington,6,Southland,street,gravel,2.3,2.3,1,1,Open Country Awarua,-46.3387,168.4465
+Quarry Hills Fortification Road,,Wyndham,27,Southland,back road,gravel,2.3,2.3,1,1,Fonterra Edendale,-46.5372,169.0412
+Matthews Road,,Balfour,17,Southland,back road,gravel,2.2,2.2,1,1,Fonterra Edendale,-45.9686,168.4684
+Brookdale Road,,Winton,16,Southland,back road,gravel,2.2,2.2,1,1,Fonterra Edendale,-46.1354,168.5253
+Wilson Road,,Gore,13,Southland,back road,gravel,2.2,2.2,1,1,Mataura Valley Milk Gore,-45.9901,168.8911
+Mavora Lakes Road,,Te Anau,23,Southland,back road,part gravel,2.2,1.8,1,1,Mataura Valley Milk Gore,-45.5362,167.9637
+Ruahine Road East,,Riverton / Aparima,17,Southland,back road,gravel,2.2,2.2,1,1,Open Country Awarua,-46.3356,167.7961
+Waterhouse Road,,Tūātapere,15,Southland,back road,gravel,2.1,2.1,1,1,Open Country Awarua,-46.2623,167.7491
+Waddle Road,,Mataura,2,Southland,back road,gravel,2.1,2.1,1,1,Fonterra Edendale,-46.1839,168.8924
+Mcdowall Road,,Wallacetown,5,Southland,back road,gravel,2.1,2.1,1,1,Open Country Awarua,-46.3307,168.228
+Gilchrist Road,,Gore,11,Southland,back road,gravel,2.1,2.1,1,1,Mataura Valley Milk Gore,-46.021,169.0375
+Keowns Bridge Road,,Balfour,6,Southland,local main road,sealed,2.1,0,1,1,Mataura Valley Milk Gore,-45.8023,168.6486
+Hedgehope Block Road,,Woodlands,13,Southland,back road,gravel,2.1,2.1,1,1,Fonterra Edendale,-46.241,168.5561
+Houston Road,,Woodlands,19,Southland,back road,gravel,2,2,1,1,Fonterra Edendale,-46.4797,168.7193
+Kerr Road,,Woodlands,4,Southland,back road,gravel,2,2,1,1,Fonterra Edendale,-46.3306,168.5802
+Lady Barkly Road,,Winton,5,Southland,back road,sealed,2,0,1,1,Open Country Awarua,-46.0996,168.3485
+Nicholson Road,,Gore,18,Southland,back road,gravel,2,2,1,1,Mataura Valley Milk Gore,-45.9367,168.9792
+Clifden Domain Road,,Tūātapere,10,Southland,back road,gravel,2,2,1,1,Open Country Awarua,-46.044,167.7027
+Milne Road,,Gore,14,Southland,back road,gravel,2,2,1,1,Mataura Valley Milk Gore,-45.9718,168.9567
+Riversdale Ardlussa Road,,Riversdale,5,Southland,back road,sealed,2,0,1,1,Mataura Valley Milk Gore,-45.8663,168.7111
+Te Tipua School Road,,Mataura,8,Southland,back road,sealed,1.9,0,1,1,Fonterra Edendale,-46.1884,168.7546
+Rosemarkie Road,,Mataura,12,Southland,back road,gravel,1.9,1.9,1,1,Fonterra Edendale,-46.1993,169.0168
+Mill Hill Road,,Riverton / Aparima,7,Southland,back road,gravel,1.9,1.9,1,1,Open Country Awarua,-46.2856,168.0149
+Findlayson Road,,Winton,15,Southland,back road,gravel,1.9,1.9,1,1,Open Country Awarua,-46.2228,168.1672
+Block Road,,Tūātapere,6,Southland,back road,gravel,1.9,1.9,1,1,Open Country Awarua,-46.1831,167.6809
+Tramway Road East,,Edendale,5,Southland,back road,gravel,1.8,1.8,1,1,Fonterra Edendale,-46.3578,168.7895
+Buddle Road,,Bluff,12,Southland,back road,gravel,1.8,1.8,1,1,Open Country Awarua,-46.5726,168.4976
+Smillie Road,,Gore,12,Southland,back road,gravel,1.8,1.8,1,1,Mataura Valley Milk Gore,-46.0248,169.0603
+Winsloe Road,,Gore,16,Southland,back road,gravel,1.8,1.8,1,1,Mataura Valley Milk Gore,-45.9582,168.9527
+Reilly Road,,Tūātapere,19,Southland,back road,gravel,1.7,1.7,1,1,Open Country Awarua,-46.2976,167.7404
+Garden Road,,Riverton / Aparima,21,Southland,back road,gravel,1.7,1.7,1,1,Open Country Awarua,-46.3377,167.7485
+Forrester Road,,Winton,6,Southland,back road,sealed,1.7,0,1,1,Open Country Awarua,-46.0951,168.3615
+Waimatuku South Road,,Wallacetown,10,Southland,back road,gravel,1.7,1.7,1,1,Open Country Awarua,-46.3125,168.1626
+Cox Road,,Wallacetown,12,Southland,back road,gravel,1.6,1.6,1,1,Fonterra Edendale,-46.2663,168.4152
+Davidson Road,,Woodlands,5,Southland,back road,gravel,1.6,1.6,1,1,Fonterra Edendale,-46.3128,168.57
+Sutton Road,,Winton,10,Southland,back road,gravel,1.6,1.6,1,1,Open Country Awarua,-46.068,168.3939
+Robertson Road,,Wyndham,11,Southland,back road,gravel,1.6,1.6,1,1,Fonterra Edendale,-46.4291,168.8714
+Armstrong Road,,Riverton / Aparima,6,Southland,back road,gravel,1.6,1.6,1,1,Open Country Awarua,-46.3174,167.9628
+Awarua School Road,,Invercargill,11,Southland,back road,gravel,1.6,1.6,1,1,Open Country Awarua,-46.4921,168.4283
+Fraser Road,,Wallacetown,12,Southland,back road,gravel,1.6,1.6,1,1,Open Country Awarua,-46.2519,168.3937
+Hanson Road,,Kennington,18,Southland,back road,gravel,1.5,1.5,1,1,Open Country Awarua,-46.5319,168.5767
+Robin Hood Road,,Wyndham,10,Southland,back road,gravel,1.5,1.5,1,1,Fonterra Edendale,-46.4142,168.8157
+Roslyn Road,,Kennington,4,Southland,street,gravel,1.5,1.5,1,1,Open Country Awarua,-46.3561,168.432
+Capil Road,,Woodlands,11,Southland,back road,gravel,1.5,1.5,1,1,Fonterra Edendale,-46.2734,168.4713
+Forestry Road,,Woodlands,11,Southland,back road,gravel,1.5,1.5,1,1,Fonterra Edendale,-46.2712,168.6001
+Waimeamea Road,,Tūātapere,15,Southland,back road,sealed,1.5,0,1,1,Open Country Awarua,-46.2616,167.7363
+Cleghorn Road,,Nightcaps,6,Southland,back road,gravel,1.5,1.5,1,1,Open Country Awarua,-45.9628,168.1104
+Springhills Siding Road,,Winton,13,Southland,back road,gravel,1.5,1.5,1,1,Fonterra Edendale,-46.1759,168.4907
+Charlton Siding Road,,Mataura,6,Southland,back road,sealed,1.5,0,1,1,Mataura Valley Milk Gore,-46.1522,168.909
+Reid Road,,Winton,12,Southland,back road,gravel,1.5,1.5,1,1,Open Country Awarua,-46.1125,168.1676
+Fingerpost Pyramid Road,,Riversdale,5,Southland,back road,sealed,1.5,0,1,1,Mataura Valley Milk Gore,-45.9304,168.7874
+Hamlyn Road,,Mossburn,3,Southland,back road,gravel,1.5,1.5,1,1,Mataura Valley Milk Gore,-45.6939,168.214
+Anderson Road,,Woodlands,15,Southland,back road,gravel,1.4,1.4,1,1,Fonterra Edendale,-46.4619,168.6831
+Murray Road,,Wyndham,21,Southland,back road,gravel,1.4,1.4,1,1,Fonterra Edendale,-46.4236,169.083
+Orion Road East,,Wallacetown,6,Southland,back road,sealed,1.4,0,1,1,Open Country Awarua,-46.3222,168.3661
+Rakahouka Grove Bush Road,,Woodlands,6,Southland,back road,gravel,1.4,1.4,1,1,Fonterra Edendale,-46.3298,168.4789
+Minerva Road,,Wallacetown,6,Southland,back road,gravel,1.4,1.4,1,1,Open Country Awarua,-46.3222,168.3661
+Blanks Road,,Winton,13,Southland,back road,gravel,1.4,1.4,1,1,Open Country Awarua,-46.0384,168.3989
+Wilson Road,,Wallacetown,3,Southland,back road,gravel,1.4,1.4,1,1,Open Country Awarua,-46.3408,168.2591
+Murray Road East,,Riverton / Aparima,9,Southland,back road,gravel,1.4,1.4,1,1,Open Country Awarua,-46.2752,168.0406
+Gerard Road,,Otautau,12,Southland,back road,gravel,1.4,1.4,1,1,Open Country Awarua,-46.1399,168.1511
+Leonard Road,,Wyndham,5,Southland,back road,gravel,1.4,1.4,1,1,Fonterra Edendale,-46.3713,168.8766
+Josephville-Glenure Road,,Balfour,8,Southland,local main road,sealed,1.4,0,1,1,Mataura Valley Milk Gore,-45.8766,168.5024
+Sutherland Road,,Mossburn,6,Southland,back road,gravel,1.4,1.4,1,1,Mataura Valley Milk Gore,-45.6959,168.3076
+Saleyard Road,,Lumsden,5,Southland,back road,part gravel,1.4,1.1,1,1,Mataura Valley Milk Gore,-45.7041,168.3984
+Mewton Road,,Mossburn,8,Southland,back road,gravel,1.4,1.4,1,1,Mataura Valley Milk Gore,-45.7159,168.1496
+Neill Road,,Wyndham,27,Southland,back road,gravel,1.4,1.4,1,1,Fonterra Edendale,-46.5578,168.9521
+Ryal Bush Wallacetown Road,,Wallacetown,4,Southland,local main road,sealed,1.4,0,1,1,Open Country Awarua,-46.298,168.3131
+Fosbender Road,,Invercargill,7,Southland,street,gravel,1.4,1.4,1,1,Open Country Awarua,-46.3936,168.2582
+Tokanui Haldane Road,,Wyndham,35,Southland,local main road,sealed,1.3,0,1,1,Fonterra Edendale,-46.6273,169.0011
+Waituna Road,,Woodlands,12,Southland,back road,gravel,1.3,1.3,1,1,Fonterra Edendale,-46.4085,168.6858
+Forbes Road,,Woodlands,3,Southland,back road,gravel,1.3,1.3,1,1,Fonterra Edendale,-46.3373,168.5612
+Tomlinson Road,,Wallacetown,10,Southland,back road,gravel,1.3,1.3,1,1,Fonterra Edendale,-46.2917,168.41
+Endowment Road,,Riverton / Aparima,10,Southland,back road,sealed,1.3,0,1,1,Open Country Awarua,-46.3056,168.128
+Cowie Road South,,Winton,10,Southland,back road,gravel,1.3,1.3,1,1,Open Country Awarua,-46.0527,168.356
+Mccallum Road,,Otautau,14,Southland,back road,gravel,1.3,1.3,1,1,Open Country Awarua,-46.2246,168.1356
+Mako Road,,Winton,13,Southland,back road,gravel,1.3,1.3,1,1,Fonterra Edendale,-46.1726,168.4857
+Terrace Road,,Tūātapere,3,Southland,back road,gravel,1.3,1.3,1,1,Open Country Awarua,-46.1235,167.6527
+Te Tipua Valley Road,,Edendale,9,Southland,back road,gravel,1.3,1.3,1,1,Fonterra Edendale,-46.248,168.7288
+Proctor Road,,Winton,8,Southland,back road,gravel,1.3,1.3,1,1,Open Country Awarua,-46.1493,168.2167
+Hamilton Road,,Otautau,12,Southland,back road,gravel,1.3,1.3,1,1,Open Country Awarua,-46.2347,168.0863
+Buick Road,,Otautau,9,Southland,back road,gravel,1.3,1.3,1,1,Open Country Awarua,-46.1151,168.1101
+Sheepwash Road,,Nightcaps,13,Southland,back road,gravel,1.3,1.3,1,1,Open Country Awarua,-45.8694,168.127
+Orawia Pukemaori Road,,Tūātapere,11,Southland,local main road,sealed,1.3,0,1,1,Open Country Awarua,-46.0573,167.789
+McGregor Road,,Riversdale,18,Southland,back road,gravel,1.3,1.3,1,1,Mataura Valley Milk Gore,-45.8976,168.9784
+Tayles Road,,Riversdale,4,Southland,back road,gravel,1.3,1.3,1,1,Mataura Valley Milk Gore,-45.8972,168.7897
+Piercy Road,,Woodlands,3,Southland,back road,gravel,1.2,1.2,1,1,Fonterra Edendale,-46.3826,168.5521
+Duthie Road,,Edendale,15,Southland,back road,gravel,1.2,1.2,1,1,Fonterra Edendale,-46.4487,168.7523
+Hamill Road,,Edendale,16,Southland,back road,gravel,1.2,1.2,1,1,Fonterra Edendale,-46.4555,168.7177
+Horseshoe Bush Road,,Woodlands,5,Southland,back road,gravel,1.2,1.2,1,1,Fonterra Edendale,-46.3177,168.517
+Mcnoe Road,,Winton,11,Southland,back road,gravel,1.2,1.2,1,1,Fonterra Edendale,-46.1339,168.4667
+Kauana Road,,Winton,16,Southland,back road,gravel,1.2,1.2,1,1,Open Country Awarua,-46.0024,168.3528
+Calder Road,,Winton,12,Southland,back road,sealed,1.2,0,1,1,Open Country Awarua,-46.035,168.3727
+Terrace Road,,Mataura,2,Southland,back road,gravel,1.2,1.2,1,1,Fonterra Edendale,-46.1799,168.8452
+Mavis Banks Road,,Wyndham,7,Southland,back road,gravel,1.2,1.2,1,1,Fonterra Edendale,-46.2747,168.8885
+Shaws Trees Road,,Otautau,13,Southland,back road,gravel,1.2,1.2,1,1,Open Country Awarua,-46.0784,168.1409
+Waikouro Shortcut Road,,Otautau,5,Southland,back road,gravel,1.2,1.2,1,1,Open Country Awarua,-46.0997,167.9624
+Leithen Road,,Tapanui,17,Southland,back road,gravel,1.2,1.2,1,1,Mataura Valley Milk Gore,-45.8946,169.0544
+Pyramid Waiparu Road,,Waikaia,8,Southland,back road,gravel,1.2,1.2,1,1,Mataura Valley Milk Gore,-45.7818,168.7876
+Ardlussa Cattleflat Road,,Balfour,6,Southland,back road,gravel,1.2,1.2,1,1,Mataura Valley Milk Gore,-45.7935,168.6288
+Counsell Road,,Wallacetown,7,Southland,back road,gravel,1.2,1.2,1,1,Open Country Awarua,-46.3091,168.3777
+Turner Road,,Mossburn,10,Southland,back road,gravel,1.2,1.2,1,1,Mataura Valley Milk Gore,-45.7076,168.1215
+Ballantyne Road,,Winton,8,Southland,back road,gravel,1.2,1.2,1,1,Fonterra Edendale,-46.0989,168.4054
+Boundary Road,,Lumsden,14,Southland,back road,gravel,1.1,1.1,1,1,Open Country Awarua,-45.8505,168.3616
+Mataura Island Factory Road,,Wyndham,11,Southland,back road,gravel,1.1,1.1,1,1,Fonterra Edendale,-46.4212,168.7876
+Donald Road,,Edendale,2,Southland,back road,gravel,1.1,1.1,1,1,Fonterra Edendale,-46.3091,168.7559
+Taylors Bush Road,,Winton,16,Southland,back road,gravel,1.1,1.1,1,1,Open Country Awarua,-46.0045,168.3901
+Calder Road,,Wyndham,6,Southland,back road,gravel,1.1,1.1,1,1,Fonterra Edendale,-46.3777,168.887
+Cross Road,,Edendale,13,Southland,local main road,sealed,1.1,0,1,1,Fonterra Edendale,-46.2212,168.6766
+Forest Hill Cemetery Road,,Winton,8,Southland,back road,gravel,1.1,1.1,1,1,Open Country Awarua,-46.1957,168.3926
+Wharton Hill Road,,Winton,12,Southland,back road,gravel,1.1,1.1,1,1,Fonterra Edendale,-46.1533,168.4762
+Bickley Road,,Riverton / Aparima,10,Southland,back road,gravel,1.1,1.1,1,1,Open Country Awarua,-46.3039,168.1306
+King Road,,Wallacetown,5,Southland,street,gravel,1.1,1.1,1,1,Open Country Awarua,-46.2954,168.2455
+Mcewing Road,,Wallacetown,7,Southland,back road,gravel,1.1,1.1,1,1,Open Country Awarua,-46.3457,168.1963
+Baxter Road,,Otautau,13,Southland,back road,gravel,1.1,1.1,1,1,Open Country Awarua,-46.2408,168.1007
+Te Waewae Road,,Tūātapere,8,Southland,back road,gravel,1.1,1.1,1,1,Open Country Awarua,-46.2024,167.6711
+Orr Road,,Balfour,5,Southland,back road,sealed,1.1,0,1,1,Mataura Valley Milk Gore,-45.8867,168.6014
+Greenvale School Road,,Tapanui,18,Southland,back road,gravel,1.1,1.1,1,1,Mataura Valley Milk Gore,-45.8806,169.0446
+Waimahaka Fortification Road,,Wyndham,20,Southland,back road,gravel,1.1,1.1,1,1,Fonterra Edendale,-46.5042,168.9017
+Waimumu Road,,Gore,4,Southland,main road,sealed,1.1,0,1,1,Mataura Valley Milk Gore,-46.1176,168.8995
+Stewarts Pit Road,,Wyndham,21,Southland,back road,gravel,1.1,1.1,1,1,Fonterra Edendale,-46.5052,168.7387
+Thomsons Crossing Road West,,Winton,5,Southland,back road,gravel,1,1,1,1,Open Country Awarua,-46.1837,168.303
+Stalker Settlement Road,,Edendale,6,Southland,back road,sealed,1,0,1,1,Fonterra Edendale,-46.3721,168.7732
+Donald Road,,Winton,13,Southland,back road,gravel,1,1,1,1,Open Country Awarua,-46.2254,168.2061
+Middlemiss Road,,Woodlands,11,Southland,back road,gravel,1,1,1,1,Fonterra Edendale,-46.2607,168.538
+George Street,,Lumsden,18,Southland,back road,part gravel,1,0.4,1,1,Open Country Awarua,-45.8901,168.3598
+Knobby Road,,Nightcaps,2,Southland,back road,gravel,1,1,1,1,Open Country Awarua,-45.9825,168.0533
+Zwies Road,,Winton,10,Southland,back road,gravel,1,1,1,1,Fonterra Edendale,-46.149,168.4471
+Valley Road,,Wallacetown,9,Southland,back road,gravel,1,1,1,1,Open Country Awarua,-46.2521,168.2797
+Lawrence Road,,Mataura,13,Southland,back road,gravel,1,1,1,1,Fonterra Edendale,-46.1728,168.6995
+Otahuti Spar Bush Road,,Wallacetown,13,Southland,back road,gravel,1,1,1,1,Open Country Awarua,-46.2292,168.1989
+Oreti School Road,,Winton,6,Southland,back road,gravel,1,1,1,1,Open Country Awarua,-46.1367,168.2431
+Allison Road,,Otautau,8,Southland,back road,gravel,1,1,1,1,Open Country Awarua,-46.1458,168.098
+Morrison Road,,Wyndham,31,Southland,back road,gravel,1,1,1,1,Fonterra Edendale,-46.6038,168.9223
+McDonald Road,,Balfour,8,Southland,back road,gravel,1,1,1,1,Mataura Valley Milk Gore,-45.9029,168.5529
+Herron Road,,Gore,12,Southland,back road,gravel,1,1,1,1,Mataura Valley Milk Gore,-46.1148,169.102
+Turner Road,,Wyndham,27,Southland,back road,unknown,1,0,1,1,Fonterra Edendale,-46.5709,168.9245
+Benzie Road,,Woodlands,1,Southland,back road,gravel,1,1,1,1,Fonterra Edendale,-46.3715,168.5415
+Aerodrome Road,,Kennington,7,Southland,back road,gravel,0.9,0.9,1,1,Open Country Awarua,-46.3489,168.3847
+Hall Road,,Bluff,13,Southland,back road,gravel,0.9,0.9,1,1,Open Country Awarua,-46.5067,168.4444
+Otaitai Bush Road,,Riverton / Aparima,3,Southland,back road,sealed,0.9,0,1,1,Open Country Awarua,-46.3326,168.0478
+Rouse Road,,Wallacetown,8,Southland,back road,gravel,0.9,0.9,1,1,Open Country Awarua,-46.3457,168.1822
+Willow Bend Road,,Otautau,6,Southland,back road,gravel,0.9,0.9,1,1,Open Country Awarua,-46.1844,168.0397
+Howe Road,,Gore,6,Southland,back road,gravel,0.9,0.9,1,1,Mataura Valley Milk Gore,-46.0712,169.0138
+Roy Road,,Mossburn,6,Southland,back road,gravel,0.9,0.9,1,1,Mataura Valley Milk Gore,-45.7128,168.1931
+Diamond Peak Road,,Gore,14,Southland,local main road,sealed,0.9,0,1,1,Mataura Valley Milk Gore,-46.1694,169.0915
+Sanson Road,,Riversdale,5,Southland,back road,gravel,0.9,0.9,1,1,Mataura Valley Milk Gore,-45.8627,168.7775
+Kingsbury Road,,Riversdale,3,Southland,street,gravel,0.9,0.9,1,1,Mataura Valley Milk Gore,-45.9232,168.7527
+Faulkner Road,,Woodlands,16,Southland,back road,gravel,0.8,0.8,1,1,Fonterra Edendale,-46.4773,168.6763
+Foster Road,,Wyndham,21,Southland,back road,gravel,0.8,0.8,1,1,Fonterra Edendale,-46.4238,169.0899
+Braintra Road,,Winton,13,Southland,back road,gravel,0.8,0.8,1,1,Fonterra Edendale,-46.1222,168.4895
+Heenan Road,,Nightcaps,6,Southland,back road,gravel,0.8,0.8,1,1,Open Country Awarua,-45.9307,168.0835
+Chalmer Road,,Wyndham,5,Southland,back road,gravel,0.8,0.8,1,1,Fonterra Edendale,-46.2816,168.8419
+Hill Road,,Riverton / Aparima,5,Southland,back road,gravel,0.8,0.8,1,1,Open Country Awarua,-46.3028,168.0225
+Gerken Road,,Gore,12,Southland,back road,gravel,0.8,0.8,1,1,Mataura Valley Milk Gore,-45.9924,168.9289
+Slee Road,,Wyndham,27,Southland,back road,gravel,0.8,0.8,1,1,Fonterra Edendale,-46.5728,168.8644
+Cunningham Road,,Gore,11,Southland,back road,gravel,0.8,0.8,1,1,Mataura Valley Milk Gore,-46.0401,169.0629
+Fortification Waikawa Valley Road,,Wyndham,26,Southland,back road,gravel,0.8,0.8,1,1,Fonterra Edendale,-46.5251,169.0454
+Nithdale Road,,Gore,14,Southland,back road,gravel,0.8,0.8,1,1,Mataura Valley Milk Gore,-46.1879,169.0798
+Stony Creek Road,,Te Anau,12,Southland,back road,gravel,0.8,0.8,1,1,Mataura Valley Milk Gore,-45.4538,167.8619
+Wakapatu Beach Road,,Riverton / Aparima,16,Southland,back road,sealed,0.8,0,1,1,Open Country Awarua,-46.3704,167.8147
+Monamore Road,,Nightcaps,11,Southland,back road,gravel,0.8,0.8,1,1,Open Country Awarua,-45.9087,168.1495
+Main Road,SH 99,Tūātapere,1,Southland,state highway,sealed,0.7,0,1,1,Open Country Awarua,-46.1416,167.6892
+Bolger Road East,,Kennington,7,Southland,back road,gravel,0.7,0.7,1,1,Open Country Awarua,-46.4558,168.4587
+Mokoreta Tahakopa Road,,Wyndham,20,Southland,local main road,sealed,0.7,0,1,1,Fonterra Edendale,-46.4256,169.061
+West Plains School Road,,Invercargill,4,Southland,local main road,sealed,0.7,0,1,1,Open Country Awarua,-46.396,168.3033
+Makarewa Browns Road,,Wallacetown,11,Southland,back road,gravel,0.7,0.7,1,1,Open Country Awarua,-46.2519,168.3673
+Nelson Road,,Wallacetown,10,Southland,back road,gravel,0.7,0.7,1,1,Open Country Awarua,-46.2401,168.3074
+Waimatuku Township Road,,Wallacetown,10,Southland,back road,gravel,0.7,0.7,1,1,Open Country Awarua,-46.3053,168.1684
+Calcium Spar Bush Road,,Winton,11,Southland,back road,gravel,0.7,0.7,1,1,Open Country Awarua,-46.2053,168.2166
+Glenure-Saint Patricks Road,,Balfour,8,Southland,back road,gravel,0.7,0.7,1,1,Mataura Valley Milk Gore,-45.8731,168.499
+Two Chain Road,,Riversdale,2,Southland,local main road,sealed,0.7,0,1,1,Mataura Valley Milk Gore,-45.8843,168.737
+Pollock Road South,,Riversdale,6,Southland,back road,gravel,0.7,0.7,1,1,Mataura Valley Milk Gore,-45.8436,168.7388
+Hurley Road,,Waikaia,9,Southland,back road,gravel,0.7,0.7,1,1,Mataura Valley Milk Gore,-45.7419,168.7418
+Adams Road,,Gore,8,Southland,back road,gravel,0.7,0.7,1,1,Mataura Valley Milk Gore,-46.0989,169.0519
+Frisco Road,,Lumsden,3,Southland,back road,gravel,0.7,0.7,1,1,Mataura Valley Milk Gore,-45.7326,168.4008
+Sharks Tooth Road,,Winton,14,Southland,back road,gravel,0.7,0.7,1,1,Fonterra Edendale,-46.2239,168.4692
+Compton Road,,Edendale,2,Southland,back road,gravel,0.6,0.6,1,1,Fonterra Edendale,-46.3096,168.8084
+Bolger Road West,,Kennington,7,Southland,back road,sealed,0.6,0,1,1,Open Country Awarua,-46.4557,168.4282
+Mccall Road,,Edendale,10,Southland,back road,gravel,0.6,0.6,1,1,Fonterra Edendale,-46.4009,168.7589
+Badwit Road,,Woodlands,8,Southland,back road,gravel,0.6,0.6,1,1,Fonterra Edendale,-46.4075,168.6305
+Campbell Road,,Wyndham,7,Southland,back road,gravel,0.6,0.6,1,1,Fonterra Edendale,-46.3301,168.942
+Oware Road,,Wyndham,5,Southland,back road,gravel,0.6,0.6,1,1,Fonterra Edendale,-46.327,168.9176
+Cameron Road,,Kennington,5,Southland,back road,gravel,0.6,0.6,1,1,Open Country Awarua,-46.4055,168.514
+Hastings Street,,Otautau,2,Southland,back road,gravel,0.6,0.6,1,1,Open Country Awarua,-46.1402,168.0243
+Cross Road,,Wallacetown,9,Southland,back road,gravel,0.6,0.6,1,1,Open Country Awarua,-46.2572,168.2311
+Shaw Road,,Winton,9,Southland,back road,gravel,0.6,0.6,1,1,Open Country Awarua,-46.2106,168.3804
+Waikana Road,,Mataura,11,Southland,back road,gravel,0.6,0.6,1,1,Fonterra Edendale,-46.1955,169.0049
+Allenby Road,,Otautau,6,Southland,street,gravel,0.6,0.6,1,1,Open Country Awarua,-46.0966,168.0388
+Robertson Road,,Otautau,10,Southland,back road,gravel,0.6,0.6,1,1,Open Country Awarua,-46.1764,168.1113
+Owen Road,,Wyndham,12,Southland,back road,gravel,0.6,0.6,1,1,Fonterra Edendale,-46.4319,168.8201
+Crowe Road,,Winton,16,Southland,back road,gravel,0.6,0.6,1,1,Open Country Awarua,-46.0187,168.2226
+McKay Road,,Gore,13,Southland,back road,gravel,0.6,0.6,1,1,Mataura Valley Milk Gore,-46.0418,169.0913
+Hankey Road,,Gore,9,Southland,back road,gravel,0.6,0.6,1,1,Mataura Valley Milk Gore,-46.1007,169.0672
+Richardson Street,,Wyndham,34,Southland,back road,gravel,0.6,0.6,1,1,Fonterra Edendale,-46.6337,168.8874
+Wendon Creek Road,,Riversdale,10,Southland,back road,gravel,0.6,0.6,1,1,Mataura Valley Milk Gore,-45.8343,168.8362
+Kenilworth Road,,Wyndham,17,Southland,back road,gravel,0.6,0.6,1,1,Fonterra Edendale,-46.4796,168.8255
+Stout Road,,Wyndham,8,Southland,back road,gravel,0.6,0.6,1,1,Fonterra Edendale,-46.4,168.869
+Cooper Road,,Wallacetown,13,Southland,back road,gravel,0.6,0.6,1,1,Fonterra Edendale,-46.2518,168.4134
+White Road,,Woodlands,12,Southland,back road,gravel,0.5,0.5,1,1,Fonterra Edendale,-46.4296,168.6638
+Pirie Road,,Woodlands,7,Southland,back road,gravel,0.5,0.5,1,1,Fonterra Edendale,-46.3705,168.6358
+Water Street,,Wyndham,1,Southland,street,gravel,0.5,0.5,1,1,Fonterra Edendale,-46.3369,168.853
+Pomona Road West,,Wallacetown,4,Southland,street,part gravel,0.5,0.4,1,1,Open Country Awarua,-46.3366,168.3463
+Baird Road,,Woodlands,6,Southland,back road,gravel,0.5,0.5,1,1,Fonterra Edendale,-46.3216,168.6019
+Pullar Road,,Gore,12,Southland,back road,gravel,0.5,0.5,1,1,Mataura Valley Milk Gore,-46.1499,169.084
+Hall Road,,Riverton / Aparima,12,Southland,street,gravel,0.5,0.5,1,1,Open Country Awarua,-46.2814,168.1392
+Harris Road,,Winton,6,Southland,back road,gravel,0.5,0.5,1,1,Open Country Awarua,-46.085,168.3448
+Factory Road,,Woodlands,17,Southland,back road,gravel,0.5,0.5,1,1,Fonterra Edendale,-46.2093,168.5344
+Monaghan Road,,Gore,7,Southland,street,gravel,0.5,0.5,1,1,Mataura Valley Milk Gore,-46.0431,168.9096
+James Road,,Otautau,10,Southland,back road,gravel,0.5,0.5,1,1,Open Country Awarua,-46.2316,168.0223
+Rowley Road,,Tūātapere,5,Southland,back road,gravel,0.5,0.5,1,1,Open Country Awarua,-46.1804,167.69
+Mcinerney Road,,Tūātapere,12,Southland,back road,gravel,0.5,0.5,1,1,Open Country Awarua,-46.2376,167.6961
+Boag Road,,Gore,12,Southland,back road,gravel,0.5,0.5,1,1,Mataura Valley Milk Gore,-46.0146,169.0433
+Balfour Ardlussa Road,,Balfour,2,Southland,local main road,sealed,0.5,0,1,1,Mataura Valley Milk Gore,-45.8253,168.6023
+Pyramid Creek Road,,Riversdale,10,Southland,back road,gravel,0.5,0.5,1,1,Mataura Valley Milk Gore,-45.8393,168.8434
+Diack Road,,Lumsden,14,Southland,street,gravel,0.5,0.5,1,1,Mataura Valley Milk Gore,-45.6136,168.4349
+Otahuti Wrights Bush Road North,,Wallacetown,10,Southland,back road,gravel,0.5,0.5,1,1,Open Country Awarua,-46.2713,168.1993
+Murphy Road South,,Invercargill,8,Southland,back road,sealed,0.4,0,1,1,Open Country Awarua,-46.4589,168.4205
+Rose Road,,Kennington,7,Southland,back road,gravel,0.4,0.4,1,1,Open Country Awarua,-46.331,168.4534
+Mcneece Road,,Wallacetown,5,Southland,back road,gravel,0.4,0.4,1,1,Open Country Awarua,-46.2885,168.3213
+Mckinnon Road,,Wallacetown,11,Southland,back road,gravel,0.4,0.4,1,1,Open Country Awarua,-46.2458,168.371
+Watt Road,,Kennington,5,Southland,street,gravel,0.4,0.4,1,1,Open Country Awarua,-46.4093,168.514
+Kennedy Road,,Wallacetown,4,Southland,back road,gravel,0.4,0.4,1,1,Open Country Awarua,-46.3267,168.2371
+Feldwick Road,,Ohai,8,Southland,back road,part gravel,0.4,0.3,1,1,Open Country Awarua,-45.9599,167.8503
+Coalpit Road,,Gore,10,Southland,back road,gravel,0.4,0.4,1,1,Mataura Valley Milk Gore,-46.0791,169.0695
+Homestead Road,,Edendale,11,Southland,back road,gravel,0.3,0.3,1,1,Fonterra Edendale,-46.4116,168.7446
+Miller Road,,Wyndham,6,Southland,back road,gravel,0.3,0.3,1,1,Fonterra Edendale,-46.3204,168.9244
+Flynn Road,,Nightcaps,6,Southland,back road,gravel,0.3,0.3,1,1,Open Country Awarua,-46.0264,168.0098
+Mathew Road,,Winton,14,Southland,back road,gravel,0.3,0.3,1,1,Fonterra Edendale,-46.232,168.4584
+Gibson Road,,Mataura,6,Southland,back road,gravel,0.3,0.3,1,1,Fonterra Edendale,-46.2423,168.8254
+Kennedy Road,,Winton,12,Southland,back road,gravel,0.3,0.3,1,1,Open Country Awarua,-46.1885,168.1836
+Rocky Point Road,,Mossburn,1,Southland,back road,gravel,0.3,0.3,1,1,Mataura Valley Milk Gore,-45.6743,168.219
+Pourakino Valley Road,,Otautau,12,Southland,back road,gravel,0.3,0.3,1,1,Open Country Awarua,-46.2396,167.9334
+Cahill Road,,Winton,4,Southland,back road,sealed,0.2,0,1,1,Open Country Awarua,-46.1355,168.3765
+Coggins Road,,Invercargill,5,Southland,street,gravel,0.2,0.2,1,1,Open Country Awarua,-46.4134,168.2841
+Irwin Road,,Wyndham,8,Southland,back road,gravel,0.2,0.2,1,1,Fonterra Edendale,-46.3299,168.9489
+Pullar Road,,Wallacetown,11,Southland,back road,gravel,0.2,0.2,1,1,Fonterra Edendale,-46.2806,168.4102
+Ruahine Road West,,Riverton / Aparima,21,Southland,back road,gravel,0.2,0.2,1,1,Open Country Awarua,-46.3464,167.7416
+Bath Street,,Mossburn,1,Southland,back road,part gravel,0.2,0.2,1,1,Mataura Valley Milk Gore,-45.6715,168.2408
+Essex Street,SH 97,Mossburn,1,Southland,state highway,sealed,0.2,0,1,1,Mataura Valley Milk Gore,-45.6691,168.2419
+Waipango Ermedale Road,,Riverton / Aparima,8,Southland,back road,gravel,0.2,0.2,1,1,Open Country Awarua,-46.2796,167.9994
+Scotts Gap Feldwick Road,,Otautau,11,Southland,back road,gravel,0.2,0.2,1,1,Open Country Awarua,-46.0555,167.9228
+Wendon Creek Road West,,Riversdale,8,Southland,back road,gravel,0.2,0.2,1,1,Mataura Valley Milk Gore,-45.8404,168.7999
+Munro Road West,,Nightcaps,7,Southland,back road,gravel,0.2,0.2,1,1,Open Country Awarua,-45.9683,168.124
+Happy Valley Road,,Tūātapere,3,Southland,local main road,sealed,0.2,0,1,1,Open Country Awarua,-46.1627,167.6851
+Johnston Road,,Edendale,4,Southland,street,gravel,0.1,0.1,1,1,Fonterra Edendale,-46.2886,168.8222
+Surrey Street,,Lumsden,18,Southland,back road,gravel,0.1,0.1,1,1,Open Country Awarua,-45.89,168.3472
+Calder Road,,Winton,9,Southland,back road,sealed,0.1,0,1,1,Open Country Awarua,-46.2259,168.3033
+Murray Road West,,Riverton / Aparima,9,Southland,back road,gravel,0.1,0.1,1,1,Open Country Awarua,-46.2714,168.0295
+McKay Road North,,Riversdale,2,Southland,back road,gravel,0.1,0.1,1,1,Mataura Valley Milk Gore,-45.8832,168.7275
+Turi Road,,Nightcaps,14,Southland,back road,gravel,0.1,0.1,1,1,Open Country Awarua,-46.0294,168.1972
+Dobbie Road,,Edendale,5,Southland,back road,gravel,0,0,1,1,Fonterra Edendale,-46.3576,168.7898
+Matai Road West,,Edendale,4,Southland,back road,gravel,0,0,1,1,Fonterra Edendale,-46.3474,168.7705
+Matai Road East,,Edendale,4,Southland,back road,sealed,0,0,1,1,Fonterra Edendale,-46.3474,168.7705
+Underwood Linds Bridge Road,,Wallacetown,2,Southland,back road,gravel,0,0,1,1,Open Country Awarua,-46.3349,168.3143
+Calypso Road,,Wallacetown,4,Southland,street,gravel,0,0,1,1,Open Country Awarua,-46.3366,168.3406
+Marshall Road,,Winton,10,Southland,back road,gravel,0,0,1,1,Open Country Awarua,-46.2269,168.2797
+Flynn Road,,Otautau,8,Southland,back road,gravel,0,0,1,1,Open Country Awarua,-46.1226,168.0983
+Viner Road,,Wallacetown,7,Southland,back road,gravel,0,0,1,1,Open Country Awarua,-46.2732,168.3032
+Mcleish Road,,Otautau,12,Southland,back road,gravel,0,0,1,1,Open Country Awarua,-46.1991,168.1232
+Glover Road,,Otautau,14,Southland,back road,gravel,0,0,1,1,Open Country Awarua,-46.2055,168.1483
+Boyle Road,,Nightcaps,14,Southland,back road,gravel,0,0,1,1,Open Country Awarua,-46.0572,168.1708
+Boyle Road,,Winton,11,Southland,back road,gravel,0,0,1,1,Open Country Awarua,-46.099,168.2
+Scotts Gap Feldwick Road,,Ohai,12,Southland,back road,gravel,0,0,1,1,Open Country Awarua,-46.0144,167.8423
+Glenure Hill Road,,Balfour,7,Southland,back road,sealed,0,0,1,1,Mataura Valley Milk Gore,-45.8815,168.5129
+Waimea Siding Road,,Riversdale,6,Southland,back road,gravel,0,0,1,1,Mataura Valley Milk Gore,-45.8723,168.6833
+Murphy Road,,Balfour,7,Southland,back road,gravel,0,0,1,1,Mataura Valley Milk Gore,-45.8192,168.5007
+Old Balfour Road,,Lumsden,4,Southland,back road,gravel,0,0,1,1,Mataura Valley Milk Gore,-45.7633,168.4865
+Crook Road,,Woodlands,12,Southland,back road,gravel,0,0,1,1,Open Country Awarua,-46.4587,168.6053
+Broughton Street,,Gore,2,Southland,local main road,sealed,0,0,1,1,Mataura Valley Milk Gore,-46.1133,168.9353

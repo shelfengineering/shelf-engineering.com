@@ -1,0 +1,72 @@
+road,ref,near,near_km,region,type,surface,km,km_gravel,sheds,sheds_with_estimates,towards,lat,lon
+State Highway 1,SH 1,Ward,6,Marlborough,state highway,sealed,90.5,0,42,42,Westland Rolleston,-41.8782,174.1166
+Marama Road,,Seddon,0,Marlborough,back road,sealed,0.1,0,42,42,Westland Rolleston,-41.6754,174.0745
+Mills Street,SH 1,Seddon,0,Marlborough,state highway,sealed,0.9,0,41,41,Westland Rolleston,-41.6693,174.0721
+Main Street,SH 1,Blenheim,1,Marlborough,state highway,sealed,1,0,38,38,Westland Rolleston,-41.5134,173.9613
+Sinclair Street,SH 1,Blenheim,0,Marlborough,state highway,sealed,0.4,0,38,38,Westland Rolleston,-41.5118,173.9596
+SH 1,,Blenheim,0,Marlborough,state highway,sealed,0,0,38,38,Westland Rolleston,-41.5108,173.9594
+Main Street Roundabout,SH 1,Blenheim,0,Marlborough,state highway,sealed,0,0,38,38,Westland Rolleston,-41.5134,173.9601
+Middle Renwick Road,SH 6,Woodbourne,2,Marlborough,state highway,sealed,8.2,0,30,30,Westland Rolleston,-41.5113,173.887
+High Street,,Blenheim,1,Marlborough,main road,sealed,1,0,30,30,Westland Rolleston,-41.5116,173.9465
+Alfred Street,,Blenheim,0,Marlborough,main road,sealed,0.4,0,30,30,Westland Rolleston,-41.5109,173.9587
+Boyce Street,,Blenheim,1,Marlborough,main road,sealed,0.4,0,30,30,Westland Rolleston,-41.5115,173.9424
+Seymour Street,,Blenheim,0,Marlborough,main road,sealed,0.1,0,30,30,Westland Rolleston,-41.5114,173.9546
+SH 6,,Blenheim,3,Marlborough,state highway,sealed,0,0,30,30,Westland Rolleston,-41.5096,173.9247
+Jacksons Road,,Woodbourne,2,Marlborough,local main road,sealed,3.6,0,22,22,Westland Rolleston,-41.4962,173.8771
+Rapaura Road,SH 62,Renwick,3,Marlborough,state highway,sealed,4.8,0,21,21,Westland Rolleston,-41.483,173.8449
+State Highway 6,SH 6,Renwick,3,Marlborough,state highway,sealed,53,0,18,18,Westland Rolleston,-41.4834,173.8159
+Rapaura Road Roundabout,,Renwick,3,Marlborough,state highway,sealed,0,0,18,18,Westland Rolleston,-41.4864,173.8171
+Whangamoa Road,SH 6,Nelson,13,Marlborough,state highway,sealed,17,0,10,10,Westland Hokitika,-41.2262,173.4245
+Wakapuaka Road,SH 6,Nelson,9,Marlborough,state highway,sealed,6.3,0,10,10,Westland Hokitika,-41.2063,173.3513
+Collins Valley Road,SH 6,Rai Valley,9,Marlborough,state highway,sealed,6.2,0,10,10,Westland Hokitika,-41.1588,173.5301
+Hira Road,SH 6,Nelson,11,Marlborough,state highway,sealed,1.8,0,10,10,Westland Hokitika,-41.2188,173.3971
+State Highway 6,SH 6,Nelson,11,Marlborough,state highway,sealed,0.8,0,10,10,Westland Hokitika,-41.2298,173.3996
+Main Road,SH 6,Havelock,0,Marlborough,state highway,sealed,1.3,0,8,8,Westland Rolleston,-41.2807,173.7672
+Grove Road,SH 1,Blenheim,1,Marlborough,state highway,sealed,0.9,0,8,8,Westland Rolleston,-41.5084,173.9593
+Spring Creek Roundabout,SH 1,Spring Creek,0,Marlborough,state highway,sealed,0,0,8,8,Westland Rolleston,-41.4607,173.9622
+Ronga Road,,Rai Valley,1,Marlborough,local main road,sealed,7.5,0,7,7,Westland Hokitika,-41.219,173.5867
+Opouri Road,,Rai Valley,2,Marlborough,local main road,sealed,13.7,0,5,5,Westland Hokitika,-41.2153,173.5918
+State Highway 63,SH 63,Renwick,1,Marlborough,state highway,sealed,5.7,0,5,5,Westland Rolleston,-41.5138,173.8343
+Queen Charlotte Drive,,Havelock,1,Marlborough,local main road,sealed,30.3,0,4,4,Westland Rolleston,-41.2782,173.7828
+Mahakipawa Road,,Havelock,1,Marlborough,local main road,sealed,0.4,0,4,4,Westland Rolleston,-41.2872,173.7687
+Waihopai Valley Road,,Renwick,3,Marlborough,back road,sealed,11.6,0,3,3,Westland Rolleston,-41.5154,173.7981
+Northbank Road,,Renwick,10,Marlborough,back road,sealed,30.7,0,2,2,Westland Rolleston,-41.5076,173.7067
+Kenepuru Road,,Anakiwa,4,Marlborough,back road,sealed,27.7,0,2,2,Westland Rolleston,-41.2834,173.867
+State Highway 63,SH 63,Wairau Valley,29,Marlborough,state highway,sealed,24.5,0,2,2,Westland Hokitika,-41.665,173.2043
+New Renwick Road,,Blenheim,2,Marlborough,main road,sealed,8.2,0,2,2,Westland Rolleston,-41.529,173.9409
+Alabama Road,,Blenheim,2,Marlborough,main road,sealed,3.7,0,2,2,Westland Rolleston,-41.5289,173.9442
+Bulford Road,,Rai Valley,4,Marlborough,back road,gravel,2.9,2.9,2,2,Westland Hokitika,-41.2602,173.5764
+Speeds Road,,Tuamarina,8,Marlborough,back road,part gravel,2.9,1,2,2,Westland Rolleston,-41.3555,173.9492
+Tunakino Valley Road,,Rai Valley,4,Marlborough,back road,sealed,1.7,0,2,2,Westland Hokitika,-41.2125,173.6237
+Pak Lims Road,,Renwick,1,Marlborough,back road,sealed,1.5,0,2,2,Westland Rolleston,-41.5068,173.837
+Te Rou Road,,Wairau Valley,5,Marlborough,back road,gravel,1.2,1.2,2,2,Westland Rolleston,-41.5531,173.47
+Wairau Road,SH 1,Picton,2,Marlborough,state highway,sealed,0.8,0,2,2,Westland Rolleston,-41.302,173.9953
+Kent Street,,Picton,1,Marlborough,main road,sealed,0.7,0,2,2,Westland Rolleston,-41.2934,174.0005
+Daltons Road,,Rai Valley,8,Marlborough,back road,part gravel,0.7,0.6,2,2,Westland Rolleston,-41.2821,173.6437
+Vintage Lane,,Renwick,2,Marlborough,back road,sealed,0.6,0,2,2,Westland Rolleston,-41.4933,173.8367
+Blenheim Street,SH 6,Renwick,1,Marlborough,state highway,sealed,0.3,0,2,2,Westland Rolleston,-41.509,173.8372
+Kaiuma Bay Road,,Havelock,5,Marlborough,back road,gravel,7.1,7.1,1,1,Westland Rolleston,-41.2786,173.7104
+Seaview Road,,Seddon,2,Marlborough,back road,sealed,5.3,0,1,1,Westland Rolleston,-41.663,174.0985
+Maungatapu Road,,Rai Valley,9,Marlborough,back road,part gravel,4.6,1.8,1,1,Westland Rolleston,-41.3044,173.5369
+Redwood Pass Road,,Seddon,6,Marlborough,back road,sealed,3.6,0,1,1,Westland Rolleston,-41.6267,174.1098
+Delta Lake Heights,,Renwick,6,Marlborough,back road,sealed,3.4,0,1,1,Westland Rolleston,-41.5377,173.7647
+Kenningtons Road,,Renwick,12,Marlborough,back road,gravel,3.2,3.2,1,1,Westland Rolleston,-41.4042,173.7741
+Long Valley Road,,Havelock,10,Marlborough,back road,gravel,2.6,2.6,1,1,Westland Rolleston,-41.3633,173.7397
+Brookby Road,,Renwick,3,Marlborough,back road,sealed,2.4,0,1,1,Westland Rolleston,-41.5327,173.8339
+Timms Road,,Wairau Valley,7,Marlborough,back road,gravel,2.4,2.4,1,1,Westland Rolleston,-41.5328,173.461
+Te Hoiere Road,,Havelock,3,Marlborough,back road,gravel,1.6,1.5,1,1,Westland Rolleston,-41.2746,173.7349
+Carluke Road,,Rai Valley,1,Marlborough,back road,gravel,0.9,0.9,1,1,Westland Hokitika,-41.2234,173.5946
+Dog Point Road,,Renwick,2,Marlborough,back road,sealed,0.8,0,1,1,Westland Rolleston,-41.5262,173.8385
+Jeffries Road,,Renwick,3,Marlborough,back road,sealed,0.8,0,1,1,Westland Rolleston,-41.4831,173.844
+Omaka Downs Road,,Renwick,14,Marlborough,street,sealed,0.7,0,1,1,Westland Rolleston,-41.6009,173.7193
+Rimu Gully Road,,Rai Valley,2,Marlborough,back road,part gravel,0.6,0,1,1,Westland Hokitika,-41.2231,173.6016
+Boyce Street,,Renwick,1,Marlborough,local main road,sealed,0.5,0,1,1,Westland Rolleston,-41.5115,173.8192
+Wakefield Street,,Seddon,1,Marlborough,back road,sealed,0.5,0,1,1,Westland Rolleston,-41.6703,174.0799
+Reserve Road,,Seddon,5,Marlborough,back road,sealed,0.5,0,1,1,Westland Rolleston,-41.649,174.1308
+Pauls Road,,Renwick,3,Marlborough,back road,sealed,0.4,0,1,1,Westland Rolleston,-41.4804,173.8334
+Anglesea Street,,Renwick,1,Marlborough,local main road,sealed,0.4,0,1,1,Westland Rolleston,-41.5141,173.8166
+Factory Road,,Picton,8,Marlborough,back road,sealed,0.3,0,1,1,Westland Rolleston,-41.3487,173.9556
+Speeds Road South,,Tuamarina,9,Marlborough,back road,gravel,0.3,0.3,1,1,Westland Rolleston,-41.3549,173.9349
+Campbells Road,,Tuamarina,0,Marlborough,street,sealed,0.2,0,1,1,Westland Rolleston,-41.4285,173.9626
+Kingsford Smith Avenue,,Woodbourne,0,Marlborough,back road,sealed,0.1,0,1,1,Westland Rolleston,-41.5114,173.8715
+Hunter Road,,Tuamarina,0,Marlborough,local main road,sealed,0,0,1,1,Westland Rolleston,-41.4302,173.9628

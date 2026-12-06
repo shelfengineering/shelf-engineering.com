@@ -1,0 +1,563 @@
+road,ref,near,near_km,region,type,surface,km,km_gravel,sheds,sheds_with_estimates,towards,lat,lon
+State Highway 1,SH 1,Hikurangi,3,Northland,state highway,sealed,145.7,0,274,274,Fonterra Kauri,-35.6228,174.2909
+State Highway 12,SH 12;SH 15,Maungaturoto,2,Northland,state highway,sealed,193.3,0,247,247,Fonterra Maungaturoto,-36.1041,174.3732
+Hurndall Street East,SH 12,Maungaturoto,2,Northland,state highway,sealed,2.1,0,243,243,Fonterra Maungaturoto,-36.1049,174.3695
+Waro Drive,SH 1,Hikurangi,1,Northland,state highway,sealed,0.8,0,236,236,Fonterra Kauri,-35.5858,174.2829
+Hurndall Street West,SH 12,Maungaturoto,0,Northland,state highway,sealed,0.4,0,229,229,Fonterra Maungaturoto,-36.1114,174.3527
+Paparoa Valley Road,SH 12,Paparoa,1,Northland,state highway,sealed,2.2,0,218,218,Fonterra Maungaturoto,-36.0991,174.242
+Queen Street,SH 1,Kawakawa,0,Northland,state highway,sealed,0.5,0,172,172,Fonterra Kauri,-35.38,174.0689
+Kawakawa Roundabout,SH 1,Kawakawa,0,Northland,state highway,sealed,0.1,0,172,172,Fonterra Kauri,-35.3807,174.0716
+Main Road,SH 1,Moerewa,1,Northland,state highway,sealed,1.8,0,168,168,Fonterra Kauri,-35.3849,174.0226
+Great North Road,SH 1,Glenbervie,4,Northland,state highway,sealed,3.4,0,151,151,Fonterra Kauri,-35.6664,174.2971
+Freyberg Road,SH 12,Ruawai,0,Northland,state highway,sealed,1.4,0,147,147,Fonterra Maungaturoto,-36.1343,174.0272
+Jellicoe Road,SH 12,Ruawai,1,Northland,state highway,sealed,1.1,0,147,147,Fonterra Maungaturoto,-36.129,174.0178
+Grey Street,SH 12,Dargaville,2,Northland,state highway,sealed,1.1,0,103,103,Fonterra Maungaturoto,-35.9414,173.8856
+Victoria Street,,Dargaville,1,Northland,back road,sealed,1.7,0,87,87,Fonterra Maungaturoto,-35.9378,173.8748
+River Road,SH 12,Dargaville,1,Northland,state highway,sealed,0.9,0,87,87,Fonterra Maungaturoto,-35.951,173.8647
+Normanby Street,SH 12,Dargaville,0,Northland,state highway,sealed,0.8,0,87,87,Fonterra Maungaturoto,-35.9444,173.8662
+Western Hills Drive,SH 1,Whangārei,3,Northland,state highway,sealed,3.9,0,79,79,Fonterra Kauri,-35.7044,174.3123
+Te Rauponga,SH 1,Glenbervie,3,Northland,state highway,sealed,3.9,0,79,79,Fonterra Kauri,-35.6825,174.3062
+Springs Flat Roundabout,,Glenbervie,4,Northland,state highway,unknown,0.1,0,79,79,Fonterra Kauri,-35.6725,174.3033
+Kensington Roundabout,SH 1,Whangārei,2,Northland,state highway,sealed,0,0,79,79,Fonterra Kauri,-35.7099,174.3136
+Pipiwai Road,,Glenbervie,5,Northland,main road,sealed,31.2,0,72,72,Fonterra Kauri,-35.6752,174.2892
+State Highway 1,SH 1;SH 15,Whangārei,4,Northland,state highway,sealed,61.2,0,53,53,Fonterra Kauri,-35.7592,174.3112
+Kokopu Road,,Maungatapere,9,Northland,local main road,sealed,14.3,0,53,53,Fonterra Kauri,-35.67,174.1981
+Maunu Road,SH 14,Whangārei,1,Northland,state highway,sealed,3.3,0,53,53,Fonterra Kauri,-35.7318,174.31
+Otaika Road,SH 1,Whangārei,3,Northland,state highway,sealed,2.9,0,53,53,Fonterra Kauri,-35.7488,174.3079
+Loop Road Roundabout,SH 1;SH 15,Whangārei,6,Northland,state highway,sealed,0.1,0,51,51,Fonterra Kauri,-35.7807,174.3082
+Pouto Road,,Dargaville,2,Northland,main road,part gravel,60.9,5,50,50,Fonterra Maungaturoto,-35.9587,173.8688
+Colville Road,SH 12,Dargaville,2,Northland,state highway,sealed,1.6,0,50,50,Fonterra Maungaturoto,-35.9576,173.8662
+Logan Street,,Dargaville,1,Northland,street,sealed,0.7,0,50,50,Fonterra Maungaturoto,-35.9532,173.8631
+State Highway 10,SH 10,Pakaraka,4,Northland,state highway,sealed,89.6,0,48,48,Fonterra Kauri,-35.3266,173.9804
+Puketona Roundabout,SH 10,Pakaraka,6,Northland,state highway,sealed,0,0,47,47,Fonterra Kauri,-35.3034,173.9623
+SH 10,,Kerikeri,3,Northland,state highway,sealed,0,0,45,45,Fonterra Kauri,-35.2539,173.9319
+Murdoch Street,SH 12,Dargaville,2,Northland,state highway,sealed,0.6,0,37,37,Fonterra Maungaturoto,-35.952,173.8567
+Mangakahia Road,SH 15,Tītoki,3,Northland,state highway,sealed,55.5,0,32,32,Fonterra Kauri,-35.7311,174.0935
+Norton Street,,Te Kōpuru,1,Northland,main road,sealed,1.2,0,28,28,Fonterra Maungaturoto,-36.0291,173.9216
+Jordan Valley Road,,Hikurangi,1,Northland,local main road,sealed,6.9,0,27,27,Fonterra Kauri,-35.607,174.2807
+State Highway 14,SH 14;SH 15,Maungatapere,2,Northland,state highway,sealed,48.5,0,26,26,Fonterra Kauri,-35.7443,174.2292
+Matthews Avenue,SH 1,Kaitāia,0,Northland,state highway,sealed,1.9,0,22,22,Fonterra Kauri,-35.112,173.2647
+North Road,SH 1,Kaitāia,2,Northland,state highway,sealed,1.6,0,22,22,Fonterra Kauri,-35.0942,173.2567
+Broadway,SH 12;SH 15,Kaikohe,1,Northland,state highway,sealed,1.5,0,22,22,Fonterra Kauri,-35.4044,173.8063
+Guy Road,SH 12;SH 15,Kaikohe,1,Northland,state highway,sealed,0.9,0,22,22,Fonterra Kauri,-35.4025,173.8084
+SH 1,,Kaitāia,2,Northland,state highway,sealed,0,0,22,22,Fonterra Kauri,-35.0992,173.2595
+Matthews Avenue Roundabout,SH 1,Kaitāia,1,Northland,state highway,sealed,0,0,22,22,Fonterra Kauri,-35.1034,173.2592
+SH 12;SH 15,,Kaikohe,1,Northland,state highway,sealed,0,0,22,22,Fonterra Kauri,-35.4037,173.8072
+Taheke Road,SH 12,Kaikohe,1,Northland,state highway,sealed,0.7,0,21,21,Fonterra Kauri,-35.4148,173.79
+Dunn Road,,Ruawai,2,Northland,back road,part gravel,6.7,0.3,20,20,Fonterra Maungaturoto,-36.1197,174.012
+Waipū Bypass,SH 1,Waipū,2,Northland,state highway,sealed,2.9,0,20,20,Fonterra Maungaturoto,-35.9849,174.4301
+Paparoa - Oakleigh Road,,Paparoa,1,Northland,local main road,sealed,21.1,0.1,19,19,Fonterra Maungaturoto,-36.0885,174.2395
+Maungakaramea Road,,Maungatapere,8,Northland,local main road,sealed,10.5,0,19,19,Fonterra Kauri,-35.7981,174.2811
+Mangapai Road,,Maungakaramea,10,Northland,local main road,sealed,8,0,19,19,Fonterra Kauri,-35.8351,174.3099
+Leigh Street,SH 10,Kāeo,0,Northland,state highway,sealed,0.5,0,18,18,Fonterra Kauri,-35.1003,173.7804
+Kāeo Bridge Roundabout,SH 10,Kāeo,3,Northland,state highway,sealed,0,0,18,18,Fonterra Kauri,-35.0822,173.7618
+Ararua Road,,Paparoa,5,Northland,local main road,part gravel,17,9.2,16,16,Fonterra Maungaturoto,-36.1215,174.1904
+Hokianga Road,,Dargaville,0,Northland,local main road,sealed,2,0,16,16,Fonterra Maungaturoto,-35.941,173.8682
+Jervois Street,SH 12,Dargaville,1,Northland,state highway,sealed,0.7,0,16,16,Fonterra Maungaturoto,-35.9367,173.8744
+Waihue Road,,Dargaville,4,Northland,local main road,part gravel,22.8,10.6,15,15,Fonterra Maungaturoto,-35.9138,173.8458
+Far North Road,SH 1,Awanui,2,Northland,state highway,sealed,43,0,14,14,Fonterra Kauri,-35.0309,173.2538
+Hukerenui Road,,Hikurangi,5,Northland,local main road,sealed,12.7,0,12,12,Fonterra Kauri,-35.5936,174.2313
+Mititai Road,,Te Kōpuru,3,Northland,local main road,sealed,8.1,0,11,11,Fonterra Maungaturoto,-36.0112,173.9424
+Rehia Road,,Te Kōpuru,9,Northland,back road,gravel,3,3,11,11,Fonterra Maungaturoto,-36.0522,174.012
+Molloy Road,,Ruawai,9,Northland,back road,gravel,2.5,2.5,11,11,Fonterra Maungaturoto,-36.0575,174.0112
+George Street,,Hikurangi,1,Northland,main road,sealed,1.3,0,11,11,Fonterra Kauri,-35.6037,174.2873
+Valley Road,,Hikurangi,1,Northland,main road,sealed,1,0,11,11,Fonterra Kauri,-35.5924,174.2903
+King Street,,Hikurangi,0,Northland,main road,sealed,0.5,0,11,11,Fonterra Kauri,-35.5984,174.2867
+Waiare Road,,Ōkaihau,5,Northland,main road,part gravel,19.4,10.3,10,10,Fonterra Kauri,-35.2968,173.8142
+Marua Road,,Hikurangi,3,Northland,main road,sealed,10.7,0,10,10,Fonterra Kauri,-35.5786,174.3101
+Baldrock Road,,Kaiwaka,5,Northland,back road,sealed,6.5,0,10,10,Fonterra Maungaturoto,-36.1198,174.454
+Poyner Road,,Paparoa,7,Northland,back road,gravel,5.2,5.2,10,10,Fonterra Maungaturoto,-36.0684,174.1619
+Gorge Road,,Maungaturoto,0,Northland,back road,part gravel,5.2,2.7,10,10,Fonterra Maungaturoto,-36.1077,174.3506
+Otiria Road,,Moerewa,1,Northland,local main road,sealed,2.8,0,10,10,Fonterra Kauri,-35.398,174.0037
+Wehirua Road,,Ōkaihau,3,Northland,local main road,sealed,2,0,10,10,Fonterra Kauri,-35.3123,173.8042
+Morrison Road,,Te Kōpuru,4,Northland,back road,gravel,1.3,1.3,10,10,Fonterra Maungaturoto,-36.0059,173.9476
+Pembroke Street,,Moerewa,0,Northland,local main road,sealed,0.1,0,10,10,Fonterra Kauri,-35.3883,174.0137
+Golden Stairs Road,,Maungaturoto,2,Northland,back road,gravel,13.2,13.2,9,9,Fonterra Maungaturoto,-36.0913,174.3528
+Whananaki North Road,,Hikurangi,4,Northland,local main road,sealed,12.5,0,9,9,Fonterra Kauri,-35.56,174.2861
+Waiotira Road,,Maungakaramea,4,Northland,local main road,sealed,10.8,0,9,9,Fonterra Kauri,-35.8673,174.2407
+Mangamuka Road,,Kohukohu,13,Northland,main road,sealed,10.2,0,9,9,Fonterra Kauri,-35.2418,173.5387
+Kaiwaka - Mangawhai Road,,Kaiwaka,5,Northland,main road,sealed,7.2,0,9,9,Fonterra Maungaturoto,-36.1447,174.4897
+Inch Road,,Te Kōpuru,8,Northland,back road,gravel,3.6,3.6,9,9,Fonterra Maungaturoto,-36.0478,174.0052
+Ngapipito Road,,Moerewa,3,Northland,local main road,sealed,19,0,8,8,Fonterra Kauri,-35.4023,173.9854
+Callaghan Road,,Kawakawa,11,Northland,main road,part gravel,5.7,4.2,8,8,Fonterra Kauri,-35.4761,174.0946
+Heaton Road,,Hikurangi,5,Northland,back road,sealed,4.5,0,8,8,Fonterra Kauri,-35.6018,174.2277
+Arapohue Road,,Te Kōpuru,5,Northland,back road,part gravel,4.1,3.4,8,8,Fonterra Maungaturoto,-35.9955,173.9524
+Cassidy Road,,Paparoa,14,Northland,back road,gravel,2.1,2.1,8,8,Fonterra Maungaturoto,-35.9771,174.2879
+Pungaere Road,,Waipapa,3,Northland,back road,sealed,12.3,0,7,7,Fonterra Kauri,-35.1947,173.8865
+Matauri Bay Road,,Kāeo,6,Northland,local main road,sealed,7.7,0,7,7,Fonterra Kauri,-35.1153,173.8485
+Robertson Road,,Ruawai,1,Northland,back road,sealed,5.8,0,7,7,Fonterra Maungaturoto,-36.1281,174.0359
+Punakitere Road,,Kaikohe,11,Northland,back road,gravel,3.3,3.3,7,7,Fonterra Kauri,-35.4663,173.7069
+Roger Road,,Kaikohe,11,Northland,back road,gravel,0.4,0.4,7,7,Fonterra Kauri,-35.4644,173.7052
+Russell Road,,Hikurangi,6,Northland,main road,sealed,36.2,0,6,6,Fonterra Kauri,-35.5436,174.2815
+Pukehuia Road,,Tītoki,11,Northland,back road,part gravel,13.1,8.3,6,6,Fonterra Kauri,-35.8321,174.0449
+Baylys Coast Road,,Dargaville,3,Northland,main road,sealed,7.6,0,6,6,Fonterra Maungaturoto,-35.9458,173.8347
+Wilson Road,,Tītoki,8,Northland,back road,gravel,7.2,7.2,6,6,Fonterra Kauri,-35.7,173.9777
+Vinegar Hill Road,,Glenbervie,4,Northland,local main road,sealed,5.2,0,6,6,Fonterra Kauri,-35.6523,174.3061
+West Coast Road,,Te Kōpuru,3,Northland,main road,sealed,4.1,0,6,6,Fonterra Maungaturoto,-36.0353,173.885
+Harris Road,,Glenbervie,1,Northland,local main road,sealed,4,0,6,6,Fonterra Kauri,-35.676,174.3523
+Ngunguru Road,,Glenbervie,1,Northland,main road,sealed,1.9,0,6,6,Fonterra Kauri,-35.6835,174.3351
+Charity Hill Road,,Te Kōpuru,2,Northland,back road,gravel,1.7,1.6,6,6,Fonterra Maungaturoto,-36.0241,173.8951
+Saleyards Road,,Hikurangi,5,Northland,local main road,sealed,0.7,0,6,6,Fonterra Kauri,-35.6403,174.2973
+Kiripaka Road,,Glenbervie,1,Northland,main road,sealed,0.5,0,6,6,Fonterra Kauri,-35.6839,174.3335
+Corks Road,,Glenbervie,2,Northland,main road,sealed,0.5,0,6,6,Fonterra Kauri,-35.6817,174.3256
+Lutrell Road,,Te Kōpuru,2,Northland,back road,part gravel,0.5,0.3,6,6,Fonterra Maungaturoto,-36.0285,173.8916
+Whangarei Heads Road,,Parua Bay,0,Northland,main road,sealed,14,0,5,5,Fonterra Kauri,-35.769,174.4851
+Broadwood Road,,Broadwood,4,Northland,local main road,sealed,12.7,0,5,5,Fonterra Kauri,-35.2644,173.4382
+Redhill Road,,Te Kōpuru,3,Northland,main road,part gravel,11.9,8,5,5,Fonterra Maungaturoto,-36.0065,173.8876
+Riponui Road,,Hikurangi,9,Northland,local main road,part gravel,10.3,6.8,5,5,Fonterra Kauri,-35.5725,174.1881
+Puhipuhi Road,,Hikurangi,7,Northland,back road,gravel,9.1,9,5,5,Fonterra Kauri,-35.5349,174.2666
+Otakairangi Road,,Hikurangi,8,Northland,back road,gravel,8.6,8.5,5,5,Fonterra Kauri,-35.6156,174.1972
+Mount Wesley Coast Road,,Dargaville,3,Northland,main road,part gravel,8.6,3.9,5,5,Fonterra Maungaturoto,-35.9644,173.8629
+Mt Tiger Road,,Whangārei,7,Northland,local main road,sealed,8,0,5,5,Fonterra Kauri,-35.7277,174.4007
+Springfield Road,,Maungakaramea,11,Northland,back road,sealed,6.5,0,5,5,Fonterra Kauri,-35.8375,174.3219
+Owhiwa Road,,Parua Bay,7,Northland,local main road,sealed,6.4,0,5,5,Fonterra Kauri,-35.7351,174.4185
+Tinopai Road,,Pahi,6,Northland,local main road,sealed,6,0,5,5,Fonterra Maungaturoto,-36.154,174.1655
+Oparakau Road,,Pahi,9,Northland,street,gravel,5.8,5.8,5,5,Fonterra Maungaturoto,-36.127,174.1397
+Takahue Road,,Kaitāia,9,Northland,back road,sealed,5.6,0,5,5,Fonterra Kauri,-35.1586,173.3501
+Birch Road,,Paparoa,10,Northland,back road,gravel,5.2,5.2,5,5,Fonterra Maungaturoto,-36.0389,174.1481
+Whatitiri Road,,Tītoki,4,Northland,back road,sealed,4.7,0,5,5,Fonterra Kauri,-35.7311,174.098
+Swamp Road,,Hikurangi,6,Northland,back road,gravel,2.9,2.9,5,5,Fonterra Kauri,-35.6028,174.2205
+Port Marsden Highway,SH 15,Ruakākā,2,Northland,state highway,sealed,2.6,0,5,5,Fonterra Maungaturoto,-35.8819,174.4361
+Matakohe East Road,,Pahi,5,Northland,local main road,sealed,2.3,0,5,5,Fonterra Maungaturoto,-36.1305,174.1808
+Whareora Road,,Glenbervie,4,Northland,local main road,sealed,1.7,0,5,5,Fonterra Kauri,-35.6944,174.3846
+The Braigh,,Waipū,2,Northland,local main road,sealed,1,0,5,5,Fonterra Maungaturoto,-35.9851,174.4307
+The Centre,,Waipū,0,Northland,main road,sealed,0.7,0,5,5,Fonterra Maungaturoto,-35.9838,174.443
+Old Racecourse Road,,Paparoa,6,Northland,local main road,sealed,0.7,0,5,5,Fonterra Maungaturoto,-36.124,174.1796
+Ruakākā Roundabout,SH 1;SH 15,Ruakākā,3,Northland,state highway,sealed,0.1,0,5,5,Fonterra Maungaturoto,-35.8913,174.4331
+Opanake Road,,Dargaville,5,Northland,back road,gravel,11.3,11.2,4,4,Fonterra Maungaturoto,-35.9112,173.8347
+Tangowahine Valley Road,,Dargaville,11,Northland,main road,sealed,10.5,0,4,4,Fonterra Kauri,-35.8601,173.9368
+Trounson Park Road,,Baylys Beach,22,Northland,local main road,part gravel,9.9,2.9,4,4,Fonterra Maungaturoto,-35.7604,173.6787
+Paparoa Road,,Maungakaramea,5,Northland,local main road,sealed,9.3,0,4,4,Fonterra Kauri,-35.8723,174.2524
+Pakaru Road,,Kawakawa,3,Northland,back road,gravel,8.7,8.7,4,4,Fonterra Kauri,-35.3684,174.1004
+Puketotara Road,,Waipapa,4,Northland,local main road,part gravel,8.3,3.1,4,4,Fonterra Kauri,-35.2362,173.8994
+Rakauwahia Road,,Kaikohe,7,Northland,back road,gravel,8.1,8.1,4,4,Fonterra Kauri,-35.4405,173.7302
+Kaitaia - Awaroa Road,,Kaitāia,2,Northland,main road,sealed,7.4,0,4,4,Fonterra Kauri,-35.1304,173.2495
+Tangihua Road,,Maungakaramea,1,Northland,local main road,part gravel,7.2,2,4,4,Fonterra Kauri,-35.849,174.192
+Tokiri Road,,Tītoki,1,Northland,back road,part gravel,6.4,0.9,4,4,Fonterra Kauri,-35.7396,174.0538
+Pekerau Road,,Taipa,8,Northland,back road,gravel,5.9,5.9,4,4,Fonterra Kauri,-34.9913,173.3685
+Wiroa Road,,Kerikeri,5,Northland,main road,sealed,5.7,0,4,4,Fonterra Kauri,-35.2661,173.9121
+Signal Road,,Ōkaihau,6,Northland,street,part gravel,5.6,4.5,4,4,Fonterra Kauri,-35.2807,173.8216
+Mountain Road,,Maungaturoto,2,Northland,back road,gravel,5.3,5.3,4,4,Fonterra Maungaturoto,-36.1087,174.3769
+Marohemo Road,,Maungaturoto,6,Northland,back road,gravel,5,4.9,4,4,Fonterra Maungaturoto,-36.1459,174.3062
+Rushbrook Road,,Hikurangi,6,Northland,local main road,sealed,4.5,0,4,4,Fonterra Kauri,-35.6236,174.2306
+Towai Road,,Kawakawa,14,Northland,back road,part gravel,4.2,2.6,4,4,Fonterra Kauri,-35.4938,174.1334
+Cole Road,,Te Kōpuru,6,Northland,back road,gravel,4.1,4.1,4,4,Fonterra Maungaturoto,-36.0823,173.9417
+One Tree Point Road,,Ruakākā,2,Northland,local main road,sealed,4.1,0,4,4,Fonterra Maungaturoto,-35.8687,174.4398
+Whakapirau Road,,Maungaturoto,3,Northland,street,sealed,4,0,4,4,Fonterra Maungaturoto,-36.1248,174.3293
+Wallace Road,,Ruawai,5,Northland,back road,gravel,3.6,3.6,4,4,Fonterra Maungaturoto,-36.1055,174.0619
+Shoemaker Road,,Waipū,2,Northland,main road,sealed,3.5,0,4,4,Fonterra Maungaturoto,-35.9732,174.4304
+Harrison Road,,Maungakaramea,14,Northland,back road,gravel,2.6,2.6,4,4,Fonterra Maungaturoto,-35.958,174.2738
+Doctors Hill Road,,Maungaturoto,3,Northland,back road,part gravel,2.5,2,4,4,Fonterra Maungaturoto,-36.0905,174.3671
+Paihia Road,SH 11,Kawakawa,3,Northland,state highway,sealed,2.1,0,4,4,Fonterra Kauri,-35.3657,174.09
+Hall Road,,Pahi,6,Northland,back road,gravel,2,2,4,4,Fonterra Maungaturoto,-36.1793,174.173
+Redan Road,,Kaitāia,1,Northland,main road,sealed,1.1,0,4,4,Fonterra Kauri,-35.1189,173.2629
+Pukepoto Road,,Kaitāia,2,Northland,main road,sealed,1,0,4,4,Fonterra Kauri,-35.1269,173.2531
+Rocky Creek Road,,Pahi,4,Northland,back road,gravel,0.8,0.8,4,4,Fonterra Maungaturoto,-36.1775,174.1889
+Parore West Road,,Dargaville,4,Northland,local main road,sealed,0.7,0,4,4,Fonterra Maungaturoto,-35.9106,173.8407
+North Road,SH 11,Kawakawa,1,Northland,state highway,sealed,0.6,0,4,4,Fonterra Kauri,-35.3772,174.0748
+Waikare Road,,Kawakawa,3,Northland,local main road,sealed,0.6,0,4,4,Fonterra Kauri,-35.3647,174.0908
+Neumann Street,SH 11,Kawakawa,0,Northland,state highway,sealed,0.5,0,4,4,Fonterra Kauri,-35.3793,174.0715
+South Road,,Kaitāia,0,Northland,main road,sealed,0.2,0,4,4,Fonterra Kauri,-35.1172,173.2674
+Kohukohu Road,,Broadwood,9,Northland,main road,sealed,17.4,0,3,3,Fonterra Kauri,-35.2786,173.484
+Hoanga Road,,Dargaville,3,Northland,back road,part gravel,11.6,10,3,3,Fonterra Maungaturoto,-35.9371,173.9012
+Oruawharo Road,,Port Albert,6,Northland,local main road,part gravel,11,4.5,3,3,Fonterra Maungaturoto,-36.2238,174.4539
+Awaroa Road,,Broadwood,2,Northland,local main road,sealed,10.1,0,3,3,Fonterra Kauri,-35.2645,173.3689
+Backriver Road,,Mangōnui,2,Northland,back road,gravel,8.4,8.2,3,3,Fonterra Kauri,-35.0144,173.538
+Jubilee Road,,Matapouri,10,Northland,back road,gravel,6.8,6.8,3,3,Fonterra Kauri,-35.5548,174.3892
+Te Kowhai Road,,Ruawai,3,Northland,local main road,part gravel,6.7,2.7,3,3,Fonterra Maungaturoto,-36.1412,174.0605
+Cove Road,,Waipū,1,Northland,main road,sealed,6.4,0,3,3,Fonterra Maungaturoto,-35.9868,174.4552
+Settlement Road,,Kaiwaka,6,Northland,back road,part gravel,6.1,4.2,3,3,Fonterra Maungaturoto,-36.1483,174.5038
+Crows Nest Road,,Hikurangi,12,Northland,back road,gravel,6,6,3,3,Fonterra Kauri,-35.5205,174.1959
+Tangowahine Settlement East Road,,Dargaville,10,Northland,back road,gravel,5.7,5.7,3,3,Fonterra Kauri,-35.8715,173.9314
+Ormandy Road,,Maungakaramea,4,Northland,back road,gravel,5.4,5.4,3,3,Fonterra Kauri,-35.826,174.2355
+Omahuta Road,,Kohukohu,14,Northland,back road,gravel,5.3,5.3,3,3,Fonterra Kauri,-35.2391,173.5552
+Puketitoi Road,,Tītoki,11,Northland,back road,gravel,5,5,3,3,Fonterra Kauri,-35.6594,174.1305
+Finlayson Brook Road,,Waipū,4,Northland,back road,gravel,4.7,4.7,3,3,Fonterra Maungaturoto,-36.0016,174.4126
+Akerama Road,,Hikurangi,15,Northland,back road,gravel,4.6,4.6,3,3,Fonterra Kauri,-35.498,174.1712
+Waiotu Block Road,,Hikurangi,9,Northland,back road,gravel,4,3.9,3,3,Fonterra Kauri,-35.5275,174.2288
+Kokopu Block Road,,Maungatapere,6,Northland,local main road,sealed,3.9,0,3,3,Fonterra Kauri,-35.7106,174.1749
+Kumi Road,,Awanui,2,Northland,back road,gravel,3.9,3.9,3,3,Fonterra Kauri,-35.033,173.2688
+Waitapu Road,,Baylys Beach,25,Northland,back road,gravel,3.9,3.9,3,3,Fonterra Maungaturoto,-35.7547,173.6062
+Koremoa Road,,Ruawai,7,Northland,back road,gravel,3.9,3.9,3,3,Fonterra Maungaturoto,-36.1093,173.9499
+Hoyle Road,,Te Kōpuru,6,Northland,back road,gravel,3.7,3.7,3,3,Fonterra Maungaturoto,-35.9901,173.9609
+Rusk Road,,Hikurangi,14,Northland,back road,gravel,3.5,3.5,3,3,Fonterra Kauri,-35.5143,174.1743
+Simpson Road,,Ruawai,1,Northland,back road,gravel,3.3,3.3,3,3,Fonterra Maungaturoto,-36.1287,174.036
+Matawaia Maromaku Road,,Kawakawa,12,Northland,main road,gravel,3.2,3.2,3,3,Fonterra Kauri,-35.4816,174.0954
+Pataua South Road,,Parua Bay,1,Northland,local main road,sealed,3.1,0,3,3,Fonterra Kauri,-35.7632,174.4949
+Gill Road,,Awanui,1,Northland,local main road,part gravel,3.1,1,3,3,Fonterra Kauri,-35.05,173.2526
+Ford Road,,Paparoa,5,Northland,back road,gravel,3.1,3,3,3,Fonterra Maungaturoto,-36.1159,174.282
+Bee Bush Road,,Te Kōpuru,6,Northland,back road,gravel,2.8,2.8,3,3,Fonterra Maungaturoto,-35.9819,173.9579
+Tokatoka Road,,Te Kōpuru,8,Northland,back road,gravel,2.5,2.5,3,3,Fonterra Maungaturoto,-36.0396,174.0055
+Smith Canal Road,,Ruawai,6,Northland,back road,gravel,2.1,2.1,3,3,Fonterra Maungaturoto,-36.1233,174.0954
+Neville Road,,Maungakaramea,13,Northland,back road,gravel,1.8,1.8,3,3,Fonterra Maungaturoto,-35.9498,174.2602
+Aranga Coast Road,,Baylys Beach,24,Northland,back road,gravel,1.6,1.6,3,3,Fonterra Maungaturoto,-35.7528,173.624
+Yovich Road,,Ruakākā,5,Northland,back road,gravel,1.5,1.5,3,3,Fonterra Maungaturoto,-35.8693,174.4011
+State Highway 10,SH 10,Awanui,0,Northland,state highway,sealed,0.9,0,3,3,Fonterra Kauri,-35.0464,173.2566
+Waimatenui Road,,Kaikohe,24,Northland,back road,gravel,15.8,15.8,2,2,Fonterra Kauri,-35.6187,173.7331
+Omana Road,,Maungakaramea,8,Northland,back road,part gravel,15.6,12.2,2,2,Fonterra Kauri,-35.9027,174.1584
+Pawarenga Road,,Broadwood,8,Northland,back road,part gravel,11,3.4,2,2,Fonterra Kauri,-35.3146,173.3367
+Kaikohe Road,,Kaikohe,27,Northland,local main road,gravel,10.1,10.1,2,2,Fonterra Kauri,-35.6299,173.6798
+Mine Road,,Hikurangi,11,Northland,back road,gravel,8.1,8.1,2,2,Fonterra Kauri,-35.5002,174.2578
+Matapouri Road,,Matapouri,10,Northland,main road,sealed,7.8,0,2,2,Fonterra Kauri,-35.5653,174.3926
+Sandhills Road,,Awanui,4,Northland,back road,gravel,7.8,7.8,2,2,Fonterra Kauri,-35.0603,173.2156
+Paradise Road,,Tītoki,13,Northland,back road,gravel,7.5,7.5,2,2,Fonterra Kauri,-35.8496,174.0175
+Whangae Road,,Kawakawa,2,Northland,back road,gravel,7.3,7.3,2,2,Fonterra Kauri,-35.3637,174.0561
+Kaimaumau Road,,Kaimaumau,7,Northland,back road,sealed,7.2,0,2,2,Fonterra Kauri,-34.9404,173.1967
+Mangatu Road,,Ōmāpere,29,Northland,local main road,gravel,7,6.9,2,2,Fonterra Maungaturoto,-35.7019,173.6369
+Mangakaretu Road,,Waipapa,5,Northland,back road,part gravel,6.9,5.7,2,2,Fonterra Kauri,-35.2284,173.8761
+Lusk Road,,Ruawai,14,Northland,back road,gravel,6.2,6.2,2,2,Fonterra Maungaturoto,-36.0207,174.0941
+Notorious West Road,,Te Kōpuru,4,Northland,back road,gravel,6.2,6.1,2,2,Fonterra Maungaturoto,-35.9956,173.886
+Central Road,,Paparoa,14,Northland,back road,gravel,5.9,5.9,2,2,Fonterra Maungaturoto,-35.9742,174.2664
+Te Rore Road,,Broadwood,11,Northland,back road,gravel,5.7,5.7,2,2,Fonterra Kauri,-35.1577,173.3948
+Knight Road,,Maungatapere,10,Northland,back road,gravel,5.6,5.6,2,2,Fonterra Kauri,-35.6685,174.1639
+Te Maire Road,,Ruawai,10,Northland,back road,gravel,5.6,5.6,2,2,Fonterra Maungaturoto,-36.1192,173.9169
+Otaika Valley Road,SH 15,Whangārei,7,Northland,state highway,sealed,5.4,0,2,2,Fonterra Kauri,-35.7787,174.2821
+Mataraua Road,,Kaikohe,4,Northland,local main road,sealed,4.9,0,2,2,Fonterra Kauri,-35.4436,173.7844
+Inkster Road,,Kawakawa,16,Northland,street,gravel,4.9,4.9,2,2,Fonterra Kauri,-35.5178,174.1
+Porter Road,,Paparoa,3,Northland,back road,gravel,4.9,4.9,2,2,Fonterra Maungaturoto,-36.0729,174.2245
+McCardle Road,,Tītoki,2,Northland,back road,gravel,4.8,4.8,2,2,Fonterra Kauri,-35.7214,174.0698
+Mangapai Caves Road,,Maungakaramea,7,Northland,back road,gravel,4.8,4.8,2,2,Fonterra Kauri,-35.846,174.2809
+Tapuhi Road,,Hikurangi,12,Northland,back road,gravel,4.8,4.8,2,2,Fonterra Kauri,-35.5098,174.2019
+Ninihi Road,,Kaikohe,11,Northland,back road,gravel,4.6,4.6,2,2,Fonterra Kauri,-35.4761,173.7061
+Tauraroa Road,,Maungakaramea,1,Northland,back road,sealed,4.5,0,2,2,Fonterra Kauri,-35.8562,174.2086
+Opouteke Road,,Tītoki,17,Northland,main road,part gravel,4.4,0.3,2,2,Fonterra Kauri,-35.6926,173.8758
+Crane Road,,Hikurangi,5,Northland,back road,sealed,4.3,0,2,2,Fonterra Kauri,-35.6451,174.2702
+Kara Road,,Maungatapere,5,Northland,local main road,sealed,4.2,0,2,2,Fonterra Kauri,-35.7129,174.2084
+Helmsdale Road,,Waipū,4,Northland,back road,sealed,4.2,0,2,2,Fonterra Maungaturoto,-35.9582,174.4143
+Hokianga Harbour Drive,SH 12,Opononi,1,Northland,state highway,sealed,4.1,0,2,2,Fonterra Kauri,-35.5178,173.3883
+Ruapekapeka Road,,Kawakawa,13,Northland,back road,gravel,3.8,3.8,2,2,Fonterra Kauri,-35.4836,174.1319
+Opuna Road,,Pahi,18,Northland,back road,gravel,3.7,3.7,2,2,Fonterra Maungaturoto,-36.2827,174.1062
+Wright Road,,Tītoki,9,Northland,back road,sealed,3.6,0,2,2,Fonterra Kauri,-35.6508,174.0429
+Otaua Road,,Kaikohe,13,Northland,back road,gravel,3.6,3.6,2,2,Fonterra Kauri,-35.4719,173.6867
+Wairere Road,,Maungaturoto,5,Northland,back road,gravel,3.4,3.4,2,2,Fonterra Maungaturoto,-36.0799,174.3071
+Waikaramu Road,,Ōhaeawai,3,Northland,back road,gravel,3.3,3.2,2,2,Fonterra Kauri,-35.3305,173.9045
+Parapara Road,,Taipa,3,Northland,back road,gravel,3.3,3.3,2,2,Fonterra Kauri,-35.002,173.4309
+Showground Road,,Ōhaeawai,3,Northland,back road,sealed,3.2,0,2,2,Fonterra Kauri,-35.3304,173.8725
+Stead Road,,Paparoa,13,Northland,back road,gravel,3.2,3.2,2,2,Fonterra Maungaturoto,-35.9785,174.2391
+Neems Road,,Pahi,5,Northland,back road,gravel,3.2,3.2,2,2,Fonterra Maungaturoto,-36.1854,174.1901
+Valley Road,,Kaiwaka,6,Northland,back road,gravel,3,3,2,2,Fonterra Maungaturoto,-36.1561,174.5132
+Diggers Valley Road,,Kaitāia,9,Northland,back road,gravel,2.9,2.9,2,2,Fonterra Kauri,-35.1732,173.3301
+Ruaroa Road,,Kaitāia,9,Northland,back road,gravel,2.9,2.9,2,2,Fonterra Kauri,-35.1653,173.3475
+Tain Road,,Maungaturoto,3,Northland,back road,gravel,2.9,2.9,2,2,Fonterra Maungaturoto,-36.1162,174.3881
+Waimatenui East Road,,Kaikohe,24,Northland,back road,gravel,2.9,2.9,2,2,Fonterra Kauri,-35.6192,173.7236
+Oruru Road,,Coopers Beach,6,Northland,local main road,sealed,2.8,0,2,2,Fonterra Kauri,-35.0522,173.4994
+Lake Road,,Ōkaihau,1,Northland,back road,part gravel,2.8,1.7,2,2,Fonterra Kauri,-35.3256,173.775
+Kaihu Wood Road,,Baylys Beach,20,Northland,back road,part gravel,2.8,2.4,2,2,Fonterra Maungaturoto,-35.7697,173.697
+Russek Road,,Maungakaramea,6,Northland,back road,gravel,2.8,2.8,2,2,Fonterra Kauri,-35.8902,174.2308
+Waikiekie North Road,,Maungakaramea,9,Northland,back road,gravel,2.7,2.7,2,2,Fonterra Kauri,-35.907,174.2614
+Mason Road,,Paparoa,14,Northland,back road,gravel,2.6,2.6,2,2,Fonterra Maungaturoto,-35.9776,174.2504
+Drinnon Road,,Tītoki,8,Northland,back road,gravel,2.6,2.6,2,2,Fonterra Kauri,-35.6956,173.9785
+West Coast Road,,Rawene,2,Northland,back road,sealed,2.5,0,2,2,Fonterra Kauri,-35.3822,173.5182
+Causer Road,,Maungaturoto,5,Northland,back road,gravel,2.5,2.5,2,2,Fonterra Maungaturoto,-36.0787,174.3199
+Matarau Road,,Hikurangi,8,Northland,local main road,sealed,2.4,0,2,2,Fonterra Kauri,-35.6392,174.2084
+Unahi Road,,Awanui,2,Northland,back road,part gravel,2.3,0.3,2,2,Fonterra Kauri,-35.0264,173.255
+Rosyth Road,,Waipū,2,Northland,back road,sealed,2.3,0,2,2,Fonterra Maungaturoto,-35.9625,174.4451
+South Road,,Waipū,1,Northland,back road,sealed,2.2,0,2,2,Fonterra Maungaturoto,-35.997,174.4505
+Draffin Road,,Tītoki,6,Northland,back road,sealed,2.2,0,2,2,Fonterra Kauri,-35.7343,174.1254
+Armstrong Road,,Ruawai,6,Northland,back road,gravel,2.2,2.2,2,2,Fonterra Maungaturoto,-36.1318,174.0863
+Hawkins Road,,Rawene,3,Northland,back road,gravel,2.2,2.2,2,2,Fonterra Kauri,-35.3708,173.5072
+Mudgway Road,,Kohukohu,9,Northland,back road,gravel,2.1,2.1,2,2,Fonterra Kauri,-35.2931,173.6008
+Salmon Road,,Ruakākā,10,Northland,back road,sealed,2,0,2,2,Fonterra Kauri,-35.8661,174.3445
+Marlow Road,,Kawakawa,14,Northland,back road,gravel,2,2,2,2,Fonterra Kauri,-35.5006,174.1102
+Brown Road,,Kaiwaka,6,Northland,back road,gravel,2,2,2,2,Fonterra Maungaturoto,-36.1339,174.498
+Smith Road,,Pakaraka,2,Northland,back road,gravel,1.8,1.8,2,2,Fonterra Kauri,-35.3723,173.9682
+Picadilly Road,,Ngāwhā Springs,8,Northland,back road,gravel,1.8,1.8,2,2,Fonterra Kauri,-35.4789,173.8281
+Turkey Flat Road,,Te Kōpuru,1,Northland,local main road,gravel,1.6,1.5,2,2,Fonterra Maungaturoto,-36.038,173.9204
+West Road,,Te Kōpuru,3,Northland,back road,gravel,1.6,1.6,2,2,Fonterra Maungaturoto,-36.0488,173.9281
+Imms Road,,Ōkaihau,3,Northland,back road,gravel,1.5,1.5,2,2,Fonterra Kauri,-35.3419,173.7597
+Domain Road,,Ruawai,3,Northland,back road,gravel,1.5,1.5,2,2,Fonterra Maungaturoto,-36.1431,174.0615
+Mountfield Road,,Ruakākā Beach,3,Northland,back road,sealed,1.5,0,2,2,Fonterra Maungaturoto,-35.9358,174.4501
+Taipuha Settlement Road,,Paparoa,13,Northland,back road,gravel,1.4,1.4,2,2,Fonterra Maungaturoto,-35.9986,174.2994
+Forsythe Road,,Hikurangi,7,Northland,back road,gravel,1.4,1.4,2,2,Fonterra Kauri,-35.5711,174.2175
+Cullen Road,,Waipū Cove,1,Northland,back road,sealed,1.4,0,2,2,Fonterra Maungaturoto,-36.0248,174.4931
+Jacksons Road,,Kohukohu,16,Northland,back road,gravel,1.2,1.2,2,2,Fonterra Kauri,-35.225,173.5864
+Three Mile Bush Road,,Maungatapere,9,Northland,local main road,sealed,1.1,0,2,2,Fonterra Kauri,-35.6754,174.2163
+Barnes Road,,Kawakawa,15,Northland,back road,gravel,0.9,0.8,2,2,Fonterra Kauri,-35.4969,174.1598
+Tokatoka Road,,Te Kōpuru,16,Northland,back road,gravel,0.8,0.8,2,2,Fonterra Maungaturoto,-35.9923,174.0832
+McEwan Road,,Ruakākā,3,Northland,back road,sealed,0.7,0,2,2,Fonterra Maungaturoto,-35.8512,174.448
+Apotu Road,,Hikurangi,5,Northland,street,sealed,0.6,0,2,2,Fonterra Kauri,-35.6467,174.295
+Cotton Road,,Ruakākā,7,Northland,back road,gravel,0.6,0.6,2,2,Fonterra Kauri,-35.8528,174.3821
+Loop Road,SH 15,Whangārei,6,Northland,state highway,sealed,0.6,0,2,2,Fonterra Kauri,-35.7812,174.3033
+Perry Road,,Kohukohu,9,Northland,back road,gravel,0.5,0.5,2,2,Fonterra Kauri,-35.2953,173.6029
+Brewer Road,,Tītoki,4,Northland,back road,sealed,0.5,0,2,2,Fonterra Kauri,-35.7532,174.1009
+Boleno Road,,Kawakawa,14,Northland,back road,gravel,0.3,0.3,2,2,Fonterra Kauri,-35.4989,174.1296
+Old Bay Road,,Ōhaeawai,2,Northland,local main road,sealed,0.1,0,2,2,Fonterra Kauri,-35.3435,173.9052
+Settlers Way,,Ōkaihau,0,Northland,local main road,sealed,0,0,2,2,Fonterra Kauri,-35.3205,173.7706
+Kirikopuni Valley Road,,Tītoki,10,Northland,back road,gravel,8.5,8.5,1,1,Fonterra Kauri,-35.7964,173.9806
+Kaitaia - Awaroa Road,,Broadwood,10,Northland,local main road,sealed,8.1,0,1,1,Fonterra Kauri,-35.2723,173.2833
+Waiotemarama Gorge Road,,Opononi,3,Northland,back road,gravel,8.1,8,1,1,Fonterra Kauri,-35.5233,173.4253
+McIntyre Road,,Moerewa,5,Northland,back road,gravel,6.6,6.6,1,1,Fonterra Kauri,-35.3472,174.0287
+Glenmohr Road,,Waipū,6,Northland,back road,part gravel,6.5,1.1,1,1,Fonterra Maungaturoto,-36.0376,174.4329
+Rangiahua Road,,Kohukohu,10,Northland,local main road,sealed,6.4,0,1,1,Fonterra Kauri,-35.3225,173.6385
+Otuhi Road,,Maungakaramea,6,Northland,back road,gravel,6.3,6.3,1,1,Fonterra Kauri,-35.8075,174.1484
+Mititai Road,,Te Kōpuru,16,Northland,local main road,gravel,5.7,5.7,1,1,Fonterra Maungaturoto,-35.9858,174.0856
+Pokapu Road,,Moerewa,7,Northland,back road,sealed,5.6,0,1,1,Fonterra Kauri,-35.439,173.9713
+Remuera Settlement Road,,Ōhaeawai,3,Northland,local main road,gravel,4.9,4.9,1,1,Fonterra Kauri,-35.3647,173.8554
+Mahuta Road,,Baylys Beach,7,Northland,main road,gravel,4.6,4.4,1,1,Fonterra Maungaturoto,-35.9928,173.7959
+Orakau Road,,Ngāwhā Springs,6,Northland,back road,gravel,4.6,4.6,1,1,Fonterra Kauri,-35.4666,173.853
+Baylys Basin Road,,Baylys Beach,2,Northland,back road,gravel,4.5,4.5,1,1,Fonterra Maungaturoto,-35.9309,173.7536
+Mangatoetoe Road,,Kaitāia,14,Northland,back road,gravel,4.4,4.4,1,1,Fonterra Kauri,-35.128,173.4159
+Horeke Road,,Kohukohu,7,Northland,local main road,sealed,4.4,0,1,1,Fonterra Kauri,-35.3417,173.6151
+Oromahoe Road,,Pakaraka,5,Northland,back road,gravel,4.4,4.4,1,1,Fonterra Kauri,-35.3145,173.9784
+Stanners Road,,Waipapa,5,Northland,back road,part gravel,4.3,2.3,1,1,Fonterra Kauri,-35.1585,173.9165
+Brass Road,,Ahipara,4,Northland,back road,gravel,4.1,4.1,1,1,Fonterra Kauri,-35.17,173.1919
+Lodore Road,,Waipapa,8,Northland,back road,gravel,4,4,1,1,Fonterra Kauri,-35.2616,173.8623
+Scarrott Road,,Te Kōpuru,9,Northland,back road,gravel,3.9,3.9,1,1,Fonterra Maungaturoto,-36.1049,173.9338
+Ngataki Road,,Pukenui,11,Northland,back road,gravel,3.9,3.9,1,1,Fonterra Kauri,-34.741,173.0408
+Te Ahu Ahu Road,,Pakaraka,5,Northland,main road,sealed,3.8,0,1,1,Fonterra Kauri,-35.3143,173.9334
+King Road,,Mangawhai Heads,4,Northland,back road,sealed,3.8,0,1,1,Fonterra Maungaturoto,-36.0863,174.5473
+Ngawhitu Road,,Pakaraka,5,Northland,back road,gravel,3.8,3.8,1,1,Fonterra Kauri,-35.4011,173.931
+Maropiu Settlement Road,,Baylys Beach,14,Northland,back road,gravel,3.8,3.8,1,1,Fonterra Maungaturoto,-35.8195,173.7619
+Millbrook Road,,Waipū,2,Northland,back road,part gravel,3.8,1.1,1,1,Fonterra Maungaturoto,-35.9818,174.426
+Bradleys Landing East Road,,Te Kōpuru,5,Northland,back road,gravel,3.7,3.7,1,1,Fonterra Maungaturoto,-35.9853,173.931
+Shirley Road,,Ruawai,10,Northland,back road,gravel,3.7,3.7,1,1,Fonterra Maungaturoto,-36.0498,174.0554
+Cove Road,,Mangawhai Heads,3,Northland,local main road,sealed,3.5,0,1,1,Fonterra Maungaturoto,-36.0999,174.5575
+Webb Road,,Ōakura,7,Northland,back road,part gravel,3.4,1.7,1,1,Fonterra Kauri,-35.4466,174.3708
+Wakelin Road,,Kerikeri,6,Northland,back road,gravel,3.4,3.4,1,1,Fonterra Kauri,-35.2797,173.9646
+Mill Road,,Kawakawa,1,Northland,street,gravel,3.3,3,1,1,Fonterra Kauri,-35.385,174.0588
+Paiaka Road,,Hikurangi,12,Northland,back road,gravel,3.2,2.9,1,1,Fonterra Kauri,-35.5452,174.1677
+Hariru Road,,Ōhaeawai,4,Northland,back road,gravel,3,3,1,1,Fonterra Kauri,-35.3476,173.8398
+Tangowahine Settlement West Road,,Dargaville,8,Northland,back road,gravel,3,3,1,1,Fonterra Kauri,-35.8876,173.9292
+Station Road,,Dargaville,1,Northland,street,part gravel,2.7,0.9,1,1,Fonterra Maungaturoto,-35.9393,173.8568
+Martin Road,,Kāeo,6,Northland,back road,gravel,2.7,2.7,1,1,Fonterra Kauri,-35.0666,173.8354
+Waimata Road,,Dargaville,13,Northland,back road,gravel,2.7,2.7,1,1,Fonterra Maungaturoto,-35.8313,173.8254
+Walker Road,,Maungakaramea,12,Northland,back road,gravel,2.7,2.7,1,1,Fonterra Maungaturoto,-35.9386,174.26
+Durham Road,,Waipū,6,Northland,back road,gravel,2.7,2.7,1,1,Fonterra Maungaturoto,-36.035,174.4124
+Sloane Road,,Ruakākā,8,Northland,back road,gravel,2.7,2.7,1,1,Fonterra Kauri,-35.8761,174.3679
+Lamb Road,,Pukenui,0,Northland,back road,part gravel,2.7,2.1,1,1,Fonterra Kauri,-34.818,173.1158
+Lindquist Road,,Paparoa,7,Northland,back road,gravel,2.6,2.6,1,1,Fonterra Maungaturoto,-36.0553,174.1855
+Ocean Beach Road,,Whangārei Heads,5,Northland,local main road,sealed,2.5,0,1,1,Fonterra Kauri,-35.844,174.5457
+Rehutai Road,,Baylys Beach,2,Northland,back road,gravel,2.5,2.5,1,1,Fonterra Maungaturoto,-35.9577,173.7687
+Girls High School Road,,Maungakaramea,13,Northland,back road,gravel,2.5,2.5,1,1,Fonterra Kauri,-35.9156,174.0943
+McLennan Road,,Hikurangi,6,Northland,back road,sealed,2.4,0,1,1,Fonterra Kauri,-35.5496,174.2665
+Oneroa Road,,Pahi,17,Northland,back road,gravel,2.4,2.4,1,1,Fonterra Maungaturoto,-36.2752,174.1095
+Wharekohe Road,,Tītoki,6,Northland,back road,gravel,2.3,2.3,1,1,Fonterra Kauri,-35.7413,174.1193
+Blong Road,,Ruawai,8,Northland,back road,gravel,2.3,2.3,1,1,Fonterra Maungaturoto,-36.0717,173.9886
+Garbolino Road,,Mangawhai,3,Northland,back road,sealed,2.3,0,1,1,Fonterra Maungaturoto,-36.1228,174.5419
+Flyger Road,,Ruakākā,5,Northland,back road,gravel,2.3,2.3,1,1,Fonterra Maungaturoto,-35.868,174.4057
+Kaiatea Road,,Matapouri,5,Northland,local main road,sealed,2.3,0,1,1,Fonterra Kauri,-35.5892,174.4597
+Happy Valley Road,,Kohukohu,7,Northland,back road,gravel,2.2,2.2,1,1,Fonterra Kauri,-35.3108,173.5939
+McConnell Road,,Waipū,14,Northland,back road,gravel,2.2,2.2,1,1,Fonterra Maungaturoto,-35.9437,174.3013
+Rangihamama Road,,Kaikohe,1,Northland,back road,sealed,2.1,0,1,1,Fonterra Kauri,-35.4183,173.7924
+Babylon Coast Road,,Baylys Beach,6,Northland,back road,part gravel,2.1,1.8,1,1,Fonterra Maungaturoto,-35.9079,173.7937
+Oetzman Road,,Kawakawa,15,Northland,back road,gravel,2.1,2.1,1,1,Fonterra Kauri,-35.5052,174.1303
+Renwick Road,,Kaikohe,15,Northland,back road,gravel,2.1,2.1,1,1,Fonterra Kauri,-35.5158,173.6983
+Tavinor Road,,Maungatapere,6,Northland,back road,sealed,2.1,0,1,1,Fonterra Kauri,-35.7851,174.2595
+Te Tio Road,,Kohukohu,7,Northland,back road,gravel,2,2,1,1,Fonterra Kauri,-35.2976,173.5637
+Bell Road,,Kaitāia,3,Northland,back road,gravel,2,2,1,1,Fonterra Kauri,-35.0924,173.2451
+Lowe Road,,Hikurangi,8,Northland,back road,gravel,2,2,1,1,Fonterra Kauri,-35.5743,174.3664
+Pahi Road,,Paparoa,2,Northland,street,sealed,2,0,1,1,Fonterra Maungaturoto,-36.1205,174.2324
+Hewlett Road,,Ruakākā,9,Northland,back road,gravel,2,2,1,1,Fonterra Kauri,-35.8454,174.3644
+Karuhiruhi Road,,Rawene,6,Northland,back road,gravel,2,2,1,1,Fonterra Kauri,-35.4481,173.4662
+Hilliam Road,,Dargaville,7,Northland,back road,gravel,1.9,1.9,1,1,Fonterra Maungaturoto,-35.9881,173.8187
+Larmer Road,,Kaitāia,3,Northland,back road,sealed,1.9,0,1,1,Fonterra Kauri,-35.1393,173.2824
+Peria Valley Road,,Broadwood,13,Northland,back road,gravel,1.9,1.9,1,1,Fonterra Kauri,-35.1472,173.4222
+Mapuna Road,,Dargaville,13,Northland,back road,gravel,1.9,1.9,1,1,Fonterra Kauri,-35.8851,173.9937
+Taumata Road,,Taipa,6,Northland,back road,gravel,1.9,1.9,1,1,Fonterra Kauri,-35.0221,173.4113
+Adams Road,,Kaikohe,19,Northland,back road,unknown,1.8,0,1,1,Fonterra Kauri,-35.5766,173.8239
+Proud Road,,Ōmāpere,27,Northland,back road,gravel,1.8,1.8,1,1,Fonterra Maungaturoto,-35.7127,173.5919
+Barriball Road,,Coopers Beach,4,Northland,back road,gravel,1.8,1.8,1,1,Fonterra Kauri,-35.0271,173.4934
+Arapaoa Road,,Pahi,5,Northland,back road,gravel,1.8,1.8,1,1,Fonterra Maungaturoto,-36.1904,174.1951
+Whenuanui Reserve Road,,Ruawai,7,Northland,back road,gravel,1.8,1.8,1,1,Fonterra Maungaturoto,-36.0734,174.0415
+Snooks Road,,Maungakaramea,3,Northland,back road,gravel,1.7,1.7,1,1,Fonterra Kauri,-35.8235,174.2192
+Byles Road,,Hikurangi,8,Northland,back road,gravel,1.7,1.7,1,1,Fonterra Kauri,-35.5377,174.3402
+Otonga - Marua Road,,Hikurangi,5,Northland,back road,gravel,1.7,1.7,1,1,Fonterra Kauri,-35.5658,174.3168
+Rangikohu Road,,Ahipara,11,Northland,back road,gravel,1.6,1.6,1,1,Fonterra Kauri,-35.2608,173.1977
+Pigs Head Road,,Hikurangi,8,Northland,back road,gravel,1.6,1.5,1,1,Fonterra Kauri,-35.524,174.3002
+Utopia Road,,Paparoa,6,Northland,back road,gravel,1.6,1.6,1,1,Fonterra Maungaturoto,-36.0675,174.2848
+Tramline Road,,Ruawai,6,Northland,back road,gravel,1.6,1.6,1,1,Fonterra Maungaturoto,-36.0865,174.0122
+Roberts West Road,,Dargaville,12,Northland,back road,gravel,1.6,1.6,1,1,Fonterra Kauri,-35.8981,173.9945
+Devich Road,,Mangawhai,2,Northland,back road,sealed,1.6,0,1,1,Fonterra Maungaturoto,-36.1392,174.5573
+Codlin Road,,Maungakaramea,6,Northland,local main road,gravel,1.5,1.5,1,1,Fonterra Kauri,-35.829,174.1439
+Forest Road,,Ōkaihau,8,Northland,back road,gravel,1.5,1.5,1,1,Fonterra Kauri,-35.2814,173.6913
+Motukiore Road,,Kohukohu,3,Northland,back road,part gravel,1.5,0.9,1,1,Fonterra Kauri,-35.3534,173.5687
+Nichols Road,,Dargaville,16,Northland,back road,gravel,1.5,1.5,1,1,Fonterra Maungaturoto,-35.7956,173.8447
+Huarau Road,,Paparoa,4,Northland,street,gravel,1.5,1.5,1,1,Fonterra Maungaturoto,-36.121,174.276
+McKay Road,,Waipū,4,Northland,back road,gravel,1.5,1.5,1,1,Fonterra Maungaturoto,-35.9538,174.4182
+Mansbridge Road,,Broadwood,3,Northland,back road,gravel,1.5,1.5,1,1,Fonterra Kauri,-35.258,173.4203
+Ahikiwi Road,,Baylys Beach,16,Northland,back road,gravel,1.5,1.5,1,1,Fonterra Maungaturoto,-35.8089,173.7309
+Ovens Road,,Paparoa,9,Northland,street,gravel,1.5,1.5,1,1,Fonterra Maungaturoto,-36.0943,174.1325
+Speechly Road,,Pahi,7,Northland,local main road,gravel,1.4,1.4,1,1,Fonterra Maungaturoto,-36.1585,174.1548
+Ody Road,,Whangārei Heads,2,Northland,back road,part gravel,1.4,1.2,1,1,Fonterra Kauri,-35.8199,174.5306
+Hautapu Road,,Moerewa,2,Northland,back road,gravel,1.4,1.3,1,1,Fonterra Kauri,-35.3865,173.9967
+Marlborough Road,,Ōmāpere,27,Northland,back road,gravel,1.4,1.4,1,1,Fonterra Kauri,-35.6576,173.6461
+Pukehuia Road,,Te Kōpuru,7,Northland,back road,gravel,1.4,1.4,1,1,Fonterra Maungaturoto,-35.9698,173.9513
+Awakino Point North Road,,Dargaville,5,Northland,back road,gravel,1.4,1.4,1,1,Fonterra Kauri,-35.9081,173.909
+Addison Road,,Parua Bay,3,Northland,back road,gravel,1.4,1.4,1,1,Fonterra Kauri,-35.7485,174.5064
+Waikoura Road,,Kāeo,3,Northland,street,gravel,1.4,1.4,1,1,Fonterra Kauri,-35.0745,173.7679
+Wonderview Lane,,Kaiwaka,6,Northland,street,sealed,1.4,0,1,1,Fonterra Maungaturoto,-36.1237,174.4918
+Hodge Road,,Hikurangi,11,Northland,back road,sealed,1.3,0,1,1,Fonterra Kauri,-35.6494,174.1765
+Turiwiri West Road,,Dargaville,2,Northland,back road,gravel,1.3,1.2,1,1,Fonterra Maungaturoto,-35.9548,173.8788
+Judd Road,,Maungaturoto,1,Northland,back road,gravel,1.3,1.3,1,1,Fonterra Maungaturoto,-36.1183,174.3534
+Ararua Road,,Maungakaramea,11,Northland,local main road,part gravel,1.3,0.1,1,1,Fonterra Kauri,-35.943,174.1998
+Gilbert Road,,Ruakākā,9,Northland,back road,gravel,1.3,1.3,1,1,Fonterra Kauri,-35.84,174.36
+McBeth Road,,Maungatapere,5,Northland,back road,part gravel,1.3,0.3,1,1,Fonterra Kauri,-35.7339,174.1539
+Frith Road,,Baylys Beach,11,Northland,back road,gravel,1.3,1.3,1,1,Fonterra Maungaturoto,-35.8579,173.788
+Galvin Road,,Ruawai,4,Northland,back road,gravel,1.3,1.3,1,1,Fonterra Maungaturoto,-36.1053,174.012
+Matakohe West Road,,Pahi,7,Northland,local main road,sealed,1.2,0,1,1,Fonterra Maungaturoto,-36.1339,174.154
+Simpson Road,,Kaitāia,9,Northland,back road,gravel,1.2,1.2,1,1,Fonterra Kauri,-35.1779,173.3245
+Puketi Road,,Ōkaihau,8,Northland,local main road,gravel,1.2,1.1,1,1,Fonterra Kauri,-35.2459,173.7892
+Jones Road,,Ōmāpere,29,Northland,back road,gravel,1.2,1.2,1,1,Fonterra Maungaturoto,-35.6891,173.6466
+Crawford Road,,Maungakaramea,2,Northland,back road,part gravel,1.2,0.1,1,1,Fonterra Kauri,-35.8429,174.1861
+Parker Road,,Paparoa,10,Northland,back road,gravel,1.2,1.2,1,1,Fonterra Maungaturoto,-36.034,174.1523
+Takahiwai Road,,Ruakākā,3,Northland,back road,sealed,1.2,0,1,1,Fonterra Maungaturoto,-35.8483,174.4413
+Nova Scotia Drive,,Waipū,2,Northland,main road,sealed,1.2,0,1,1,Fonterra Maungaturoto,-35.9712,174.4543
+Horniblow Road,,Paparoa,7,Northland,street,part gravel,1.2,1,1,1,Fonterra Maungaturoto,-36.1212,174.1667
+Blagrove Road,,Maungatapere,6,Northland,back road,gravel,1.2,1.2,1,1,Fonterra Kauri,-35.7315,174.1489
+Waitaheke Road,,Ōhaeawai,2,Northland,back road,gravel,1.2,1.2,1,1,Fonterra Kauri,-35.3711,173.8704
+Stratton Road,,Tītoki,9,Northland,back road,gravel,1.2,1.2,1,1,Fonterra Kauri,-35.687,174.1394
+Sommerville Road,,Tītoki,11,Northland,back road,gravel,1.2,1.2,1,1,Fonterra Kauri,-35.782,173.955
+Mangakahia Road,SH 15,Kaikohe,0,Northland,state highway,sealed,1.1,0,1,1,Fonterra Kauri,-35.406,173.8032
+Jack Road,,Tītoki,6,Northland,back road,gravel,1.1,1.1,1,1,Fonterra Kauri,-35.7029,174.0002
+Pukenui Road,,Kaiwaka,0,Northland,back road,part gravel,1.1,0.5,1,1,Fonterra Maungaturoto,-36.1626,174.4398
+Crene Road,,Broadwood,10,Northland,back road,gravel,1.1,1.1,1,1,Fonterra Kauri,-35.1773,173.3471
+Sandys Road,,Waipapa,6,Northland,back road,sealed,1.1,0,1,1,Fonterra Kauri,-35.1606,173.8849
+Parsons Road,,Ōakura,11,Northland,back road,gravel,1.1,1.1,1,1,Fonterra Kauri,-35.4562,174.2502
+Whatmough Road,,Hikurangi,12,Northland,back road,gravel,1.1,1.1,1,1,Fonterra Kauri,-35.5096,174.3682
+Hooper Road,,Baylys Beach,27,Northland,back road,gravel,1.1,1.1,1,1,Fonterra Maungaturoto,-35.7295,173.6131
+Scottys Camp Road,,Dargaville,5,Northland,back road,part gravel,1.1,0.9,1,1,Fonterra Maungaturoto,-35.9213,173.8132
+Newsham Road,,Te Kōpuru,6,Northland,back road,gravel,1.1,1.1,1,1,Fonterra Maungaturoto,-36.0712,173.9574
+Simpkin Road,,Te Kōpuru,9,Northland,back road,gravel,1.1,1.1,1,1,Fonterra Maungaturoto,-36.0412,174.0187
+Access Road,,Ruawai,4,Northland,back road,gravel,1.1,1.1,1,1,Fonterra Maungaturoto,-36.1053,174.0368
+Kirk Road,,Maungaturoto,4,Northland,back road,gravel,1.1,1.1,1,1,Fonterra Maungaturoto,-36.0791,174.3572
+Dodd Road,,Maungaturoto,5,Northland,back road,gravel,1.1,1.1,1,1,Fonterra Maungaturoto,-36.07,174.372
+Linton Road,,Pahi,8,Northland,street,gravel,1.1,1.1,1,1,Fonterra Maungaturoto,-36.186,174.3152
+Hilltop Road,,Mangawhai,5,Northland,street,sealed,1.1,0,1,1,Fonterra Maungaturoto,-36.1309,174.5237
+Camp Road,,Kaimaumau,7,Northland,back road,gravel,1.1,1.1,1,1,Fonterra Kauri,-34.9477,173.1943
+Heath Road,,Kaimaumau,7,Northland,back road,gravel,1.1,1.1,1,1,Fonterra Kauri,-34.9506,173.1992
+Neck Road,,Te Kōpuru,8,Northland,back road,gravel,1.1,1.1,1,1,Fonterra Maungaturoto,-36.0079,174.0051
+Pullin Road,,Tītoki,12,Northland,back road,gravel,1,1,1,1,Fonterra Kauri,-35.627,174.0761
+Poko Pohaia Road,,Awanui,5,Northland,back road,gravel,1,1,1,1,Fonterra Kauri,-35.0064,173.2455
+Doctors Hill Road,,Ruakākā Beach,2,Northland,back road,sealed,1,0,1,1,Fonterra Maungaturoto,-35.9273,174.4458
+Oruaiti Road,,Mangōnui,7,Northland,back road,gravel,1,1,1,1,Fonterra Kauri,-35.0053,173.605
+Windust Road,,Mangōnui,6,Northland,back road,gravel,1,1,1,1,Fonterra Kauri,-35.011,173.5965
+Wairua Falls Road,,Tītoki,2,Northland,back road,gravel,1,1,1,1,Fonterra Kauri,-35.7357,174.0834
+Otara Point Road,,Ruawai,4,Northland,back road,gravel,1,1,1,1,Fonterra Maungaturoto,-36.1697,174.0012
+Whakatu Road,,Ruawai,5,Northland,back road,gravel,1,1,1,1,Fonterra Maungaturoto,-36.1605,174.0724
+Ringrose Road,,Ruawai,11,Northland,back road,gravel,1,1,1,1,Fonterra Maungaturoto,-36.0393,174.0404
+Cox Road,,Kaimaumau,7,Northland,back road,gravel,1,1,1,1,Fonterra Kauri,-34.9269,173.1926
+Bullman Road,,Ōkaihau,5,Northland,street,gravel,1,0.9,1,1,Fonterra Kauri,-35.3363,173.8217
+Te Pua Road,SH 15,Ōhaeawai,5,Northland,state highway,sealed,1,0,1,1,Fonterra Kauri,-35.3379,173.828
+Adams Road,,Glenbervie,4,Northland,street,gravel,0.9,0.9,1,1,Fonterra Kauri,-35.6846,174.3857
+Finlayson Road,,Hikurangi,8,Northland,street,sealed,0.9,0,1,1,Fonterra Kauri,-35.6615,174.2357
+Wireless Road,,Kaitāia,3,Northland,back road,sealed,0.9,0,1,1,Fonterra Kauri,-35.0889,173.257
+Weke Road,,Maungatapere,5,Northland,back road,sealed,0.9,0,1,1,Fonterra Kauri,-35.7863,174.1652
+Ngatoka Road,,Maungakaramea,10,Northland,back road,gravel,0.9,0.9,1,1,Fonterra Kauri,-35.8766,174.3037
+Cooks Lane,,Ōhaeawai,5,Northland,back road,gravel,0.9,0.9,1,1,Fonterra Kauri,-35.309,173.878
+Monument Road,,Kawakawa,13,Northland,back road,gravel,0.9,0.9,1,1,Fonterra Kauri,-35.467,174.1585
+Parahi Outlet Road,,Ruawai,12,Northland,back road,gravel,0.9,0.9,1,1,Fonterra Maungaturoto,-36.0442,174.1015
+Millbrook Road,,Waipū,14,Northland,back road,gravel,0.9,0.9,1,1,Fonterra Maungaturoto,-35.9823,174.2959
+Piroa Road,,Maungaturoto,4,Northland,back road,gravel,0.9,0.9,1,1,Fonterra Maungaturoto,-36.0808,174.3792
+Fulton Road,,Ruakākā,7,Northland,back road,gravel,0.9,0.9,1,1,Fonterra Kauri,-35.8525,174.3884
+Malone Road,,Tītoki,7,Northland,back road,part gravel,0.9,0.1,1,1,Fonterra Kauri,-35.7056,174.1247
+Bickerstaffe Road,,Maungaturoto,2,Northland,street,sealed,0.9,0,1,1,Fonterra Maungaturoto,-36.1246,174.3595
+Clarke Road,,Ahipara,5,Northland,back road,gravel,0.9,0.9,1,1,Fonterra Kauri,-35.1328,173.1849
+Pyle Road East,,Ruakākā,3,Northland,back road,gravel,0.8,0.8,1,1,Fonterra Maungaturoto,-35.8448,174.4512
+Fosters Road,,Mangōnui,4,Northland,back road,gravel,0.8,0.8,1,1,Fonterra Kauri,-35.0016,173.5701
+Bercich Road,,Maungakaramea,2,Northland,street,gravel,0.8,0.8,1,1,Fonterra Kauri,-35.8623,174.201
+Purvis Road,,Maungakaramea,4,Northland,back road,gravel,0.8,0.8,1,1,Fonterra Kauri,-35.829,174.2448
+Coote Road,,Hikurangi,9,Northland,back road,gravel,0.8,0.8,1,1,Fonterra Kauri,-35.6365,174.1948
+Ohuri Road,,Rawene,5,Northland,back road,part gravel,0.8,0.1,1,1,Fonterra Kauri,-35.4412,173.5247
+Youngs Road,,Kaikohe,13,Northland,back road,gravel,0.8,0.8,1,1,Fonterra Kauri,-35.4719,173.6762
+Rahiri Road,,Ōkaihau,11,Northland,back road,gravel,0.8,0.8,1,1,Fonterra Kauri,-35.2918,173.6596
+Johnson Road,,Hikurangi,12,Northland,back road,gravel,0.8,0.8,1,1,Fonterra Kauri,-35.4994,174.2236
+White Road,,Hikurangi,8,Northland,back road,gravel,0.8,0.8,1,1,Fonterra Kauri,-35.5392,174.227
+Middleton Road,,Dargaville,17,Northland,back road,gravel,0.8,0.8,1,1,Fonterra Maungaturoto,-35.7917,173.8169
+Young Road,,Te Kōpuru,7,Northland,back road,gravel,0.8,0.8,1,1,Fonterra Maungaturoto,-35.9748,173.9645
+Te Wharau Road,,Dargaville,4,Northland,back road,gravel,0.8,0.8,1,1,Fonterra Kauri,-35.9127,173.8917
+Kitchen Road,,Broadwood,12,Northland,back road,gravel,0.8,0.7,1,1,Fonterra Kauri,-35.1518,173.4206
+Waipū Gorge Road,,Waipū,6,Northland,back road,gravel,0.8,0.7,1,1,Fonterra Maungaturoto,-36.0339,174.4138
+Pukepoto Road,,Ōkaihau,4,Northland,street,gravel,0.8,0.8,1,1,Fonterra Kauri,-35.2954,173.7391
+Lawson Road,,Dargaville,15,Northland,back road,gravel,0.8,0.8,1,1,Fonterra Maungaturoto,-35.8101,173.8538
+Mason Road,,Kawakawa,11,Northland,back road,gravel,0.7,0.7,1,1,Fonterra Kauri,-35.4828,174.0731
+West Road,,Awanui,1,Northland,back road,gravel,0.7,0.7,1,1,Fonterra Kauri,-35.0509,173.2434
+Araroa Road,,Kaitāia,6,Northland,back road,part gravel,0.7,0.5,1,1,Fonterra Kauri,-35.1512,173.2217
+Hauriri Road,,Kāeo,8,Northland,back road,gravel,0.7,0.7,1,1,Fonterra Kauri,-35.0976,173.8656
+Ford Road,,Kawakawa,14,Northland,back road,gravel,0.7,0.7,1,1,Fonterra Kauri,-35.4918,174.1507
+Hunter Road,,Tītoki,10,Northland,back road,gravel,0.7,0.7,1,1,Fonterra Kauri,-35.7108,173.954
+Limeworks Road,,Tītoki,13,Northland,back road,gravel,0.7,0.7,1,1,Fonterra Kauri,-35.6241,174.0985
+Leech Road,,Maungakaramea,14,Northland,back road,gravel,0.7,0.7,1,1,Fonterra Maungaturoto,-35.9668,174.2162
+Cartwright Road,,Paparoa,10,Northland,back road,gravel,0.7,0.7,1,1,Fonterra Maungaturoto,-36.0539,174.1433
+Gibbons Road,,Kaiwaka,4,Northland,back road,gravel,0.7,0.7,1,1,Fonterra Maungaturoto,-36.1301,174.4622
+Doel Road,,Awanui,3,Northland,back road,gravel,0.7,0.7,1,1,Fonterra Kauri,-35.02,173.2396
+Tremain Road,,Maungatapere,11,Northland,street,sealed,0.7,0,1,1,Fonterra Kauri,-35.6583,174.1858
+Harris Road,,Ōkaihau,11,Northland,back road,gravel,0.6,0.6,1,1,Fonterra Kauri,-35.2882,173.6552
+Oturei Settlement Road,,Te Kōpuru,4,Northland,street,gravel,0.6,0.6,1,1,Fonterra Maungaturoto,-36.0058,173.8864
+Salle Road,,Ruakākā,2,Northland,back road,sealed,0.6,0,1,1,Fonterra Maungaturoto,-35.8824,174.4398
+Kahikatearoa Lane,,Waipapa,1,Northland,street,sealed,0.6,0,1,1,Fonterra Kauri,-35.2124,173.9177
+Tangonge Road,,Kaitāia,6,Northland,back road,gravel,0.6,0.6,1,1,Fonterra Kauri,-35.1547,173.2181
+Pukemiro Road,,Broadwood,2,Northland,back road,gravel,0.6,0.6,1,1,Fonterra Kauri,-35.2607,173.3713
+Avoca Road,,Dargaville,10,Northland,local main road,part gravel,0.6,0.1,1,1,Fonterra Maungaturoto,-35.8555,173.8546
+Taylor Road,,Paparoa,13,Northland,back road,gravel,0.6,0.6,1,1,Fonterra Maungaturoto,-35.9811,174.2289
+Wilson Landing Road,,Ruawai,2,Northland,back road,gravel,0.6,0.6,1,1,Fonterra Maungaturoto,-36.1505,174.0418
+Kirikopuni Station Road,,Tītoki,15,Northland,back road,gravel,0.6,0.6,1,1,Fonterra Kauri,-35.8641,174.019
+Price Road,,Ruakākā,10,Northland,back road,gravel,0.6,0.6,1,1,Fonterra Kauri,-35.8753,174.3399
+Jobe Road,,Maungakaramea,7,Northland,back road,gravel,0.6,0.6,1,1,Fonterra Kauri,-35.805,174.2675
+Hames Road,,Paparoa,5,Northland,back road,gravel,0.6,0.6,1,1,Fonterra Maungaturoto,-36.1058,174.2904
+Hodgson Road,,Hikurangi,9,Northland,back road,gravel,0.6,0.6,1,1,Fonterra Kauri,-35.5142,174.2925
+Keer Road,,Te Kōpuru,7,Northland,back road,gravel,0.6,0.6,1,1,Fonterra Maungaturoto,-36.0013,173.9862
+Katui Road,,Ōmāpere,27,Northland,back road,gravel,0.6,0.6,1,1,Fonterra Maungaturoto,-35.706,173.6017
+Irvine Road,,Tītoki,12,Northland,street,gravel,0.5,0.5,1,1,Fonterra Kauri,-35.6311,174.1094
+Whananaki South Road,,Matapouri,10,Northland,local main road,gravel,0.5,0.5,1,1,Fonterra Kauri,-35.5613,174.3956
+Haile Road,,Kawakawa,15,Northland,back road,gravel,0.5,0.5,1,1,Fonterra Kauri,-35.4861,174.1693
+Taikirau Road,,Moerewa,11,Northland,back road,gravel,0.5,0.5,1,1,Fonterra Kauri,-35.4776,174.0611
+Morgans Road,,Hikurangi,15,Northland,back road,gravel,0.5,0.5,1,1,Fonterra Kauri,-35.4868,174.2008
+Rapids Road,,Tītoki,10,Northland,back road,gravel,0.5,0.5,1,1,Fonterra Kauri,-35.6643,174.1333
+Smales Road,,Maungaturoto,7,Northland,back road,gravel,0.5,0.5,1,1,Fonterra Maungaturoto,-36.0564,174.3189
+Point Curtis Road,,Kaiwaka,4,Northland,street,gravel,0.5,0.5,1,1,Fonterra Maungaturoto,-36.1389,174.4031
+Crow Road,,Ruakākā,6,Northland,back road,gravel,0.5,0.5,1,1,Fonterra Maungaturoto,-35.8707,174.3945
+Glenn Road,,Maungakaramea,6,Northland,back road,gravel,0.5,0.5,1,1,Fonterra Kauri,-35.8113,174.2553
+Proctor Road,,Maungatapere,6,Northland,street,sealed,0.5,0,1,1,Fonterra Kauri,-35.7417,174.1417
+Pigeon Berry Lane,,Mangawhai Heads,5,Northland,back road,sealed,0.5,0,1,1,Fonterra Maungaturoto,-36.0908,174.5346
+Whitcombe Road,,Ruawai,7,Northland,back road,part gravel,0.5,0.4,1,1,Fonterra Maungaturoto,-36.076,174.0362
+Te Iringa Road,,Kaikohe,5,Northland,back road,sealed,0.5,0,1,1,Fonterra Kauri,-35.4525,173.7765
+Waipapa Road,,Hikurangi,8,Northland,street,gravel,0.4,0.4,1,1,Fonterra Kauri,-35.6662,174.2506
+Hayward Road,,Maungakaramea,2,Northland,back road,gravel,0.4,0.4,1,1,Fonterra Kauri,-35.8364,174.2273
+Housham Road,,Taipa,8,Northland,back road,gravel,0.4,0.4,1,1,Fonterra Kauri,-35.0166,173.3787
+Taratara Road,,Whangaroa,8,Northland,back road,gravel,0.4,0.4,1,1,Fonterra Kauri,-35.0459,173.6567
+Onekura Road,,Waipapa,6,Northland,street,sealed,0.4,0,1,1,Fonterra Kauri,-35.1896,173.8579
+Maropiu Road,,Baylys Beach,17,Northland,back road,gravel,0.4,0.4,1,1,Fonterra Maungaturoto,-35.8,173.735
+Fraser Road,,Tītoki,4,Northland,street,gravel,0.4,0.4,1,1,Fonterra Kauri,-35.7045,174.023
+Whaka Street,,Maungaturoto,0,Northland,street,sealed,0.4,0,1,1,Fonterra Maungaturoto,-36.1136,174.3506
+Crutcher Road,,Maungakaramea,10,Northland,back road,gravel,0.4,0.4,1,1,Fonterra Maungaturoto,-35.919,174.2708
+Booth Road,,Tītoki,2,Northland,back road,gravel,0.4,0.4,1,1,Fonterra Kauri,-35.7488,174.0596
+Otaenga Road,,Ngāwhā Springs,19,Northland,back road,gravel,0.4,0.4,1,1,Fonterra Kauri,-35.5763,173.8336
+Morgan Road,,Baylys Beach,28,Northland,street,gravel,0.4,0.4,1,1,Fonterra Maungaturoto,-35.7144,173.6279
+Kohe Road,,Broadwood,9,Northland,back road,gravel,0.4,0.4,1,1,Fonterra Kauri,-35.316,173.3148
+Goodwin Road,,Ōmāpere,9,Northland,back road,gravel,0.4,0.4,1,1,Fonterra Maungaturoto,-35.5605,173.4852
+Old North Road,,Hikurangi,6,Northland,back road,sealed,0.4,0,1,1,Fonterra Kauri,-35.5477,174.2775
+Apotu Park Lane,,Hikurangi,3,Northland,street,sealed,0.3,0,1,1,Fonterra Kauri,-35.6221,174.2614
+Guy Road,,Te Kōpuru,5,Northland,back road,gravel,0.3,0.3,1,1,Fonterra Maungaturoto,-36.0678,173.9378
+Te Moari Road,,Kāeo,3,Northland,back road,gravel,0.3,0.3,1,1,Fonterra Kauri,-35.1127,173.8053
+Smit Road,,Hikurangi,11,Northland,back road,gravel,0.3,0.3,1,1,Fonterra Kauri,-35.5496,174.1751
+Foster Road,,Ōmāpere,29,Northland,back road,gravel,0.3,0.3,1,1,Fonterra Kauri,-35.6598,173.6689
+Bickerstaffe Station Road,,Maungaturoto,2,Northland,back road,gravel,0.3,0.3,1,1,Fonterra Maungaturoto,-36.129,174.3565
+Hosking Road,,Maungakaramea,13,Northland,back road,gravel,0.3,0.3,1,1,Fonterra Maungaturoto,-35.9474,174.2648
+Marshville Road,,Maungakaramea,5,Northland,back road,gravel,0.3,0.3,1,1,Fonterra Kauri,-35.8175,174.2412
+Ferry Road,,Waipū,1,Northland,street,sealed,0.3,0,1,1,Fonterra Maungaturoto,-35.9814,174.4392
+Schultz Road,,Waipū,6,Northland,back road,gravel,0.3,0.3,1,1,Fonterra Maungaturoto,-36.0291,174.4127
+Greenway Road,,Kaiwaka,2,Northland,back road,gravel,0.3,0.3,1,1,Fonterra Maungaturoto,-36.1457,174.4391
+Te Tuhi Road,,Te Kōpuru,4,Northland,back road,gravel,0.3,0.3,1,1,Fonterra Maungaturoto,-36.0065,173.8816
+Jersey Lane,,Maungatapere,4,Northland,back road,gravel,0.3,0.3,1,1,Fonterra Kauri,-35.776,174.2452
+Waite Road,,Paparoa,14,Northland,back road,gravel,0.3,0.3,1,1,Fonterra Maungaturoto,-35.9763,174.2825
+Horahora Road,,Kawakawa,15,Northland,street,gravel,0.3,0.3,1,1,Fonterra Kauri,-35.5157,174.0857
+Swamp Road,,Paparoa,9,Northland,back road,gravel,0.2,0.2,1,1,Fonterra Maungaturoto,-36.0374,174.3034
+Hihi Road,,Mangōnui,4,Northland,local main road,sealed,0.2,0,1,1,Fonterra Kauri,-35.0011,173.5716
+Berridge Road,,Maungakaramea,10,Northland,back road,gravel,0.2,0.2,1,1,Fonterra Kauri,-35.9348,174.2025
+Ball Road,,Pahi,9,Northland,street,gravel,0.2,0.2,1,1,Fonterra Maungaturoto,-36.1236,174.1413
+Waller Road,,Te Kōpuru,8,Northland,back road,gravel,0.2,0.2,1,1,Fonterra Maungaturoto,-35.9813,173.9812
+Whangaroa Road,,Kāeo,3,Northland,local main road,sealed,0.2,0,1,1,Fonterra Kauri,-35.0812,173.7609
+Erceg Road,,Ruakākā,7,Northland,back road,gravel,0.2,0.2,1,1,Fonterra Kauri,-35.8511,174.3838
+Hutoia Roadway,,Ōkaihau,11,Northland,street,gravel,0.2,0.2,1,1,Fonterra Kauri,-35.2896,173.6507
+Gillies Street,,Kawakawa,0,Northland,street,sealed,0.1,0,1,1,Fonterra Kauri,-35.3801,174.0651
+Boswell Street,,Kawakawa,0,Northland,street,sealed,0.1,0,1,1,Fonterra Kauri,-35.3808,174.0634
+Taipuha Road,,Maungakaramea,10,Northland,back road,sealed,0.1,0,1,1,Fonterra Kauri,-35.9355,174.202
+Jay Road,,Waipapa,9,Northland,back road,gravel,0.1,0.1,1,1,Fonterra Kauri,-35.1865,173.8191
+Tara Road,,Mangawhai,3,Northland,local main road,sealed,0.1,0,1,1,Fonterra Maungaturoto,-36.1133,174.5405
+Ted Erceg Road,,Ruakākā,4,Northland,back road,part gravel,0.1,0.1,1,1,Fonterra Maungaturoto,-35.8433,174.4301
+Biggar Road,,Ruawai,6,Northland,back road,gravel,0.1,0.1,1,1,Fonterra Maungaturoto,-36.0862,174.0572
+Waoku Road,,Ōmāpere,27,Northland,back road,gravel,0.1,0.1,1,1,Fonterra Kauri,-35.6528,173.6542
+Three Rivers Lane,,Waipū,1,Northland,street,unknown,0.1,0,1,1,Fonterra Maungaturoto,-35.9786,174.4419
+McKenzie Court,,Waipū,1,Northland,street,unknown,0.1,0,1,1,Fonterra Maungaturoto,-35.978,174.4427
+Brott Road,,Awanui,2,Northland,street,gravel,0,0,1,1,Fonterra Kauri,-35.0672,173.2578
+Mahuta Gap Road,,Baylys Beach,7,Northland,back road,sealed,0,0,1,1,Fonterra Maungaturoto,-35.9982,173.8004

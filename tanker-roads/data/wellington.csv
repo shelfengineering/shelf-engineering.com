@@ -1,0 +1,183 @@
+road,ref,near,near_km,region,type,surface,km,km_gravel,sheds,sheds_with_estimates,towards,lat,lon
+State Highway 2,SH 2,Eketāhuna,17,Wellington,state highway,sealed,20.3,0,113,113,Fonterra Pahiatua,-40.7854,175.6162
+Paierau Road,,Masterton,3,Wellington,main road,sealed,7.6,0,102,102,Fonterra Pahiatua,-40.927,175.6393
+State Highway 2,SH 2,Masterton,4,Wellington,state highway,sealed,44.6,0,100,100,Fonterra Pahiatua,-40.9641,175.6102
+Ngaumutawa Road,,Masterton,4,Wellington,main road,sealed,4.5,0,100,100,Fonterra Pahiatua,-40.9587,175.6131
+Akura Road,,Masterton,3,Wellington,main road,sealed,1.4,0,100,100,Fonterra Pahiatua,-40.9295,175.6403
+High Street,SH 2,Masterton,4,Wellington,state highway,sealed,0.3,0,100,100,Fonterra Pahiatua,-40.9632,175.6115
+High Street North,SH 2,Carterton,1,Wellington,state highway,sealed,1,0,81,81,Fonterra Pahiatua,-41.0171,175.5347
+High Street South,SH 2,Carterton,0,Wellington,state highway,sealed,2.8,0,62,62,Fonterra Pahiatua,-41.0283,175.5243
+Main Street,SH 2,Greytown,1,Wellington,state highway,sealed,2.4,0,57,57,Fonterra Pahiatua,-41.074,175.4676
+Tauherenikau Road,SH 2,Greytown,1,Wellington,state highway,sealed,0.3,0,47,47,Fonterra Pahiatua,-41.0904,175.4493
+Number 1 Line,,Featherston,6,Wellington,back road,sealed,4.4,0,37,37,Fonterra Pahiatua,-41.1183,175.3885
+Kahutara Road,,Featherston,5,Wellington,local main road,sealed,22.2,0,35,35,Fonterra Pahiatua,-41.1538,175.3663
+State Highway 1,SH 1,Manakau,3,Wellington,state highway,sealed,5.6,0,15,15,Fonterra Longburn,-40.7341,175.1942
+Kāpiti Expressway,SH 1,Ōtaki,2,Wellington,state highway,sealed,30.9,0,9,9,Fonterra Longburn,-40.7507,175.1649
+Bidwills Cutting Road,,Greytown,1,Wellington,main road,sealed,12.2,0,9,9,Fonterra Pahiatua,-41.0906,175.4494
+East West Access Road,,Martinborough,20,Wellington,back road,sealed,12.4,0,8,8,Fonterra Pahiatua,-41.2934,175.2433
+Lake Ferry Road,,Martinborough,19,Wellington,local main road,sealed,25.4,0,7,7,Fonterra Pahiatua,-41.3097,175.2686
+Park Road,,Carterton,0,Wellington,local main road,sealed,1.7,0,7,7,Fonterra Pahiatua,-41.0232,175.5292
+Opaki Road,SH 2,Masterton,1,Wellington,state highway,sealed,1,0,7,7,Fonterra Pahiatua,-40.9441,175.6695
+Somerset Road,,Carterton,3,Wellington,back road,sealed,4.4,0,6,6,Fonterra Pahiatua,-41.0311,175.5557
+Belvedere Road,,Carterton,2,Wellington,back road,sealed,4.4,0,6,6,Fonterra Pahiatua,-41.0121,175.5088
+Carters Line,,Carterton,4,Wellington,local main road,sealed,2.9,0,6,6,Fonterra Pahiatua,-41.0466,175.569
+Lincoln Road,,Carterton,1,Wellington,back road,sealed,2.9,0,6,6,Fonterra Pahiatua,-41.029,175.5103
+Kent Street,,Carterton,1,Wellington,street,sealed,1.4,0,6,6,Fonterra Pahiatua,-41.0147,175.5248
+Connollys Line,,Carterton,2,Wellington,street,sealed,0.5,0,6,6,Fonterra Pahiatua,-41.0114,175.5192
+Wiltons Road,,Carterton,7,Wellington,back road,sealed,4.5,0,5,5,Fonterra Pahiatua,-40.9803,175.5843
+Marshall Road,,Carterton,2,Wellington,back road,sealed,4.2,0,5,5,Fonterra Pahiatua,-41.0334,175.5434
+Main Highway,,Ōtaki,1,Wellington,main road,sealed,0.8,0,5,5,Fonterra Longburn,-40.7583,175.1606
+State Highway 53,SH 53,Martinborough,5,Wellington,state highway,sealed,8,0,4,4,Fonterra Pahiatua,-41.1805,175.4347
+Kokotau Road,,Carterton,4,Wellington,local main road,sealed,5.3,0,4,4,Fonterra Pahiatua,-41.0583,175.5539
+Chester Road,,Carterton,7,Wellington,local main road,sealed,4.9,0,4,4,Fonterra Pahiatua,-40.9602,175.5443
+Old State Highway 1,,Ōtaki,2,Wellington,main road,sealed,4.8,0,4,4,Fonterra Longburn,-40.7752,175.1427
+Murphys Line,,Featherston,2,Wellington,back road,sealed,4.3,0,4,4,Fonterra Pahiatua,-41.134,175.3329
+Waihakeke Road,,Carterton,5,Wellington,back road,part gravel,3.4,0.2,4,4,Fonterra Pahiatua,-41.0664,175.515
+Mangatarere Valley Road,,Carterton,7,Wellington,back road,sealed,2.7,0,4,4,Fonterra Pahiatua,-40.9612,175.5348
+Te Ore Ore Road,52,Masterton,3,Wellington,main road,sealed,2.3,0,4,4,Fonterra Pahiatua,-40.9501,175.6911
+Brooklyn Road,,Carterton,1,Wellington,back road,sealed,2.3,0,4,4,Fonterra Pahiatua,-41.0289,175.5103
+Boundary Road,,Featherston,1,Wellington,back road,sealed,0.6,0,4,4,Fonterra Pahiatua,-41.1198,175.3379
+Ōtaki Gorge Road,,Ōtaki,2,Wellington,main road,sealed,0.1,0,4,4,Fonterra Longburn,-40.7741,175.1441
+Western Lake Road,,Upper Hutt,22,Wellington,back road,sealed,22.3,0,3,3,Fonterra Pahiatua,-41.3144,175.1406
+Te Whiti Road,,Masterton,6,Wellington,local main road,sealed,12,0,3,3,Fonterra Pahiatua,-41.0042,175.6719
+Matarawa Road,,Greytown,3,Wellington,back road,part gravel,7.2,0.9,3,3,Fonterra Pahiatua,-41.0574,175.4878
+Francis Line,,Carterton,4,Wellington,back road,sealed,4.1,0,3,3,Fonterra Pahiatua,-41.0205,175.5726
+South Featherston Road,,Featherston,3,Wellington,back road,sealed,3.6,0,3,3,Fonterra Pahiatua,-41.1378,175.3516
+Hururua Road,,Carterton,8,Wellington,back road,sealed,3.2,0,3,3,Fonterra Pahiatua,-40.9541,175.5145
+Pukio West Road,,Martinborough,10,Wellington,back road,sealed,3.1,0,3,3,Fonterra Pahiatua,-41.232,175.3431
+Bluff Rangitumau Road,,Masterton,8,Wellington,back road,sealed,2.7,0,3,3,Fonterra Pahiatua,-40.8755,175.665
+Cobden Road,,Carterton,3,Wellington,back road,sealed,2.4,0,3,3,Fonterra Pahiatua,-41.0082,175.5024
+Camp Road,,Featherston,3,Wellington,back road,sealed,1.8,0,3,3,Fonterra Pahiatua,-41.1186,175.3584
+Fitzherbert Street,SH 2,Featherston,0,Wellington,state highway,sealed,1.6,0,3,3,Fonterra Pahiatua,-41.1161,175.3198
+Mill Road,,Ōtaki,1,Wellington,main road,sealed,1.6,0,3,3,Fonterra Longburn,-40.7603,175.1576
+Thomas Road,,Carterton,4,Wellington,back road,sealed,1.4,0,3,3,Fonterra Pahiatua,-41.022,175.4827
+Opaki Kaiparoro Road,,Masterton,8,Wellington,back road,sealed,1.1,0,3,3,Fonterra Pahiatua,-40.8775,175.6609
+Church Street,,Masterton,1,Wellington,local main road,sealed,0.8,0,3,3,Fonterra Pahiatua,-40.9562,175.6688
+Johnstone Street,,Masterton,2,Wellington,local main road,sealed,0.6,0,3,3,Fonterra Pahiatua,-40.9624,175.6681
+Dixon Street,,Masterton,1,Wellington,main road,sealed,0.6,0,3,3,Fonterra Pahiatua,-40.9475,175.6675
+Kitchener Street,SH 53,Martinborough,0,Wellington,state highway,sealed,0.6,0,3,3,Fonterra Pahiatua,-41.2149,175.456
+Hughes Line,,Carterton,3,Wellington,back road,sealed,0.4,0,3,3,Fonterra Pahiatua,-41.0055,175.556
+Colombo Road,,Masterton,1,Wellington,local main road,sealed,0.4,0,3,3,Fonterra Pahiatua,-40.9582,175.6655
+Main Street,,Ōtaki,1,Wellington,main road,sealed,0.3,0,3,3,Fonterra Longburn,-40.7523,175.1385
+Queen Street,SH 2,Masterton,1,Wellington,state highway,sealed,0.2,0,3,3,Fonterra Pahiatua,-40.9461,175.6678
+Northern Roundabout,SH 2,Masterton,1,Wellington,state highway,sealed,0,0,3,3,Fonterra Pahiatua,-40.9465,175.6675
+Upper Plain Road,,Masterton,9,Wellington,back road,sealed,8.8,0,2,2,Fonterra Pahiatua,-40.9115,175.5655
+Pahautea Road,,Martinborough,8,Wellington,back road,sealed,5.7,0,2,2,Fonterra Pahiatua,-41.2204,175.3673
+Cornwall Road,,Masterton,6,Wellington,back road,sealed,4.8,0,2,2,Fonterra Pahiatua,-40.9972,175.6286
+Rāhui Road,,Ōtaki,3,Wellington,back road,sealed,4.3,0,2,2,Fonterra Longburn,-40.7739,175.1782
+Pouawha Road,,Martinborough,23,Wellington,back road,gravel,4.2,4.1,2,2,Fonterra Pahiatua,-41.3143,175.211
+Otaki Gorge Road,,Ōtaki,3,Wellington,local main road,sealed,4,0,2,2,Fonterra Longburn,-40.7821,175.1562
+Wards Line,,Greytown,5,Wellington,back road,sealed,3,0,2,2,Fonterra Pahiatua,-41.1255,175.4538
+Taumata Island Road,,Greytown,5,Wellington,back road,sealed,3,0,2,2,Fonterra Pahiatua,-41.0867,175.5171
+Western Lake Road,,Featherston,1,Wellington,back road,sealed,2.9,0,2,2,Fonterra Pahiatua,-41.1249,175.31
+Kumenga Road,,Featherston,23,Wellington,back road,gravel,2.5,2.5,2,2,Fonterra Pahiatua,-41.3017,175.2059
+Dalefield Road,,Carterton,3,Wellington,back road,sealed,2.4,0,2,2,Fonterra Pahiatua,-41.0385,175.4987
+Wairio Road,,Martinborough,18,Wellington,back road,sealed,2.1,0,2,2,Fonterra Pahiatua,-41.2786,175.2569
+Te Ore Ore Bideford Road,52,Masterton,4,Wellington,main road,sealed,1.7,0,2,2,Fonterra Pahiatua,-40.9439,175.7015
+Woodlands Road,,Carterton,5,Wellington,back road,sealed,1.7,0,2,2,Fonterra Pahiatua,-41.0643,175.5603
+Whareroto Road,,Martinborough,12,Wellington,back road,gravel,1.6,1.6,2,2,Fonterra Pahiatua,-41.2297,175.3214
+Kibblewhite Road,,Masterton,3,Wellington,back road,sealed,1.5,0,2,2,Fonterra Pahiatua,-40.9287,175.6381
+Jellicoe Street,,Martinborough,2,Wellington,local main road,sealed,1.5,0,2,2,Fonterra Pahiatua,-41.2286,175.4421
+Te Waka Road,,Ōtaki,3,Wellington,back road,sealed,1.4,0,2,2,Fonterra Longburn,-40.7799,175.1262
+Stuart Road,,Masterton,8,Wellington,back road,gravel,1.4,1.3,2,2,Fonterra Pahiatua,-40.8793,175.6741
+Addington Road,,Ōtaki,2,Wellington,back road,sealed,1.1,0,2,2,Fonterra Longburn,-40.7748,175.1288
+Convent Road,,Ōtaki,2,Wellington,back road,sealed,0.9,0,2,2,Fonterra Longburn,-40.7437,175.1433
+Princess Street,,Martinborough,0,Wellington,local main road,sealed,0.8,0,2,2,Fonterra Pahiatua,-41.2149,175.456
+Te Rauparaha Street,,Ōtaki,1,Wellington,street,sealed,0.6,0,2,2,Fonterra Longburn,-40.7468,175.1402
+Dublin Street,,Martinborough,1,Wellington,local main road,sealed,0.5,0,2,2,Fonterra Pahiatua,-41.2176,175.4529
+Moore Street,,Featherston,0,Wellington,back road,sealed,0.3,0,2,2,Fonterra Pahiatua,-41.1169,175.3182
+Dorset Road,,Masterton,6,Wellington,back road,sealed,0.2,0,2,2,Fonterra Pahiatua,-40.996,175.6302
+Akatarawa Road,,Waikanae,4,Wellington,local main road,sealed,27.2,0,1,1,Fonterra Longburn,-40.9055,175.0868
+Transmission Gully Motorway / Te Ara Nui o Te Rangihaeata,SH 1,Paekākāriki,3,Wellington,state highway,sealed,10.1,0,1,1,Fonterra Longburn,-40.971,174.9831
+River Road,SH 2,Upper Hutt,3,Wellington,state highway,sealed,9.3,0,1,1,Fonterra Longburn,-41.1227,175.0368
+Jacksons Line,,Masterton,16,Wellington,back road,sealed,6.8,0,1,1,Fonterra Pahiatua,-40.8071,175.6634
+Te Ara Nui o Te Rangihaeata / Transmission Gully Motorway,SH 1,Porirua,10,Wellington,state highway,sealed,5.3,0,1,1,Fonterra Longburn,-41.0844,174.9403
+Norfolk Road,,Masterton,7,Wellington,local main road,sealed,4.8,0,1,1,Fonterra Pahiatua,-40.9512,175.5815
+Haywards Hill Road,SH 58,Lower Hutt,8,Wellington,state highway,sealed,4.3,0,1,1,Fonterra Longburn,-41.1568,174.9751
+Paremata Haywards Road,SH 58,Porirua,7,Wellington,state highway,sealed,4.2,0,1,1,Fonterra Longburn,-41.1172,174.9245
+Gladstone Road,,Carterton,7,Wellington,local main road,sealed,4,0,1,1,Fonterra Pahiatua,-41.053,175.6006
+Raumati Straights,SH 1,Paraparaumu,3,Wellington,state highway,sealed,3.6,0,1,1,Fonterra Longburn,-40.9431,174.9918
+Reikorangi Road,,Waikanae,1,Wellington,local main road,sealed,3.5,0,1,1,Fonterra Longburn,-40.8868,175.0734
+Te Horo Beach Road,,Te Horo Beach,3,Wellington,local main road,sealed,3.4,0,1,1,Fonterra Longburn,-40.7971,175.1141
+Rahoruru Road,,Martinborough,25,Wellington,back road,gravel,3.3,3.3,1,1,Fonterra Pahiatua,-41.3383,175.2003
+Black Rock Road,,Masterton,5,Wellington,back road,sealed,3.2,0,1,1,Fonterra Pahiatua,-40.9232,175.708
+Battersea Road,,Greytown,8,Wellington,back road,sealed,2.9,0,1,1,Fonterra Pahiatua,-41.1424,175.4196
+Falloon Settlement Road,,Masterton,13,Wellington,back road,sealed,2.8,0,1,1,Fonterra Pahiatua,-40.8729,175.5435
+Watersons Line,,Greytown,5,Wellington,back road,sealed,2.7,0,1,1,Fonterra Pahiatua,-41.0355,175.4655
+Te Whiti Settlement Road,,Carterton,11,Wellington,back road,sealed,2.7,0,1,1,Fonterra Pahiatua,-41.0572,175.6523
+Old Hautere Road,,Ōtaki,3,Wellington,back road,sealed,2.7,0,1,1,Fonterra Longburn,-40.7841,175.1372
+Haringa Road,,Carterton,4,Wellington,back road,sealed,2.6,0,1,1,Fonterra Pahiatua,-40.9919,175.5145
+Old State Highway 1,,Waikanae,3,Wellington,main road,sealed,2.5,0,1,1,Fonterra Longburn,-40.8548,175.0831
+Te Kopi Road,,Masterton,11,Wellington,back road,sealed,2.5,0,1,1,Fonterra Pahiatua,-41.0521,175.6741
+Hikunui Road,,Martinborough,7,Wellington,back road,part gravel,2.5,1.4,1,1,Fonterra Pahiatua,-41.2168,175.3769
+Masterton Castlepoint Road,,Masterton,3,Wellington,main road,sealed,2.5,0,1,1,Fonterra Pahiatua,-40.9498,175.6966
+Papawai Road,,Greytown,1,Wellington,back road,sealed,2.2,0,1,1,Fonterra Pahiatua,-41.0887,175.456
+Andersons Line,,Carterton,2,Wellington,back road,part gravel,2.2,0.4,1,1,Fonterra Pahiatua,-41.0077,175.5308
+Jervois Road,,Greytown,6,Wellington,back road,sealed,2.1,0,1,1,Fonterra Pahiatua,-41.0294,175.45
+Morris Road,,Masterton,3,Wellington,back road,sealed,2.1,0,1,1,Fonterra Pahiatua,-40.9645,175.6915
+Waiorongomai Road,,Ōtaki Beach,2,Wellington,back road,sealed,2,0.1,1,1,Fonterra Longburn,-40.7352,175.1445
+Tasman Road,,Ōtaki Beach,0,Wellington,local main road,sealed,1.8,0,1,1,Fonterra Longburn,-40.7445,175.1217
+Sims Road,,Te Horo Beach,1,Wellington,back road,sealed,1.8,0,1,1,Fonterra Longburn,-40.7801,175.094
+Te Maire Road,,Martinborough,7,Wellington,back road,sealed,1.8,0,1,1,Fonterra Pahiatua,-41.1794,175.3983
+West Road,,Eketāhuna,13,Wellington,back road,sealed,1.7,0,1,1,Fonterra Pahiatua,-40.7643,175.6724
+Whakatomotomo Road,,Martinborough,27,Wellington,back road,gravel,1.6,1.6,1,1,Fonterra Pahiatua,-41.3671,175.2006
+Lake Domain Road,,Featherston,5,Wellington,back road,sealed,1.6,0,1,1,Fonterra Pahiatua,-41.1624,175.3228
+Incline Road,,Upper Hutt,10,Wellington,back road,sealed,1.6,0,1,1,Fonterra Pahiatua,-41.0846,175.1774
+Western Hutt Road,SH 2,Upper Hutt,7,Wellington,state highway,sealed,1.5,0,1,1,Fonterra Longburn,-41.1476,174.9892
+Te Ore Ore Settlement Road,,Masterton,5,Wellington,back road,sealed,1.4,0,1,1,Fonterra Pahiatua,-40.9451,175.7206
+Kemptons Line,,Greytown,2,Wellington,back road,sealed,1.4,0,1,1,Fonterra Pahiatua,-41.0963,175.449
+Te Ara Nui o Te Rangihaeata / Transmission Gully Motorway,SH 1,Paekākāriki,3,Wellington,state highway,sealed,1.3,0,1,1,Fonterra Longburn,-40.9731,174.9814
+Mount Marua Drive,,Upper Hutt,4,Wellington,street,sealed,1.2,0,1,1,Fonterra Longburn,-41.1058,175.1149
+Watsons Road,,Masterton,3,Wellington,back road,sealed,1.2,0,1,1,Fonterra Pahiatua,-40.9564,175.693
+Main Road,,Waikanae,1,Wellington,main road,sealed,1.1,0,1,1,Fonterra Longburn,-40.8692,175.0717
+Elizabeth Street,,Waikanae,1,Wellington,main road,sealed,1.1,0,1,1,Fonterra Longburn,-40.88,175.0714
+Maramaramau Road,,Martinborough,9,Wellington,back road,gravel,1.1,1.1,1,1,Fonterra Pahiatua,-41.2031,175.3526
+Taylors Road,,Ōtaki,2,Wellington,back road,unknown,1,0,1,1,Fonterra Longburn,-40.7459,175.1635
+Longwood West Road,,Featherston,2,Wellington,back road,gravel,1,1,1,1,Fonterra Pahiatua,-41.1317,175.3215
+Pukio East Road,,Martinborough,8,Wellington,back road,gravel,1,1,1,1,Fonterra Pahiatua,-41.2624,175.3793
+Clarkes Road,,Martinborough,19,Wellington,back road,sealed,1,0,1,1,Fonterra Pahiatua,-41.3013,175.2602
+Gillespies Road,,Upper Hutt,5,Wellington,street,sealed,0.9,0,1,1,Fonterra Longburn,-41.0906,175.1057
+Ashbys Road,,Featherston,6,Wellington,back road,sealed,0.9,0,1,1,Fonterra Pahiatua,-41.1662,175.3416
+Buicks Road,,Martinborough,9,Wellington,back road,gravel,0.9,0.9,1,1,Fonterra Pahiatua,-41.2497,175.36
+Old Coach Road North,,Ōtaki Beach,1,Wellington,street,sealed,0.9,0,1,1,Fonterra Longburn,-40.7373,175.1351
+Fergusson Drive,SH 2,Upper Hutt,3,Wellington,state highway,sealed,0.8,0,1,1,Fonterra Longburn,-41.1077,175.0979
+Moffats Road,,Greytown,5,Wellington,back road,sealed,0.8,0,1,1,Fonterra Pahiatua,-41.0364,175.4461
+Fabians Road,,Greytown,6,Wellington,back road,sealed,0.8,0,1,1,Fonterra Pahiatua,-41.1324,175.4635
+Rutland Road,,Carterton,1,Wellington,back road,sealed,0.8,0,1,1,Fonterra Pahiatua,-41.0278,175.5369
+Main Road North,SH 2,Upper Hutt,4,Wellington,state highway,sealed,0.7,0,1,1,Fonterra Longburn,-41.1021,175.1002
+Fenwicks Line,,Martinborough,8,Wellington,back road,gravel,0.7,0.7,1,1,Fonterra Pahiatua,-41.1499,175.4196
+Diversion Road,,Featherston,6,Wellington,back road,gravel,0.7,0.7,1,1,Fonterra Pahiatua,-41.1615,175.3606
+Upper Belvedere Road,,Carterton,4,Wellington,back road,gravel,0.7,0.7,1,1,Fonterra Pahiatua,-40.9959,175.4894
+Hadfield Link Road,,Waikanae,4,Wellington,main road,sealed,0.7,0,1,1,Fonterra Longburn,-40.8451,175.0843
+Dorset Road,,Carterton,5,Wellington,back road,sealed,0.6,0,1,1,Fonterra Pahiatua,-41.0275,175.5804
+Hautere Cross Road,,Ōtaki,5,Wellington,back road,sealed,0.6,0,1,1,Fonterra Longburn,-40.8057,175.1658
+New York Street,,Martinborough,1,Wellington,street,sealed,0.6,0,1,1,Fonterra Pahiatua,-41.2128,175.4596
+Moreton Road,,Carterton,3,Wellington,back road,sealed,0.6,0,1,1,Fonterra Pahiatua,-41.0469,175.5378
+Para Road,,Carterton,4,Wellington,back road,sealed,0.5,0,1,1,Fonterra Pahiatua,-41.0564,175.5537
+Ngaio Street,,Ōtaki Beach,0,Wellington,street,sealed,0.5,0,1,1,Fonterra Longburn,-40.7387,175.1222
+Upper Waingawa Road,,Masterton,12,Wellington,back road,sealed,0.5,0,1,1,Fonterra Pahiatua,-40.8939,175.5422
+Arcus Road,,Carterton,5,Wellington,street,gravel,0.5,0.5,1,1,Fonterra Pahiatua,-41.0149,175.4694
+North Road,,Eketāhuna,13,Wellington,back road,sealed,0.5,0,1,1,Fonterra Pahiatua,-40.7618,175.681
+Hilton Road,,Carterton,2,Wellington,back road,sealed,0.4,0,1,1,Fonterra Pahiatua,-41.0429,175.5153
+South Soldiers Settlement Road,,Featherston,5,Wellington,back road,sealed,0.4,0,1,1,Fonterra Pahiatua,-41.1586,175.304
+Moroa Road,,Greytown,5,Wellington,back road,sealed,0.4,0,1,1,Fonterra Pahiatua,-41.1191,175.4342
+Te Weraiti Road,,Masterton,5,Wellington,local main road,sealed,0.4,0,1,1,Fonterra Pahiatua,-40.9646,175.7194
+Johnsons Road,,Carterton,3,Wellington,back road,gravel,0.4,0.4,1,1,Fonterra Pahiatua,-41.0469,175.5378
+Borlase Road,,Greytown,5,Wellington,street,gravel,0.4,0.4,1,1,Fonterra Pahiatua,-41.0745,175.5159
+Ludlam Street,SH 2,Featherston,0,Wellington,state highway,sealed,0.3,0,1,1,Fonterra Pahiatua,-41.1151,175.3172
+Hinau Gully Road,,Carterton,6,Wellington,back road,sealed,0.3,0,1,1,Fonterra Pahiatua,-40.9763,175.4976
+Carters Line,,Masterton,6,Wellington,back road,sealed,0.3,0,1,1,Fonterra Pahiatua,-41.004,175.6364
+Richmond Road,,Carterton,1,Wellington,back road,sealed,0.3,0,1,1,Fonterra Pahiatua,-41.0335,175.5308
+Bartons Road,,Featherston,4,Wellington,back road,gravel,0.3,0.3,1,1,Fonterra Pahiatua,-41.1415,175.2948
+Norana Road,,Upper Hutt,4,Wellington,street,sealed,0.3,0,1,1,Fonterra Longburn,-41.102,175.1053
+Te Rata Road,,Martinborough,27,Wellington,back road,part gravel,0.3,0.2,1,1,Fonterra Pahiatua,-41.3765,175.2114
+Rural View Way,,Upper Hutt,4,Wellington,back road,sealed,0.2,0,1,1,Fonterra Longburn,-41.108,175.1137
+Swamp Road,,Te Horo Beach,3,Wellington,back road,sealed,0.1,0,1,1,Fonterra Longburn,-40.7864,175.1231
+Opaki Kaiparoro Road,,Masterton,14,Wellington,back road,sealed,0.1,0,1,1,Fonterra Pahiatua,-40.8256,175.6652
+Toi Street,,Ōtaki Beach,0,Wellington,street,sealed,0.1,0,1,1,Fonterra Longburn,-40.7392,175.1235
+Glenmorven Road,,Greytown,6,Wellington,back road,sealed,0,0,1,1,Fonterra Pahiatua,-41.1328,175.4628
+SH 58,,Porirua,7,Wellington,state highway,sealed,0,0,1,1,Fonterra Longburn,-41.1131,174.919
+McDougal Grove,,Lower Hutt,8,Wellington,state highway,sealed,0,0,1,1,Fonterra Longburn,-41.1578,174.975
+Kaitoke Loop Road,,Upper Hutt,9,Wellington,back road,sealed,0,0,1,1,Fonterra Pahiatua,-41.0832,175.1678
+Mc Dougall Grove,,Lower Hutt,8,Wellington,state highway,sealed,0,0,1,1,Fonterra Longburn,-41.1576,174.9755
+Haywards Hill Interchange,,Lower Hutt,8,Wellington,state highway,sealed,0,0,1,1,Fonterra Longburn,-41.1578,174.9749

@@ -1,0 +1,649 @@
+road,ref,near,near_km,region,type,surface,km,km_gravel,sheds,sheds_with_estimates,towards,lat,lon
+Scarborough Road,,Pahiatua,2,Manawatū-Whanganui,back road,sealed,7.1,0,366,366,Fonterra Pahiatua,-40.4477,175.817
+Pahiatua Mangahao Road,,Pahiatua,1,Manawatū-Whanganui,main road,sealed,5.6,0,346,346,Fonterra Pahiatua,-40.4478,175.8301
+Mangahao Road,,Pahiatua,0,Manawatū-Whanganui,main road,sealed,0.8,0,346,346,Fonterra Pahiatua,-40.4531,175.84
+Pahiatua Bridge,,Pahiatua,1,Manawatū-Whanganui,main road,sealed,0.1,0,346,346,Fonterra Pahiatua,-40.4483,175.831
+Reserve Road,,Longburn,0,Manawatū-Whanganui,local main road,sealed,1.4,0,197,197,Fonterra Longburn,-40.3795,175.5465
+State Highway 2,SH 2,Pahiatua,2,Manawatū-Whanganui,state highway,sealed,47,0,180,180,Fonterra Pahiatua,-40.4392,175.8499
+Main Street,SH 2,Pahiatua,1,Manawatū-Whanganui,state highway,sealed,2,0,180,180,Fonterra Pahiatua,-40.4465,175.8455
+State Highway 56,SH 56,Longburn,0,Manawatū-Whanganui,state highway,sealed,8,0,177,177,Fonterra Longburn,-40.3816,175.548
+Masterton Road,SH 2,Woodville,6,Manawatū-Whanganui,state highway,sealed,5.7,0,168,168,Fonterra Pahiatua,-40.3893,175.8858
+Number 1 Line Longburn,,Longburn,1,Manawatū-Whanganui,main road,sealed,5.3,0,166,166,Fonterra Longburn,-40.3709,175.5399
+Rongotea Road,,Longburn,2,Manawatū-Whanganui,local main road,sealed,17.8,0,163,163,Fonterra Longburn,-40.3648,175.5512
+Range Road,,Woodville,3,Manawatū-Whanganui,back road,sealed,2.5,0,150,150,Fonterra Pahiatua,-40.3599,175.8862
+Priest Road,,Woodville,3,Manawatū-Whanganui,back road,sealed,1.2,0,150,150,Fonterra Pahiatua,-40.3655,175.874
+Nelson Street,,Woodville,1,Manawatū-Whanganui,back road,sealed,0.6,0,149,149,Fonterra Pahiatua,-40.3447,175.8785
+State Highway 2,SH 2,Woodville,3,Manawatū-Whanganui,state highway,sealed,44.6,0,127,127,Fonterra Pahiatua,-40.3372,175.8966
+Napier Road,SH 2,Woodville,1,Manawatū-Whanganui,state highway,sealed,1.4,0,127,127,Fonterra Pahiatua,-40.341,175.8819
+Main Street,SH 2,Eketāhuna,1,Manawatū-Whanganui,state highway,sealed,0.7,0,127,127,Fonterra Pahiatua,-40.6414,175.706
+Newman Road,SH 2,Eketāhuna,1,Manawatū-Whanganui,state highway,sealed,0.7,0,127,127,Fonterra Pahiatua,-40.6375,175.7102
+Rangitāne Road,SH 56,Longburn,7,Manawatū-Whanganui,state highway,sealed,2.7,0,99,99,Fonterra Longburn,-40.413,175.4795
+Ōpiki Road,SH 56,Tokomaru,6,Manawatū-Whanganui,state highway,sealed,10.3,0,97,97,Fonterra Longburn,-40.4402,175.461
+SH 56,,Tokomaru,5,Manawatū-Whanganui,state highway,sealed,0.1,0,97,97,Fonterra Longburn,-40.435,175.4694
+Heads Road,,Putiki,3,Manawatū-Whanganui,main road,sealed,2.1,0,94,94,Open Country Whanganui,-39.9481,175.0219
+Beach Road,,Putiki,3,Manawatū-Whanganui,back road,sealed,0.1,0,94,94,Open Country Whanganui,-39.9488,175.0222
+Imlay Place,,Putiki,3,Manawatū-Whanganui,back road,sealed,0.1,0,94,94,Open Country Whanganui,-39.949,175.023
+Denmark Street,,Dannevirke,1,Manawatū-Whanganui,local main road,sealed,0.9,0,86,86,Fonterra Pahiatua,-40.2116,176.0954
+Allardice Street,,Dannevirke,0,Manawatū-Whanganui,local main road,sealed,0.4,0,86,86,Fonterra Pahiatua,-40.2097,176.1012
+Stanley Street,SH 2,Dannevirke,1,Manawatū-Whanganui,state highway,sealed,0.1,0,86,86,Fonterra Pahiatua,-40.2124,176.0912
+Edinburgh Street,,Dannevirke,1,Manawatū-Whanganui,local main road,sealed,0,0,86,86,Fonterra Pahiatua,-40.2126,176.0914
+High Street,SH 2,Dannevirke,1,Manawatū-Whanganui,state highway,sealed,2.6,0,83,83,Fonterra Pahiatua,-40.2068,176.1064
+Kairanga Bunnythorpe Road,SH 54,Longburn,4,Manawatū-Whanganui,state highway,sealed,11.3,0,77,77,Fonterra Longburn,-40.3481,175.5318
+Rangiotū Road,,Longburn,7,Manawatū-Whanganui,main road,sealed,15.3,0,72,72,Fonterra Longburn,-40.4142,175.4755
+State Highway 57,SH 57,Shannon,4,Manawatū-Whanganui,state highway,sealed,13,0,67,67,Fonterra Longburn,-40.5171,175.45
+Plimmer Terrace,SH 57,Shannon,0,Manawatū-Whanganui,state highway,sealed,0.7,0,61,61,Fonterra Longburn,-40.5446,175.4142
+Margaret Street,SH 57,Shannon,1,Manawatū-Whanganui,state highway,sealed,0.8,0,50,50,Fonterra Longburn,-40.5547,175.4099
+Ballance Street,SH 57,Shannon,0,Manawatū-Whanganui,state highway,sealed,0.5,0,50,50,Fonterra Longburn,-40.5506,175.4147
+State Highway 3,SH 3,Putiki,0,Manawatū-Whanganui,state highway,sealed,37.3,0,49,49,Open Country Whanganui,-39.9464,175.0479
+SH 3,,Putiki,1,Manawatū-Whanganui,state highway,sealed,0.1,0,49,49,Open Country Whanganui,-39.9417,175.042
+Putiki Roundabout,SH 3,Putiki,0,Manawatū-Whanganui,state highway,sealed,0,0,49,49,Open Country Whanganui,-39.9483,175.051
+Milson Line,SH 54,Bunnythorpe,5,Manawatū-Whanganui,state highway,sealed,4.4,0,46,46,Fonterra Longburn,-40.3093,175.5891
+Camerons Line,SH 54,Feilding,6,Manawatū-Whanganui,state highway,sealed,4.7,0,43,43,Fonterra Longburn,-40.2794,175.5551
+Abbot Street,,Putiki,2,Manawatū-Whanganui,local main road,sealed,0.8,0,43,43,Open Country Whanganui,-39.9466,175.0236
+Arapaepae Road,SH 57,Levin,5,Manawatū-Whanganui,state highway,sealed,4.7,0,41,41,Fonterra Longburn,-40.5986,175.3373
+Waughs Road,SH 54,Feilding,3,Manawatū-Whanganui,state highway,sealed,1.8,0,40,40,Fonterra Longburn,-40.2445,175.586
+East Street,,Feilding,1,Manawatū-Whanganui,main road,sealed,1.5,0,39,39,Fonterra Longburn,-40.2325,175.5735
+Kimbolton Road,SH 54,Feilding,1,Manawatū-Whanganui,state highway,sealed,27.8,0,38,38,Fonterra Longburn,-40.2201,175.5777
+Alma Road,,Putiki,2,Manawatū-Whanganui,local main road,sealed,1.2,0,37,37,Open Country Whanganui,-39.9404,175.0276
+Green Road,,Rongotea,6,Manawatū-Whanganui,local main road,sealed,4.9,0,35,35,Fonterra Longburn,-40.3017,175.4915
+Thames Street,,Rongotea,1,Manawatū-Whanganui,local main road,sealed,0.9,0,35,35,Fonterra Longburn,-40.2943,175.4307
+Arapaepae South Road,SH 57,Levin,2,Manawatū-Whanganui,state highway,sealed,5.2,0,34,34,Fonterra Longburn,-40.6437,175.2927
+State Highway 1,SH 1,Ōhau,1,Manawatū-Whanganui,state highway,sealed,10.3,0,33,33,Fonterra Longburn,-40.6531,175.2551
+Kimberley Road,SH 57,Ōhau,2,Manawatū-Whanganui,state highway,sealed,2.1,0,33,33,Fonterra Longburn,-40.6487,175.2622
+State Highway 3,SH 3,Feilding,7,Manawatū-Whanganui,state highway,sealed,9.7,0,32,32,Fonterra Longburn,-40.2695,175.511
+Douglas Square,,Rongotea,0,Manawatū-Whanganui,local main road,sealed,0.1,0,29,29,Fonterra Longburn,-40.2925,175.4253
+Great North Road,SH 3,Kai Iwi Beach,4,Manawatū-Whanganui,state highway,sealed,27,0,25,25,Open Country Whanganui,-39.8521,174.9329
+London Street,SH 3,Whanganui,2,Manawatū-Whanganui,state highway,sealed,1.5,0,25,25,Open Country Whanganui,-39.9331,175.0284
+Moore Avenue,,Whanganui,2,Manawatū-Whanganui,street,sealed,0.4,0,25,25,Open Country Whanganui,-39.9386,175.0286
+Smithfield Road,,Whanganui,2,Manawatū-Whanganui,back road,sealed,0.3,0,25,25,Open Country Whanganui,-39.9357,175.0272
+State Highway 1,SH 1;SH 3,Sanson,1,Manawatū-Whanganui,state highway,sealed,55,0,24,24,Fonterra Longburn,-40.2128,175.4119
+Dundas Road,SH 3;SH 1,Sanson,0,Manawatū-Whanganui,state highway,sealed,1.2,0,24,24,Fonterra Longburn,-40.2202,175.4244
+Wanganui Road,,Rātana,7,Manawatū-Whanganui,state highway,sealed,14,0,22,22,Open Country Whanganui,-40.0521,175.2601
+Pinfold Road,,Woodville,1,Manawatū-Whanganui,local main road,sealed,9.5,0,22,22,Fonterra Pahiatua,-40.34,175.8801
+Pioneer Highway,SH 56,Palmerston North,2,Manawatū-Whanganui,state highway,sealed,3.5,0,20,20,Fonterra Longburn,-40.3644,175.5931
+Main Street,SH 3,Palmerston North,1,Manawatū-Whanganui,state highway,sealed,3.2,0,20,20,Fonterra Longburn,-40.3614,175.5999
+Bridge Street,SH 1;SH 3,Bulls,0,Manawatū-Whanganui,state highway,sealed,1.3,0,20,20,Fonterra Longburn,-40.175,175.3849
+Rangitīkei River Bridge,SH 1;SH 3,Ōhakea,1,Manawatū-Whanganui,state highway,sealed,0.5,0,20,20,Fonterra Longburn,-40.1902,175.3884
+Pitt Street,,Palmerston North,0,Manawatū-Whanganui,main road,sealed,0.3,0,20,20,Fonterra Longburn,-40.3588,175.6072
+Ōhakea Roundabout,SH 1;SH 3,Ōhakea,1,Manawatū-Whanganui,state highway,unknown,0,0,20,20,Fonterra Longburn,-40.1993,175.3924
+Coppermine Road,,Woodville,9,Manawatū-Whanganui,local main road,sealed,0.6,0,16,16,Fonterra Pahiatua,-40.2636,175.9179
+Himatangi Block Road,,Foxton,11,Manawatū-Whanganui,back road,sealed,9.2,0,15,15,Fonterra Longburn,-40.4128,175.3923
+Apiti Road,,Kimbolton,2,Manawatū-Whanganui,local main road,sealed,6,0,15,15,Fonterra Longburn,-40.0418,175.7871
+State Highway 41,SH 41,Taumarunui,9,Manawatū-Whanganui,state highway,sealed,5.7,0,15,15,Open Country Mokai,-38.8928,175.3707
+High Street,SH 1,Bulls,0,Manawatū-Whanganui,state highway,sealed,2,0,15,15,Fonterra Longburn,-40.1749,175.3841
+Parewanui Road,,Bulls,1,Manawatū-Whanganui,local main road,sealed,17.2,0,14,14,Fonterra Longburn,-40.1812,175.3714
+Top Grass Road,,Woodville,11,Manawatū-Whanganui,local main road,sealed,16.8,0,14,14,Fonterra Pahiatua,-40.2493,175.9238
+Calico Line,,Marton,1,Manawatū-Whanganui,main road,sealed,3.4,0,14,14,Open Country Whanganui,-40.0641,175.3856
+Russell Street,SH 1,Foxton,1,Manawatū-Whanganui,state highway,sealed,0.8,0,14,14,Fonterra Longburn,-40.4669,175.2879
+Skerman Street,,Marton,1,Manawatū-Whanganui,local main road,sealed,0.7,0,14,14,Open Country Whanganui,-40.0622,175.374
+Bond Street,,Marton,1,Manawatū-Whanganui,local main road,sealed,0.5,0,14,14,Open Country Whanganui,-40.062,175.3741
+Levin Road,SH 1,Foxton,1,Manawatū-Whanganui,state highway,sealed,3.8,0,13,13,Fonterra Longburn,-40.4817,175.2818
+Johnston Street,SH 1,Foxton,0,Manawatū-Whanganui,state highway,sealed,1.1,0,13,13,Fonterra Longburn,-40.4733,175.2857
+Moutoa Floodway Bridge (Whirokino),SH 1,Foxton,4,Manawatū-Whanganui,state highway,sealed,0.6,0,13,13,Fonterra Longburn,-40.5078,175.2803
+Oroua Valley Road,,Kimbolton,6,Manawatū-Whanganui,local main road,sealed,11.7,0,12,12,Fonterra Longburn,-40.0276,175.8324
+State Highway 1,SH 1,Foxton,6,Manawatū-Whanganui,state highway,sealed,8.3,0,12,12,Fonterra Longburn,-40.5231,175.2761
+Tāne Road,,Tokomaru,3,Manawatū-Whanganui,back road,sealed,5.7,0,12,12,Fonterra Longburn,-40.4494,175.4886
+Ingestre Street,,Whanganui,1,Manawatū-Whanganui,main road,sealed,1.3,0,12,12,Open Country Whanganui,-39.9279,175.0501
+Somme Parade,,Whanganui,1,Manawatū-Whanganui,main road,sealed,0.5,0,12,12,Open Country Whanganui,-39.9243,175.0518
+Jackson Street,,Whanganui,2,Manawatū-Whanganui,local main road,sealed,0.5,0,12,12,Open Country Whanganui,-39.938,175.0355
+Purnell Street,,Whanganui,1,Manawatū-Whanganui,main road,sealed,0.4,0,12,12,Open Country Whanganui,-39.9348,175.0388
+Dublin Street Bridge,,Whanganui,1,Manawatū-Whanganui,main road,sealed,0.3,0,12,12,Open Country Whanganui,-39.9209,175.0507
+Manawatu Bridge (Whirokino),SH 1,Foxton,4,Manawatū-Whanganui,state highway,sealed,0.2,0,12,12,Fonterra Longburn,-40.5133,175.2778
+SH 4,,Whanganui,1,Manawatū-Whanganui,state highway,sealed,0,0,12,12,Open Country Whanganui,-39.92,175.0545
+State Highway 4,SH 4,Taumarunui,8,Manawatū-Whanganui,state highway,sealed,26,0,11,11,Open Country Mokai,-38.9132,175.3425
+Napier Road,SH 3,Palmerston North,4,Manawatū-Whanganui,state highway,sealed,12.5,0,11,11,Fonterra Longburn,-40.3396,175.6481
+Main Drain Road,,Tokomaru,8,Manawatū-Whanganui,back road,sealed,8.8,0,11,11,Fonterra Longburn,-40.4213,175.4458
+Campbell Road,,Bunnythorpe,2,Manawatū-Whanganui,main road,sealed,5.1,0,11,11,Fonterra Longburn,-40.2689,175.6152
+Hamua Hukanui Road,,Eketāhuna,10,Manawatū-Whanganui,back road,sealed,4.6,0,11,11,Fonterra Pahiatua,-40.5589,175.7401
+Anzac Parade,SH 4,Whanganui,4,Manawatū-Whanganui,state highway,sealed,2.8,0,11,11,Open Country Whanganui,-39.9031,175.0676
+Riverbank Road,SH 4,Whanganui,4,Manawatū-Whanganui,state highway,sealed,2,0,11,11,Open Country Whanganui,-39.9008,175.0708
+The Square,,Palmerston North,0,Manawatū-Whanganui,back road,sealed,0.3,0,11,11,Fonterra Longburn,-40.3567,175.6129
+Church Street,,Palmerston North,0,Manawatū-Whanganui,back road,sealed,0.3,0,11,11,Fonterra Longburn,-40.3589,175.6084
+Taonui Road,,Bunnythorpe,4,Manawatū-Whanganui,local main road,part gravel,16.8,1,10,10,Fonterra Longburn,-40.2449,175.6142
+Sheehan Street,,Shannon,0,Manawatū-Whanganui,local main road,sealed,0.7,0,10,10,Fonterra Longburn,-40.5433,175.4117
+Bridge Street,,Eketāhuna,0,Manawatū-Whanganui,back road,sealed,0.4,0,10,10,Fonterra Pahiatua,-40.6453,175.7002
+State Highway 4,SH 4,Whanganui,7,Manawatū-Whanganui,state highway,sealed,74.7,0,9,9,Open Country Whanganui,-39.8839,175.1052
+Tennent Drive,SH 57,Palmerston North,2,Manawatū-Whanganui,state highway,sealed,13.5,0,9,9,Fonterra Longburn,-40.3748,175.6243
+North Road,,Eketāhuna,3,Manawatū-Whanganui,back road,sealed,6.2,0,9,9,Fonterra Pahiatua,-40.6239,175.7019
+Ballance Road,,Pahiatua,5,Manawatū-Whanganui,back road,sealed,4.4,0,9,9,Fonterra Pahiatua,-40.4358,175.79
+Fitzherbert Avenue,,Palmerston North,2,Manawatū-Whanganui,main road,sealed,1.8,0,9,9,Fonterra Longburn,-40.3702,175.6219
+Stanly Street,,Eketāhuna,1,Manawatū-Whanganui,back road,sealed,1.3,0,9,9,Fonterra Pahiatua,-40.6529,175.6988
+Ferguson Street,,Palmerston North,0,Manawatū-Whanganui,main road,sealed,0.4,0,9,9,Fonterra Longburn,-40.3601,175.6122
+Cheltenham Hunterville Road,SH 54,Feilding,13,Manawatū-Whanganui,state highway,sealed,28.1,0,8,8,Fonterra Longburn,-40.1293,175.6497
+Foxton - Shannon Road,,Shannon,2,Manawatū-Whanganui,local main road,sealed,10.1,0,8,8,Fonterra Longburn,-40.5295,175.4038
+Laws Road,,Dannevirke,3,Manawatū-Whanganui,local main road,sealed,8.1,0,8,8,Fonterra Pahiatua,-40.2049,176.0611
+Bluff Road,,Woodville,6,Manawatū-Whanganui,back road,sealed,8.2,0,7,7,Fonterra Pahiatua,-40.3799,175.9105
+Makomako Road,,Pahiatua,5,Manawatū-Whanganui,main road,sealed,8,0,7,7,Fonterra Pahiatua,-40.4362,175.7897
+Maharahara Road,,Dannevirke,6,Manawatū-Whanganui,back road,sealed,7.3,0,7,7,Fonterra Pahiatua,-40.2403,176.0352
+Parapara Road,SH 4,Raetihi,0,Manawatū-Whanganui,state highway,sealed,5.4,0,7,7,Open Country Whanganui,-39.4297,175.2818
+Kakariki Road,,Eketāhuna,9,Manawatū-Whanganui,back road,sealed,5,0,7,7,Fonterra Pahiatua,-40.5682,175.6919
+Campion Road,,Rongotea,5,Manawatū-Whanganui,local main road,sealed,4.4,0,7,7,Fonterra Longburn,-40.2749,175.3722
+Gundries Road,,Norsewood,3,Manawatū-Whanganui,back road,sealed,2.5,0,7,7,Fonterra Pahiatua,-40.0823,176.1848
+Santoft Road,,Marton,6,Manawatū-Whanganui,back road,sealed,12.4,0,6,6,Open Country Whanganui,-40.1088,175.322
+Raumai Road,,Ōhakea,4,Manawatū-Whanganui,back road,part gravel,10.6,1,6,6,Fonterra Longburn,-40.1943,175.3331
+Fern Flats Road,,Marton,4,Manawatū-Whanganui,back road,sealed,8.8,0,6,6,Open Country Whanganui,-40.0485,175.3417
+Poplar Road,,Tokomaru,5,Manawatū-Whanganui,back road,sealed,8,0,6,6,Fonterra Longburn,-40.4435,175.4588
+Putorino Road,,Hunterville,8,Manawatū-Whanganui,back road,sealed,7.7,0.2,6,6,Open Country Whanganui,-39.9966,175.526
+Kuku Beach Road,,Ōhau,2,Manawatū-Whanganui,back road,sealed,6.7,0,6,6,Fonterra Longburn,-40.6797,175.2376
+Kohinui Road,,Pahiatua,4,Manawatū-Whanganui,back road,sealed,6.6,0,6,6,Fonterra Pahiatua,-40.4218,175.867
+Tamaki River Road,,Dannevirke,4,Manawatū-Whanganui,back road,sealed,5.4,0,6,6,Fonterra Pahiatua,-40.2127,176.0523
+Kaitawa Road,,Pahiatua,1,Manawatū-Whanganui,back road,sealed,5.3,0,6,6,Fonterra Pahiatua,-40.4649,175.848
+Springs Road,,Shannon,3,Manawatū-Whanganui,back road,sealed,4.5,0,6,6,Fonterra Longburn,-40.5249,175.3875
+Himatangi Beach Road,,Hīmatangi Beach,7,Manawatū-Whanganui,local main road,sealed,4.4,0,6,6,Fonterra Longburn,-40.3912,175.3144
+Waikawa Beach Road,,Manakau,2,Manawatū-Whanganui,local main road,sealed,3.7,0,6,6,Fonterra Longburn,-40.7037,175.194
+Tayforth Road,,Whanganui,5,Manawatū-Whanganui,local main road,sealed,2.5,0,6,6,Open Country Whanganui,-39.9134,174.997
+Whenuahou Road,,Norsewood,4,Manawatū-Whanganui,back road,sealed,2.3,0,6,6,Fonterra Pahiatua,-40.05,176.2517
+Leen Road,,Rongotea,3,Manawatū-Whanganui,back road,sealed,2.2,0,6,6,Fonterra Longburn,-40.3013,175.4524
+Tavistock Road,,Levin,6,Manawatū-Whanganui,back road,sealed,2,0,6,6,Fonterra Longburn,-40.589,175.337
+Cullen Street,,Eketāhuna,2,Manawatū-Whanganui,back road,sealed,1.4,0,6,6,Fonterra Pahiatua,-40.6579,175.6868
+Fox Road,,Whanganui,3,Manawatū-Whanganui,local main road,sealed,1.2,0,6,6,Open Country Whanganui,-39.9318,175.0204
+Mosston Road,,Whanganui,4,Manawatū-Whanganui,local main road,sealed,1,0,6,6,Open Country Whanganui,-39.9204,175.012
+Tiraumea Road,,Pahiatua,1,Manawatū-Whanganui,back road,sealed,0.9,0,6,6,Fonterra Pahiatua,-40.4608,175.839
+Totara Street,,Whanganui,3,Manawatū-Whanganui,main road,sealed,0.8,0,6,6,Open Country Whanganui,-39.9354,175.0163
+Puriri Street,,Putiki,3,Manawatū-Whanganui,local main road,sealed,0.6,0,6,6,Open Country Whanganui,-39.9411,175.0218
+Fitzherbert Avenue,,Whanganui,3,Manawatū-Whanganui,main road,sealed,0.2,0,6,6,Open Country Whanganui,-39.932,175.0205
+Mara Street,,Pahiatua,4,Manawatū-Whanganui,back road,sealed,0.2,0,6,6,Fonterra Pahiatua,-40.4236,175.8663
+Pohangina Road,,Ashhurst,4,Manawatū-Whanganui,local main road,part gravel,17.2,1,5,5,Fonterra Longburn,-40.2538,175.7629
+State Highway 30,SH 30,Maniaiti / Benneydale,18,Manawatū-Whanganui,state highway,sealed,9.6,0,5,5,Open Country Mokai,-38.4959,175.5643
+Ruatangata Road,,Rātana,4,Manawatū-Whanganui,back road,part gravel,8.7,0.4,5,5,Open Country Whanganui,-40.0071,175.1733
+Mount Stewart Halcombe Road,,Sanson,6,Manawatū-Whanganui,back road,sealed,8.7,0,5,5,Fonterra Longburn,-40.2329,175.4889
+Makerua Road,SH 57,Tokomaru,0,Manawatū-Whanganui,state highway,sealed,8.5,0,5,5,Fonterra Longburn,-40.4748,175.5099
+Main South Road,,Kimbolton,16,Manawatū-Whanganui,back road,sealed,8.2,0,5,5,Fonterra Longburn,-39.9444,175.9022
+Kumeti Road,,Dannevirke,8,Manawatū-Whanganui,back road,sealed,5.6,0,5,5,Fonterra Pahiatua,-40.2013,175.9988
+Koputaroa Road,,Levin,7,Manawatū-Whanganui,back road,sealed,4.8,0,5,5,Fonterra Longburn,-40.5758,175.3403
+Waitohi Road,,Rongotea,1,Manawatū-Whanganui,back road,sealed,4.4,0,5,5,Fonterra Longburn,-40.283,175.4284
+Nireaha Hukanui Road,,Eketāhuna,5,Manawatū-Whanganui,back road,sealed,4,0,5,5,Fonterra Pahiatua,-40.6129,175.6632
+Dixons Line,,Bunnythorpe,1,Manawatū-Whanganui,back road,sealed,3.6,0,5,5,Fonterra Longburn,-40.2761,175.6396
+Kaimatarau Road,,Rongotea,4,Manawatū-Whanganui,back road,sealed,2.7,0,5,5,Fonterra Longburn,-40.3207,175.4456
+Magnussen Road,,Norsewood,4,Manawatū-Whanganui,back road,sealed,2.4,0,5,5,Fonterra Pahiatua,-40.0668,176.1727
+Cambridge Avenue,,Ashhurst,1,Manawatū-Whanganui,main road,sealed,2,0,5,5,Fonterra Longburn,-40.2831,175.7562
+York Street,,Ashhurst,1,Manawatū-Whanganui,local main road,unknown,0.5,0,5,5,Fonterra Longburn,-40.2983,175.7488
+Mersey Street,,Rongotea,0,Manawatū-Whanganui,street,sealed,0.3,0,5,5,Fonterra Longburn,-40.2909,175.4259
+Rongotea Square,,Rongotea,0,Manawatū-Whanganui,back road,sealed,0.2,0,5,5,Fonterra Longburn,-40.2924,175.426
+Whangaehu Village Road,,Rātana,3,Manawatū-Whanganui,back road,sealed,0.1,0,5,5,Open Country Whanganui,-40.0081,175.1692
+Watson Street,,Bulls,1,Manawatū-Whanganui,back road,sealed,0,0,5,5,Fonterra Longburn,-40.1702,175.3898
+Tangimoana Road,,Ōhakea,7,Manawatū-Whanganui,local main road,sealed,14.3,0,4,4,Fonterra Longburn,-40.2557,175.3438
+Kellow Road,,Rongotea,2,Manawatū-Whanganui,back road,sealed,11.8,0,4,4,Fonterra Longburn,-40.2893,175.3963
+Raetihi - Ohakune Road,,Raetihi,3,Manawatū-Whanganui,local main road,sealed,11.1,0,4,4,Open Country Whanganui,-39.4298,175.3196
+Matamau - Ormondville Road,,Norsewood,8,Manawatū-Whanganui,local main road,sealed,9.8,0,4,4,Fonterra Pahiatua,-40.1364,176.1635
+Lockwood Road,,Longburn,5,Manawatū-Whanganui,back road,sealed,9.7,0,4,4,Fonterra Longburn,-40.3725,175.4864
+Rapanui Road,,Whanganui,7,Manawatū-Whanganui,local main road,sealed,8.2,0,4,4,Open Country Whanganui,-39.8923,174.9894
+Ashhurst Road,,Bunnythorpe,0,Manawatū-Whanganui,main road,sealed,7.7,0,4,4,Fonterra Longburn,-40.2843,175.6334
+Nikau Road,,Pahiatua,9,Manawatū-Whanganui,local main road,sealed,7.6,0,4,4,Fonterra Pahiatua,-40.468,175.7376
+Ruawhata Road,,Woodville,6,Manawatū-Whanganui,back road,sealed,6.6,0,4,4,Fonterra Pahiatua,-40.3905,175.864
+Taikorea Road,,Rongotea,8,Manawatū-Whanganui,back road,sealed,4.2,0,4,4,Fonterra Longburn,-40.3648,175.4251
+Waitarere Beach Road,,Waitārere Beach,6,Manawatū-Whanganui,local main road,sealed,3.8,0,4,4,Fonterra Longburn,-40.5667,175.2646
+Parkville Road,,Eketāhuna,2,Manawatū-Whanganui,back road,sealed,3.5,0,4,4,Fonterra Pahiatua,-40.66,175.6826
+Whangaehu Beach Road,,Rātana,3,Manawatū-Whanganui,back road,sealed,3.3,0,4,4,Open Country Whanganui,-40.0123,175.1642
+Gorge Road,,Pahiatua,7,Manawatū-Whanganui,back road,sealed,2.9,0,4,4,Fonterra Pahiatua,-40.3988,175.8041
+Karere Road,,Longburn,3,Manawatū-Whanganui,back road,sealed,2.7,0,4,4,Fonterra Longburn,-40.3755,175.5089
+Smith Road,,Dannevirke,4,Manawatū-Whanganui,back road,sealed,2.6,0,4,4,Fonterra Pahiatua,-40.1832,176.0567
+Francis Road,,Whanganui,6,Manawatū-Whanganui,local main road,sealed,1.6,0,4,4,Open Country Whanganui,-39.9066,174.9899
+Otawhao Road,,Norsewood,5,Manawatū-Whanganui,back road,sealed,1.5,0,4,4,Fonterra Pahiatua,-40.044,176.2555
+Hopelands Road,,Woodville,8,Manawatū-Whanganui,back road,sealed,1.3,0,4,4,Fonterra Pahiatua,-40.3531,175.9535
+Kauangaroa Road,,Rātana,12,Manawatū-Whanganui,local main road,sealed,15.8,0,3,3,Open Country Whanganui,-39.9442,175.2544
+Mangaone Valley Road,,Pahiatua,8,Manawatū-Whanganui,back road,sealed,14.8,0,3,3,Fonterra Pahiatua,-40.5183,175.8788
+State Highway 4,SH 4,Raetihi,3,Manawatū-Whanganui,state highway,sealed,13,0,3,3,Open Country Whanganui,-39.3988,175.2873
+Number 2 Line,,Rātana,9,Manawatū-Whanganui,local main road,sealed,8.4,0,3,3,Open Country Whanganui,-39.9606,175.2047
+Wylie Road,,Hīmatangi Beach,4,Manawatū-Whanganui,back road,sealed,7.4,0,3,3,Fonterra Longburn,-40.386,175.2797
+Turakina Beach Road,,Rātana,2,Manawatū-Whanganui,local main road,sealed,7.1,0,3,3,Open Country Whanganui,-40.0513,175.1982
+Kopua Road,,Norsewood,2,Manawatū-Whanganui,back road,sealed,6.1,0,3,3,Fonterra Pahiatua,-40.0566,176.2295
+Rangitikei Line,SH 3,Bunnythorpe,6,Manawatū-Whanganui,state highway,sealed,6.1,0,3,3,Fonterra Longburn,-40.3092,175.5632
+Coulters Line,,Kimbolton,7,Manawatū-Whanganui,back road,sealed,5.5,0,3,3,Fonterra Longburn,-40.1081,175.722
+Kere Kere Road,,Shannon,6,Manawatū-Whanganui,back road,part gravel,5.3,0.9,3,3,Fonterra Longburn,-40.5304,175.3495
+Colyton Road,,Hiwinui,5,Manawatū-Whanganui,local main road,sealed,5.3,0,3,3,Fonterra Longburn,-40.2374,175.6601
+Nireaha Road,,Eketāhuna,2,Manawatū-Whanganui,back road,sealed,5.2,0,3,3,Fonterra Pahiatua,-40.6483,175.6851
+Muhunoa West Road,,Ōhau,0,Manawatū-Whanganui,back road,sealed,5.1,0,3,3,Fonterra Longburn,-40.6621,175.2496
+Umutaoroa Road,,Dannevirke,5,Manawatū-Whanganui,back road,sealed,4.9,0,3,3,Fonterra Pahiatua,-40.1595,176.0976
+Warrengate Road,,Rātana,6,Manawatū-Whanganui,local main road,sealed,4.4,0,3,3,Open Country Whanganui,-39.9836,175.1689
+Puke puke Road,,Hīmatangi Beach,8,Manawatū-Whanganui,back road,sealed,4.4,0,3,3,Fonterra Longburn,-40.3583,175.3253
+Hickford Road,,Foxton,3,Manawatū-Whanganui,back road,sealed,4.2,0,3,3,Fonterra Longburn,-40.4915,175.3141
+Tataramoa Road,,Dannevirke,8,Manawatū-Whanganui,back road,sealed,4.2,0,3,3,Fonterra Pahiatua,-40.148,176.1447
+Tororua Road,,Dannevirke,9,Manawatū-Whanganui,back road,sealed,4.1,0,3,3,Fonterra Pahiatua,-40.1351,176.1371
+Piripiri Road,,Dannevirke,5,Manawatū-Whanganui,back road,sealed,4,0,3,3,Fonterra Pahiatua,-40.1684,176.1182
+Jeffersons Line,,Marton,7,Manawatū-Whanganui,back road,sealed,3.8,0,3,3,Open Country Whanganui,-40.012,175.406
+Linton Drain Road,,Tokomaru,2,Manawatū-Whanganui,back road,sealed,3.7,0,3,3,Fonterra Longburn,-40.45,175.5093
+Oturoa Road,,Foxton,6,Manawatū-Whanganui,street,sealed,3.3,0,3,3,Fonterra Longburn,-40.5271,175.274
+Lake Road,,Hīmatangi Beach,7,Manawatū-Whanganui,back road,sealed,3.2,0,3,3,Fonterra Longburn,-40.373,175.3177
+Ngui Road,,Shannon,4,Manawatū-Whanganui,back road,sealed,3.1,0,3,3,Fonterra Longburn,-40.5105,175.4362
+Rosina Road,,Rongotea,6,Manawatū-Whanganui,back road,sealed,2.8,0,3,3,Fonterra Longburn,-40.2984,175.36
+Pukewhai Road,,Eketāhuna,12,Manawatū-Whanganui,back road,sealed,2.4,0,3,3,Fonterra Pahiatua,-40.5425,175.7405
+Sansons Road,,Rongotea,2,Manawatū-Whanganui,back road,sealed,2.1,0,3,3,Fonterra Longburn,-40.3143,175.4208
+Condoit Road,,Woodville,5,Manawatū-Whanganui,street,sealed,2.1,0,3,3,Fonterra Pahiatua,-40.321,175.9196
+Reid Line East,,Hiwinui,3,Manawatū-Whanganui,back road,sealed,2,0,3,3,Fonterra Longburn,-40.263,175.6638
+Pharazyn Street,,Feilding,2,Manawatū-Whanganui,back road,sealed,1.8,0,3,3,Fonterra Longburn,-40.2134,175.5844
+Summerhill Drive,,Palmerston North,3,Manawatū-Whanganui,main road,sealed,1.5,0,3,3,Fonterra Longburn,-40.3812,175.6299
+Guy Street,,Dannevirke,2,Manawatū-Whanganui,back road,sealed,1.3,0,3,3,Fonterra Pahiatua,-40.1886,176.1089
+McLean Street,SH 2,Woodville,1,Manawatū-Whanganui,state highway,sealed,0.9,0,3,3,Fonterra Pahiatua,-40.344,175.8644
+Pirimau Road,,Dannevirke,9,Manawatū-Whanganui,back road,sealed,0.9,0,3,3,Fonterra Pahiatua,-40.1377,176.152
+Septimus Street,,Eketāhuna,1,Manawatū-Whanganui,back road,sealed,0.9,0,3,3,Fonterra Pahiatua,-40.6529,175.6988
+Te Rehunga South Road,,Dannevirke,9,Manawatū-Whanganui,back road,sealed,0.8,0,3,3,Fonterra Pahiatua,-40.233,176.002
+Valley Road,SH 4,Raetihi,0,Manawatū-Whanganui,state highway,sealed,0.5,0,3,3,Open Country Whanganui,-39.4274,175.2819
+Queen Street,,Dannevirke,0,Manawatū-Whanganui,local main road,sealed,0.5,0,3,3,Fonterra Pahiatua,-40.2042,176.1015
+Allan Street,,Dannevirke,1,Manawatū-Whanganui,local main road,sealed,0.4,0,3,3,Fonterra Pahiatua,-40.2007,176.1029
+North Street,,Feilding,2,Manawatū-Whanganui,local main road,sealed,0.2,0,3,3,Fonterra Longburn,-40.2172,175.5832
+Rangiwahia Road,,Kimbolton,8,Manawatū-Whanganui,local main road,sealed,25.4,0,2,2,Fonterra Longburn,-39.9934,175.8082
+Taringamotu Road,,Taumarunui,8,Manawatū-Whanganui,local main road,sealed,11.8,0,2,2,Open Country Mokai,-38.8245,175.3199
+Makino Road,,Halcombe,10,Manawatū-Whanganui,back road,sealed,9.6,0,2,2,Fonterra Longburn,-40.1402,175.6073
+Jackson Road,,Woodville,10,Manawatū-Whanganui,back road,sealed,8.1,0,2,2,Fonterra Pahiatua,-40.3331,175.9862
+Ngapuke Road,,Taumarunui,15,Manawatū-Whanganui,local main road,sealed,7,0,2,2,Open Country Mokai,-38.8639,175.4332
+Ridge Road Central,,Pahiatua,5,Manawatū-Whanganui,back road,part gravel,6.9,6,2,2,Fonterra Pahiatua,-40.4673,175.7811
+Turakina Valley Road,,Rātana,6,Manawatū-Whanganui,local main road,sealed,6.6,0,2,2,Open Country Whanganui,-40.0271,175.2396
+Tremaine Avenue,,Palmerston North,3,Manawatū-Whanganui,main road,sealed,6.4,0,2,2,Fonterra Longburn,-40.3568,175.5716
+Mingaroa Road,,Bulls,4,Manawatū-Whanganui,back road,sealed,5.8,0,2,2,Fonterra Longburn,-40.167,175.4348
+Kiritaki Road,,Dannevirke,8,Manawatū-Whanganui,back road,sealed,5.1,0,2,2,Fonterra Pahiatua,-40.2491,176.0171
+Onepuhi Road,,Marton,5,Manawatū-Whanganui,back road,sealed,5,0,2,2,Open Country Whanganui,-40.0795,175.4316
+State Highway 1,SH 1,Hunterville,6,Manawatū-Whanganui,state highway,sealed,4.9,0,2,2,Fonterra Longburn,-39.9124,175.6362
+Taipo Road,,Rongotea,6,Manawatū-Whanganui,back road,sealed,4.9,0,2,2,Fonterra Longburn,-40.2905,175.4963
+Motuiti Road,,Foxton,8,Manawatū-Whanganui,back road,sealed,4.7,0,2,2,Fonterra Longburn,-40.4667,175.3717
+South Road No. 2,,Eketāhuna,5,Manawatū-Whanganui,back road,sealed,4.6,0,2,2,Fonterra Pahiatua,-40.666,175.654
+Hokio Beach Road,,Levin,2,Manawatū-Whanganui,local main road,sealed,4.3,0,2,2,Fonterra Longburn,-40.6287,175.2654
+Ellison Road,,Norsewood,3,Manawatū-Whanganui,back road,sealed,4.3,0.1,2,2,Fonterra Pahiatua,-40.0539,176.1845
+Ashlea Road,,Tokomaru,3,Manawatū-Whanganui,street,part gravel,4.3,0.7,2,2,Fonterra Longburn,-40.4717,175.4821
+Pyke Road,,Tokomaru,11,Manawatū-Whanganui,back road,sealed,4.2,0,2,2,Fonterra Longburn,-40.4029,175.4217
+Ngaio Road,,Sanson,4,Manawatū-Whanganui,back road,sealed,4,0,2,2,Fonterra Longburn,-40.188,175.4559
+Priest Road,,Eketāhuna,5,Manawatū-Whanganui,back road,sealed,3.9,0,2,2,Fonterra Pahiatua,-40.6434,175.6487
+Kumeroa Road,,Woodville,9,Manawatū-Whanganui,back road,sealed,3.9,0,2,2,Fonterra Pahiatua,-40.3577,175.9645
+River Road,,Woodville,9,Manawatū-Whanganui,back road,sealed,3.8,0,2,2,Fonterra Pahiatua,-40.4002,175.9247
+Tipapakuku Road,,Dannevirke,3,Manawatū-Whanganui,back road,sealed,3.8,0,2,2,Fonterra Pahiatua,-40.1962,176.1305
+Ngakonui - Ongarue Road,,Taumarunui,9,Manawatū-Whanganui,back road,sealed,3.7,0,2,2,Open Country Mokai,-38.8185,175.3203
+Roberts Line,,Bunnythorpe,2,Manawatū-Whanganui,local main road,sealed,3.7,0,2,2,Fonterra Longburn,-40.2936,175.6122
+Whirokino Road,,Shannon,6,Manawatū-Whanganui,back road,sealed,3.7,0,2,2,Fonterra Longburn,-40.5272,175.3479
+Hammond Road,,Rongotea,3,Manawatū-Whanganui,back road,sealed,3.6,0,2,2,Fonterra Longburn,-40.2663,175.416
+Tutaekara Road,,Pahiatua,10,Manawatū-Whanganui,local main road,sealed,3.6,0,2,2,Fonterra Pahiatua,-40.5212,175.7615
+Old West Road,SH 57,Palmerston North,5,Manawatū-Whanganui,state highway,sealed,3.4,0,2,2,Fonterra Longburn,-40.3948,175.6293
+Heatherlea East Road,,Levin,4,Manawatū-Whanganui,back road,sealed,3.4,0,2,2,Fonterra Longburn,-40.5938,175.3139
+Te Kakapo Valley Road,,Dannevirke,7,Manawatū-Whanganui,back road,sealed,3.3,0,2,2,Fonterra Pahiatua,-40.1448,176.0955
+Galpins Road,,Marton,8,Manawatū-Whanganui,street,sealed,3.3,0,2,2,Open Country Whanganui,-40.0016,175.3968
+Kingston Road,,Shannon,3,Manawatū-Whanganui,back road,sealed,3.2,0,2,2,Fonterra Longburn,-40.5321,175.4486
+Whakahoro Road,,Waikawa Beach,3,Manawatū-Whanganui,back road,gravel,3.2,3.2,2,2,Fonterra Longburn,-40.6905,175.1836
+Troup Road,,Woodville,5,Manawatū-Whanganui,back road,sealed,3.1,0,2,2,Fonterra Pahiatua,-40.3803,175.8698
+Woodlands Road,,Woodville,1,Manawatū-Whanganui,main road,sealed,3,0,2,2,Fonterra Pahiatua,-40.3308,175.8518
+Manawatu River Road,,Norsewood,5,Manawatū-Whanganui,back road,part gravel,3,1,2,2,Fonterra Pahiatua,-40.0397,176.1714
+Mangaroa Road,,Eketāhuna,5,Manawatū-Whanganui,back road,sealed,2.9,0,2,2,Fonterra Pahiatua,-40.6152,175.6538
+Beamish Road,,Koitiata,9,Manawatū-Whanganui,back road,sealed,2.9,0,2,2,Open Country Whanganui,-40.1245,175.2202
+Queen Street East,,Levin,1,Manawatū-Whanganui,main road,sealed,2.8,0,2,2,Fonterra Longburn,-40.628,175.301
+Paiaka Road,,Shannon,6,Manawatū-Whanganui,back road,sealed,2.8,0,2,2,Fonterra Longburn,-40.5596,175.3434
+Seafield Road,,Whanganui,7,Manawatū-Whanganui,back road,part gravel,2.8,1.3,2,2,Open Country Whanganui,-39.9093,174.9818
+Camp Road,,Longburn,5,Manawatū-Whanganui,local main road,sealed,2.8,0,2,2,Fonterra Longburn,-40.416,175.5906
+Totara Street,SH 4,Taumarunui,6,Manawatū-Whanganui,state highway,sealed,2.7,0,2,2,Open Country Mokai,-38.8926,175.3322
+Hoihere Road,,Longburn,7,Manawatū-Whanganui,back road,sealed,2.6,0,2,2,Fonterra Longburn,-40.3793,175.4585
+Weber Road,,Dannevirke,2,Manawatū-Whanganui,local main road,sealed,2.6,0,2,2,Fonterra Pahiatua,-40.2273,176.1025
+Grove Road,,Ashhurst,2,Manawatū-Whanganui,back road,sealed,2.5,0,2,2,Fonterra Longburn,-40.2793,175.7436
+Heretaunga Road,,Woodville,12,Manawatū-Whanganui,street,sealed,2.5,0,2,2,Fonterra Pahiatua,-40.2806,175.9859
+Aerodrome Road,,Dannevirke,2,Manawatū-Whanganui,street,sealed,2.3,0,2,2,Fonterra Pahiatua,-40.2231,176.0806
+Marahau Road,,Waitōtara,8,Manawatū-Whanganui,back road,sealed,2.3,0,2,2,Open Country Whanganui,-39.8223,174.8244
+Taylor Road,,Rongotea,5,Manawatū-Whanganui,street,sealed,2.2,0,2,2,Fonterra Longburn,-40.257,175.3887
+Main South Highway,SH 4,Taumarunui,3,Manawatū-Whanganui,state highway,sealed,2.2,0,2,2,Open Country Mokai,-38.8808,175.3023
+Taupō Quay,,Putiki,1,Manawatū-Whanganui,main road,sealed,2.1,0,2,2,Open Country Whanganui,-39.9407,175.0495
+Ongarue Stream Road,,Maniaiti / Benneydale,11,Manawatū-Whanganui,back road,sealed,2.1,0,2,2,Open Country Mokai,-38.6161,175.3252
+Wilson Road,,Ōhakea,2,Manawatū-Whanganui,back road,sealed,2.1,0,2,2,Fonterra Longburn,-40.2014,175.4072
+Buckley Road,,Shannon,3,Manawatū-Whanganui,back road,sealed,2.1,0,2,2,Fonterra Longburn,-40.5612,175.3889
+Takapu Road,,Manakau,2,Manawatū-Whanganui,back road,sealed,2,0,2,2,Fonterra Longburn,-40.712,175.189
+Forest Road,,Kimbolton,1,Manawatū-Whanganui,back road,sealed,2,0,2,2,Fonterra Longburn,-40.058,175.7663
+Makoura Road,,Kimbolton,12,Manawatū-Whanganui,back road,sealed,2,0,2,2,Fonterra Longburn,-39.973,175.8712
+Colyton Road,,Ashhurst,2,Manawatū-Whanganui,local main road,sealed,2,0,2,2,Fonterra Longburn,-40.2743,175.7454
+Thorburn Road,,Dannevirke,10,Manawatū-Whanganui,back road,sealed,1.9,0,2,2,Fonterra Pahiatua,-40.1807,175.9871
+Mangaramarama Road,,Pahiatua,2,Manawatū-Whanganui,back road,sealed,1.9,0,2,2,Fonterra Pahiatua,-40.4669,175.8542
+Tutaenui Road,,Marton,7,Manawatū-Whanganui,back road,sealed,1.8,0,2,2,Open Country Whanganui,-40.0059,175.3912
+Rangatira Road,,Hunterville,5,Manawatū-Whanganui,back road,sealed,1.8,0,2,2,Open Country Whanganui,-39.985,175.5675
+Soldiers Road,,Rongotea,6,Manawatū-Whanganui,back road,sealed,1.8,0,2,2,Fonterra Longburn,-40.2588,175.3664
+Post Office Road,,Pahiatua,7,Manawatū-Whanganui,back road,sealed,1.8,0,2,2,Fonterra Pahiatua,-40.3975,175.7917
+Speedy Road,,Sanson,3,Manawatū-Whanganui,street,sealed,1.8,0,2,2,Fonterra Longburn,-40.2413,175.4034
+Aranui Road,,Longburn,7,Manawatū-Whanganui,back road,sealed,1.8,0,2,2,Fonterra Longburn,-40.3243,175.5311
+Ngamoko Road,,Norsewood,4,Manawatū-Whanganui,back road,sealed,1.8,0,2,2,Fonterra Pahiatua,-40.0556,176.1759
+Makirikiri Road,,Dannevirke,2,Manawatū-Whanganui,back road,sealed,1.7,0,2,2,Fonterra Pahiatua,-40.2257,176.0969
+Fairbrother Road,,Dannevirke,11,Manawatū-Whanganui,street,part gravel,1.7,0.1,2,2,Fonterra Pahiatua,-40.2172,175.9666
+Armstrong Road,,Dannevirke,4,Manawatū-Whanganui,back road,sealed,1.7,0,2,2,Fonterra Pahiatua,-40.1786,176.0721
+Thompsons Road,,Pahiatua,9,Manawatū-Whanganui,back road,sealed,1.7,0,2,2,Fonterra Pahiatua,-40.4118,175.931
+Vinegar Hill Road,SH 54,Hunterville,5,Manawatū-Whanganui,state highway,sealed,1.6,0,2,2,Fonterra Longburn,-39.9245,175.6303
+Te Arakura Road,,Feilding,6,Manawatū-Whanganui,back road,sealed,1.6,0,2,2,Fonterra Longburn,-40.2798,175.5545
+Portal Street,,Whanganui,2,Manawatū-Whanganui,local main road,sealed,1.6,0,2,2,Open Country Whanganui,-39.9381,175.0688
+Kotare Road,,Dannevirke,9,Manawatū-Whanganui,street,gravel,1.6,1.6,2,2,Fonterra Pahiatua,-40.1292,176.1285
+Te Rehunga North Road,,Dannevirke,5,Manawatū-Whanganui,back road,sealed,1.6,0,2,2,Fonterra Pahiatua,-40.2082,176.0406
+Campbells Road,,Tokomaru,5,Manawatū-Whanganui,street,sealed,1.6,0,2,2,Fonterra Longburn,-40.4693,175.4512
+Reid Line West,,Feilding,4,Manawatū-Whanganui,back road,sealed,1.5,0,2,2,Fonterra Longburn,-40.1962,175.5814
+Rowe Road,,Rongotea,3,Manawatū-Whanganui,back road,sealed,1.5,0,2,2,Fonterra Longburn,-40.2665,175.4167
+Harrisons Line,,Ashhurst,1,Manawatū-Whanganui,back road,sealed,1.5,0,2,2,Fonterra Longburn,-40.2936,175.7431
+Vogel Street,SH 3,Woodville,0,Manawatū-Whanganui,state highway,sealed,1.4,0,2,2,Fonterra Pahiatua,-40.3367,175.8654
+Kopane Road,,Rongotea,5,Manawatū-Whanganui,street,sealed,1.4,0,2,2,Fonterra Longburn,-40.3156,175.4721
+Kaimatira Road,,Whanganui,5,Manawatū-Whanganui,back road,sealed,1.3,0,2,2,Open Country Whanganui,-39.8992,175.0899
+South Road No 1,,Eketāhuna,3,Manawatū-Whanganui,back road,gravel,1.2,1.2,2,2,Fonterra Pahiatua,-40.6684,175.6825
+Thompson Street,,Shannon,1,Manawatū-Whanganui,back road,sealed,1.2,0,2,2,Fonterra Longburn,-40.5455,175.4086
+Liverpool Street,,Levin,1,Manawatū-Whanganui,local main road,sealed,1.1,0,2,2,Fonterra Longburn,-40.6296,175.2805
+Lochmoigh Road,,Tokomaru,5,Manawatū-Whanganui,back road,sealed,1.1,0,2,2,Fonterra Longburn,-40.4278,175.5195
+Bartholomew Road,,Levin,1,Manawatū-Whanganui,local main road,sealed,1,0,2,2,Fonterra Longburn,-40.6286,175.2964
+Waitarere Hokio Road,,Waitārere Beach,4,Manawatū-Whanganui,back road,sealed,1,0,2,2,Fonterra Longburn,-40.5646,175.2391
+Riverdale Road,,Dannevirke,1,Manawatū-Whanganui,back road,sealed,0.9,0,2,2,Fonterra Pahiatua,-40.2077,176.1157
+Riddiford Road,,Longburn,2,Manawatū-Whanganui,street,gravel,0.9,0.9,2,2,Fonterra Longburn,-40.3686,175.5298
+The Avenue,SH 1,Levin,3,Manawatū-Whanganui,state highway,sealed,0.7,0,2,2,Fonterra Longburn,-40.5927,175.299
+Edwards Street,,Kimbolton,0,Manawatū-Whanganui,back road,sealed,0.7,0,2,2,Fonterra Longburn,-40.0592,175.7798
+Hillcrest Road,,Ashhurst,2,Manawatū-Whanganui,street,sealed,0.7,0,2,2,Fonterra Longburn,-40.2996,175.739
+Milner Road,,Rongotea,5,Manawatū-Whanganui,back road,sealed,0.6,0,2,2,Fonterra Longburn,-40.3323,175.4116
+Poro - O - Tarao Road,,Maniaiti / Benneydale,11,Manawatū-Whanganui,local main road,sealed,0.6,0,2,2,Open Country Mokai,-38.6096,175.3218
+McKenzie Street,,Levin,1,Manawatū-Whanganui,back road,sealed,0.5,0,2,2,Fonterra Longburn,-40.63,175.2732
+Kaitoki River Road,,Dannevirke,4,Manawatū-Whanganui,back road,sealed,0.5,0,2,2,Fonterra Pahiatua,-40.2423,176.1192
+Mako Mako Road,,Levin,1,Manawatū-Whanganui,local main road,sealed,0.4,0,2,2,Fonterra Longburn,-40.6292,175.2796
+Kaukahu Road,,Dannevirke,9,Manawatū-Whanganui,back road,sealed,0.3,0,2,2,Fonterra Pahiatua,-40.2276,175.996
+Christian Street,,Dannevirke,1,Manawatū-Whanganui,street,sealed,0.3,0,2,2,Fonterra Pahiatua,-40.206,176.1079
+City Bridge,,Whanganui,0,Manawatū-Whanganui,main road,sealed,0.2,0,2,2,Open Country Whanganui,-39.9352,175.0559
+Miller Street,,Dannevirke,2,Manawatū-Whanganui,local main road,sealed,0.2,0,2,2,Fonterra Pahiatua,-40.2242,176.1022
+George Street,,Dannevirke,1,Manawatū-Whanganui,street,sealed,0.1,0,2,2,Fonterra Pahiatua,-40.2076,176.1103
+State Highway 54,SH 54,Hunterville,6,Manawatū-Whanganui,state highway,sealed,0.1,0,2,2,Fonterra Longburn,-39.9337,175.6415
+Gaisford Road,,Dannevirke,12,Manawatū-Whanganui,street,sealed,0.1,0,2,2,Fonterra Pahiatua,-40.2816,175.9963
+Oxford Street,SH 1,Levin,1,Manawatū-Whanganui,state highway,sealed,0.1,0,2,2,Fonterra Longburn,-40.6289,175.2798
+Cambridge Street,,Levin,1,Manawatū-Whanganui,local main road,sealed,0.1,0,2,2,Fonterra Longburn,-40.6293,175.2804
+State Highway 3,SH 3,Woodville,1,Manawatū-Whanganui,state highway,sealed,0,0,2,2,Fonterra Pahiatua,-40.3326,175.8509
+Makomako Road,,Levin,1,Manawatū-Whanganui,back road,sealed,0,0,2,2,Fonterra Longburn,-40.6276,175.276
+Eastern Gateway Roundabout,,Woodville,1,Manawatū-Whanganui,state highway,sealed,0,0,2,2,Fonterra Pahiatua,-40.3323,175.8506
+River Road,SH 43,Ōhura,9,Manawatū-Whanganui,state highway,sealed,27.4,0,1,1,Open Country Mokai,-38.9172,175.0316
+State Highway 49,SH 49,Rangataua,7,Manawatū-Whanganui,state highway,sealed,22.4,0,1,1,Open Country Whanganui,-39.4753,175.518
+Whangaehu Valley Road,,Rangataua,19,Manawatū-Whanganui,local main road,sealed,15.5,0,1,1,Open Country Whanganui,-39.5993,175.4525
+Fields Track,,Rangataua,24,Manawatū-Whanganui,back road,sealed,11.2,0,1,1,Open Country Whanganui,-39.6384,175.3832
+Fitzherbert East Road,SH 57,Palmerston North,5,Manawatū-Whanganui,state highway,sealed,9.5,0,1,1,Fonterra Longburn,-40.3637,175.6649
+Tokorangi Road,,Halcombe,3,Manawatū-Whanganui,back road,sealed,7,0,1,1,Fonterra Longburn,-40.1165,175.4833
+Hinemoa Valley Road,,Pahiatua,5,Manawatū-Whanganui,back road,sealed,6.5,0,1,1,Fonterra Pahiatua,-40.4943,175.8773
+Pohangina Valley East Road,,Pohangina,4,Manawatū-Whanganui,local main road,sealed,6.4,0,1,1,Fonterra Longburn,-40.2078,175.789
+Table Flat Road,,Kimbolton,17,Manawatū-Whanganui,back road,sealed,6.2,0,1,1,Fonterra Longburn,-39.9533,175.9268
+Tohunga Road,SH 49,Ohakune,3,Manawatū-Whanganui,state highway,sealed,6,0,1,1,Open Country Whanganui,-39.396,175.3781
+Kelvin Grove Road,,Bunnythorpe,5,Manawatū-Whanganui,main road,sealed,5.7,0,1,1,Fonterra Longburn,-40.3185,175.6571
+Forest Road,,Tangimoana,5,Manawatū-Whanganui,back road,sealed,5.5,0,1,1,Fonterra Longburn,-40.2493,175.2578
+Valley Road,,Woodville,6,Manawatū-Whanganui,back road,sealed,5.4,0,1,1,Fonterra Pahiatua,-40.297,175.9167
+Maunga Road,,Dannevirke,7,Manawatū-Whanganui,back road,sealed,5.4,0,1,1,Fonterra Pahiatua,-40.1836,176.1801
+North Road,,Eketāhuna,11,Manawatū-Whanganui,back road,gravel,5.2,5.1,1,1,Fonterra Pahiatua,-40.7421,175.6877
+Opaki Kaiparoro Road,,Eketāhuna,7,Manawatū-Whanganui,back road,sealed,5.2,0,1,1,Fonterra Pahiatua,-40.7038,175.6661
+Rangitikei Valley Road,,Hunterville,7,Manawatū-Whanganui,back road,gravel,4.7,4.7,1,1,Fonterra Longburn,-39.989,175.6046
+Ōkuku Road,,Shannon,3,Manawatū-Whanganui,back road,sealed,4.6,0,1,1,Fonterra Longburn,-40.5244,175.4347
+Handley Road,,Kai Iwi Beach,1,Manawatū-Whanganui,local main road,part gravel,4.6,3.3,1,1,Open Country Whanganui,-39.876,174.8976
+Cheltenham Cross Road,,Halcombe,12,Manawatū-Whanganui,back road,sealed,4.6,0,1,1,Fonterra Longburn,-40.0802,175.6072
+Hikumutu Road,,Taumarunui,3,Manawatū-Whanganui,back road,sealed,4.4,0,1,1,Open Country Mokai,-38.9126,175.254
+Mangaraupiu Road,,Eketāhuna,9,Manawatū-Whanganui,back road,part gravel,4.4,3.5,1,1,Fonterra Pahiatua,-40.5866,175.6273
+Makokomiko Road,,Ōwhango,8,Manawatū-Whanganui,back road,part gravel,4.2,2.5,1,1,Open Country Mokai,-38.9317,175.3384
+Finnis Road,,Pohangina,2,Manawatū-Whanganui,back road,part gravel,3.7,3.3,1,1,Fonterra Longburn,-40.1639,175.7742
+Haynes Line,,Kimbolton,11,Manawatū-Whanganui,back road,sealed,3.6,0,1,1,Fonterra Longburn,-40.1019,175.6661
+Aokautere Drive,SH 57,Palmerston North,4,Manawatū-Whanganui,state highway,sealed,3.5,0,1,1,Fonterra Longburn,-40.3884,175.6371
+Kumuiti Road,,Rātana,15,Manawatū-Whanganui,street,gravel,3.5,3.5,1,1,Open Country Whanganui,-39.9342,175.2862
+Graham Road,,Dannevirke,9,Manawatū-Whanganui,street,sealed,3.4,0,1,1,Fonterra Pahiatua,-40.2624,176.0238
+Couper Road,,Rongotea,6,Manawatū-Whanganui,back road,sealed,3.3,0,1,1,Fonterra Longburn,-40.3496,175.4089
+Waione Road,,Maniaiti / Benneydale,12,Manawatū-Whanganui,back road,gravel,3.3,3.3,1,1,Open Country Mokai,-38.6299,175.3474
+Gladstone Road,,Levin,5,Manawatū-Whanganui,back road,sealed,3.2,0,1,1,Fonterra Longburn,-40.6579,175.3222
+Gillespies Line,,Palmerston North,5,Manawatū-Whanganui,local main road,sealed,3.2,0,1,1,Fonterra Longburn,-40.3293,175.5596
+Gorge Road,,Kimbolton,13,Manawatū-Whanganui,back road,gravel,3.2,3.2,1,1,Fonterra Longburn,-39.953,175.854
+Ridge Road South,,Pahiatua,11,Manawatū-Whanganui,back road,gravel,3.2,3.2,1,1,Fonterra Pahiatua,-40.509,175.7367
+Porewa Road,,Marton,8,Manawatū-Whanganui,back road,sealed,3.2,0,1,1,Open Country Whanganui,-40.0647,175.4754
+Adelaide Road,,Dannevirke,2,Manawatū-Whanganui,back road,sealed,2.9,0,1,1,Fonterra Pahiatua,-40.1936,176.0963
+Mangamaire Road,,Pahiatua,12,Manawatū-Whanganui,back road,sealed,2.9,0,1,1,Fonterra Pahiatua,-40.5295,175.7437
+Mount Biggs Road,,Halcombe,2,Manawatū-Whanganui,back road,sealed,2.8,0,1,1,Fonterra Longburn,-40.149,175.4721
+Burnand Road,,Taumarunui,8,Manawatū-Whanganui,back road,part gravel,2.8,1.1,1,1,Open Country Mokai,-38.9057,175.3503
+Doughertys Road,,Eketāhuna,10,Manawatū-Whanganui,back road,sealed,2.8,0,1,1,Fonterra Pahiatua,-40.5554,175.7061
+Haunui Road,,Rātana,7,Manawatū-Whanganui,back road,sealed,2.8,0,1,1,Open Country Whanganui,-39.9905,175.2262
+Pharazyn Road,,Feilding,5,Manawatū-Whanganui,street,sealed,2.7,0,1,1,Fonterra Longburn,-40.196,175.601
+Kopikopiko Road,,Pahiatua,14,Manawatū-Whanganui,back road,sealed,2.7,0,1,1,Fonterra Pahiatua,-40.5112,175.6998
+Kawiu Road,,Levin,1,Manawatū-Whanganui,local main road,sealed,2.6,0,1,1,Fonterra Longburn,-40.6147,175.2939
+Bridge Road,,Pahiatua,7,Manawatū-Whanganui,back road,part gravel,2.6,1,1,1,Fonterra Pahiatua,-40.495,175.7756
+Middle Road,,Raetihi,7,Manawatū-Whanganui,back road,sealed,2.6,0,1,1,Open Country Whanganui,-39.3642,175.2917
+Te Awa Road,,Pohangina,6,Manawatū-Whanganui,back road,sealed,2.6,0,1,1,Fonterra Longburn,-40.1236,175.7661
+Totaramahonga Road,,Dannevirke,4,Manawatū-Whanganui,street,sealed,2.5,0,1,1,Fonterra Pahiatua,-40.2467,176.0859
+Muhunoa East Road,,Ōhau,3,Manawatū-Whanganui,back road,sealed,2.5,0,1,1,Fonterra Longburn,-40.673,175.2783
+Ruahine Road,,Mangaweka,13,Manawatū-Whanganui,local main road,sealed,2.5,0,1,1,Fonterra Longburn,-39.879,175.9182
+Aorangi Road,,Feilding,3,Manawatū-Whanganui,back road,sealed,2.5,0,1,1,Fonterra Longburn,-40.2258,175.6042
+Rangitatau West Road,,Kai Iwi Beach,9,Manawatū-Whanganui,back road,sealed,2.5,0,1,1,Open Country Whanganui,-39.8051,174.8678
+Norwood Line,,Marton,9,Manawatū-Whanganui,back road,sealed,2.4,0,1,1,Open Country Whanganui,-40.0156,175.4512
+Griffins Road,,Marton,9,Manawatū-Whanganui,back road,sealed,2.4,0,1,1,Open Country Whanganui,-39.9972,175.425
+Tanga Road,,Taumarunui,8,Manawatū-Whanganui,back road,part gravel,2.4,1,1,1,Open Country Mokai,-38.9228,175.3337
+Nannestads Line,,Bunnythorpe,2,Manawatū-Whanganui,back road,sealed,2.4,0,1,1,Fonterra Longburn,-40.2679,175.6139
+Forlong Road,,Hiwinui,10,Manawatū-Whanganui,back road,sealed,2.4,0,1,1,Fonterra Longburn,-40.186,175.675
+Fothergill Road,,Ormondville,1,Manawatū-Whanganui,back road,gravel,2.4,2.4,1,1,Fonterra Pahiatua,-40.1235,176.2564
+Stoney Creek Road,,Bunnythorpe,0,Manawatū-Whanganui,local main road,sealed,2.4,0,1,1,Fonterra Longburn,-40.2853,175.6338
+Bainesse Road,,Rongotea,11,Manawatū-Whanganui,back road,sealed,2.3,0,1,1,Fonterra Longburn,-40.3853,175.3958
+Roslyn Road,,Levin,2,Manawatū-Whanganui,local main road,sealed,2.3,0,1,1,Fonterra Longburn,-40.6079,175.3023
+Pretoria Road,,Shannon,1,Manawatū-Whanganui,back road,sealed,2.3,0,1,1,Fonterra Longburn,-40.558,175.4074
+Inglis Road,,Pahiatua,9,Manawatū-Whanganui,back road,gravel,2.3,2.3,1,1,Fonterra Pahiatua,-40.4601,175.7294
+Kaiwhaiki Road,,Whanganui,9,Manawatū-Whanganui,back road,gravel,2.2,2.2,1,1,Open Country Whanganui,-39.8599,175.11
+Ballance Valley Road,,Woodville,7,Manawatū-Whanganui,local main road,sealed,2.2,0,1,1,Fonterra Pahiatua,-40.377,175.8093
+Tangitu Road,,Maniaiti / Benneydale,13,Manawatū-Whanganui,back road,gravel,2.2,2.2,1,1,Open Country Mokai,-38.632,175.3174
+Larsen Road,,Eketāhuna,8,Manawatū-Whanganui,street,part gravel,2.2,1.1,1,1,Fonterra Pahiatua,-40.641,175.6122
+Makino Road,,Halcombe,6,Manawatū-Whanganui,back road,sealed,2.1,0,1,1,Fonterra Longburn,-40.0885,175.5014
+Fairfield Road,,Rongotea,5,Manawatū-Whanganui,back road,sealed,2.1,0,1,1,Fonterra Longburn,-40.273,175.4742
+Bell Road,,Taumarunui,1,Manawatū-Whanganui,back road,sealed,2.1,0,1,1,Open Country Mokai,-38.8811,175.2794
+Ruatiti Road,,Raetihi,4,Manawatū-Whanganui,back road,sealed,2.1,0,1,1,Open Country Whanganui,-39.3959,175.2901
+Te Puna Road,,Tokomaru,5,Manawatū-Whanganui,back road,sealed,2.1,0,1,1,Fonterra Longburn,-40.4291,175.5108
+Puawai Road,,Rongotea,8,Manawatū-Whanganui,back road,part gravel,2,0.2,1,1,Fonterra Longburn,-40.3649,175.44
+Waitea Branch Road,,Ōwhango,6,Manawatū-Whanganui,local main road,sealed,1.9,0,1,1,Open Country Mokai,-38.9438,175.371
+Taylors Road,,Eketāhuna,6,Manawatū-Whanganui,back road,gravel,1.9,1.9,1,1,Fonterra Pahiatua,-40.5914,175.6895
+Barrow Road,,Pohangina,10,Manawatū-Whanganui,back road,gravel,1.9,1.9,1,1,Fonterra Longburn,-40.1269,175.6963
+Ratana Road,,Rātana,1,Manawatū-Whanganui,local main road,sealed,1.8,0,1,1,Open Country Whanganui,-40.0318,175.1849
+Mellington Road,,Hunterville,5,Manawatū-Whanganui,back road,sealed,1.8,0,1,1,Open Country Whanganui,-39.9748,175.5898
+Saunders Road,,Rongotea,4,Manawatū-Whanganui,back road,sealed,1.8,0,1,1,Fonterra Longburn,-40.3247,175.4459
+Omanuka Road,,Hīmatangi Beach,9,Manawatū-Whanganui,back road,sealed,1.8,0,1,1,Fonterra Longburn,-40.3456,175.3328
+North Manakau Road,,Manakau,2,Manawatū-Whanganui,back road,sealed,1.8,0,1,1,Fonterra Longburn,-40.7076,175.2384
+Otope Road,,Dannevirke,5,Manawatū-Whanganui,back road,sealed,1.8,0,1,1,Fonterra Pahiatua,-40.2497,176.12
+Okoia Road,,Whanganui,7,Manawatū-Whanganui,local main road,sealed,1.8,0,1,1,Open Country Whanganui,-39.9356,175.1291
+Bagotts Road,,Rātana,2,Manawatū-Whanganui,back road,gravel,1.8,1.8,1,1,Open Country Whanganui,-40.0221,175.1614
+Tawera Road,,Pahiatua,5,Manawatū-Whanganui,back road,sealed,1.8,0,1,1,Fonterra Pahiatua,-40.4209,175.8824
+Dunolly Road,,Halcombe,12,Manawatū-Whanganui,back road,sealed,1.8,0,1,1,Fonterra Longburn,-40.0751,175.6069
+Papaitonga Lake Road,,Ōhau,2,Manawatū-Whanganui,back road,sealed,1.7,0,1,1,Fonterra Longburn,-40.6522,175.2314
+Patikipapa Road,,Marton,6,Manawatū-Whanganui,back road,gravel,1.7,1.7,1,1,Open Country Whanganui,-40.0526,175.4447
+Takapau - Ormondville Road,,Ormondville,4,Manawatū-Whanganui,back road,sealed,1.7,0,1,1,Fonterra Pahiatua,-40.0821,176.2908
+Kakariki West Road,,Eketāhuna,11,Manawatū-Whanganui,back road,gravel,1.7,1.6,1,1,Fonterra Pahiatua,-40.5677,175.6262
+McDonell Road,,Ōhakea,4,Manawatū-Whanganui,back road,sealed,1.6,0,1,1,Fonterra Longburn,-40.2291,175.3677
+Soldiers Road,,Ōhau,4,Manawatū-Whanganui,back road,gravel,1.6,1.6,1,1,Fonterra Longburn,-40.6754,175.2039
+Arthur Road,,Norsewood,2,Manawatū-Whanganui,back road,sealed,1.6,0,1,1,Fonterra Pahiatua,-40.0777,176.236
+Forlongs Road Extension,,Pohangina,10,Manawatū-Whanganui,back road,sealed,1.6,0,1,1,Fonterra Longburn,-40.1679,175.6784
+Smiths Road,,Ohakune,4,Manawatū-Whanganui,street,sealed,1.6,0,1,1,Open Country Whanganui,-39.4311,175.3598
+Ormond Road,,Woodville,3,Manawatū-Whanganui,back road,sealed,1.6,0,1,1,Fonterra Pahiatua,-40.3603,175.8476
+Pukehou Road,,Ōhakea,6,Manawatū-Whanganui,back road,sealed,1.6,0,1,1,Fonterra Longburn,-40.2161,175.3159
+Williamsons Line,,Marton,6,Manawatū-Whanganui,back road,sealed,1.6,0,1,1,Open Country Whanganui,-40.1081,175.3207
+Fagan Road,,Sanson,2,Manawatū-Whanganui,back road,sealed,1.5,0,1,1,Fonterra Longburn,-40.2172,175.4026
+Pedersen Road,,Norsewood,1,Manawatū-Whanganui,back road,sealed,1.5,0,1,1,Fonterra Pahiatua,-40.0785,176.2041
+Clarks Road,,Kimbolton,21,Manawatū-Whanganui,back road,gravel,1.5,1.5,1,1,Fonterra Longburn,-39.9551,175.9817
+Sandon Road,,Sanson,6,Manawatū-Whanganui,back road,sealed,1.5,0,1,1,Fonterra Longburn,-40.2015,175.4901
+Avenue Road,,Foxton,1,Manawatū-Whanganui,back road,sealed,1.4,0,1,1,Fonterra Longburn,-40.4724,175.289
+Rakautatahi Road,,Norsewood,6,Manawatū-Whanganui,back road,gravel,1.4,1.4,1,1,Fonterra Pahiatua,-40.0233,176.1943
+Tamaki West Road,,Dannevirke,9,Manawatū-Whanganui,back road,sealed,1.4,0,1,1,Fonterra Pahiatua,-40.1417,176.0453
+Te Matai Road,,Palmerston North,4,Manawatū-Whanganui,back road,sealed,1.4,0,1,1,Fonterra Longburn,-40.3372,175.6568
+Matapuna Road,,Ohakune,8,Manawatū-Whanganui,back road,part gravel,1.4,1,1,1,Open Country Whanganui,-39.3416,175.3872
+Martin Road,,Woodville,5,Manawatū-Whanganui,street,sealed,1.4,0,1,1,Fonterra Pahiatua,-40.3179,175.9235
+Tamatarau Road,,Tokomaru,3,Manawatū-Whanganui,street,sealed,1.4,0,1,1,Fonterra Longburn,-40.4864,175.4871
+Tap Road,,Mangaweka,17,Manawatū-Whanganui,street,gravel,1.4,1.4,1,1,Fonterra Longburn,-39.9163,175.9388
+Mangawhero River Road,,Ohakune,5,Manawatū-Whanganui,back road,part gravel,1.4,1.3,1,1,Open Country Whanganui,-39.419,175.3465
+Jackeytown Road,,Longburn,5,Manawatū-Whanganui,back road,unknown,1.4,0,1,1,Fonterra Longburn,-40.4033,175.5006
+Conspicuous Road,,Mangaweka,19,Manawatū-Whanganui,back road,gravel,1.3,1.3,1,1,Fonterra Longburn,-39.9319,175.9406
+Karewarewa Road,,Mangaweka,14,Manawatū-Whanganui,back road,gravel,1.3,1.3,1,1,Fonterra Longburn,-39.8685,175.937
+Leedstown Road,,Hunterville,6,Manawatū-Whanganui,back road,sealed,1.2,0,1,1,Open Country Whanganui,-39.9674,175.5149
+Te Whanga Road,,Levin,5,Manawatū-Whanganui,back road,sealed,1.2,0,1,1,Fonterra Longburn,-40.5813,175.2808
+Johnston Street,,Shannon,1,Manawatū-Whanganui,street,gravel,1.2,1.2,1,1,Fonterra Longburn,-40.5455,175.4086
+School Road,,Norsewood,5,Manawatū-Whanganui,back road,gravel,1.2,1.2,1,1,Fonterra Pahiatua,-40.0534,176.2695
+Tokomaru East Road,,Tokomaru,1,Manawatū-Whanganui,back road,sealed,1.2,0,1,1,Fonterra Longburn,-40.4789,175.5154
+Akers Road,,Tokomaru,6,Manawatū-Whanganui,back road,sealed,1.2,0,1,1,Fonterra Longburn,-40.4331,175.5555
+Taraketi Road,,Hunterville,10,Manawatū-Whanganui,back road,gravel,1.2,1.2,1,1,Open Country Whanganui,-40.0106,175.5123
+Wilsons Road,,Tokomaru,7,Manawatū-Whanganui,back road,sealed,1.2,0,1,1,Fonterra Longburn,-40.4706,175.4277
+John Road,,Kimbolton,5,Manawatū-Whanganui,back road,gravel,1.2,1.2,1,1,Fonterra Longburn,-40.0231,175.8101
+Terrace Road,,Kimbolton,2,Manawatū-Whanganui,back road,sealed,1.2,0,1,1,Fonterra Longburn,-40.0467,175.7998
+Number 3 Line,,Whanganui,3,Manawatū-Whanganui,local main road,sealed,1.2,0,1,1,Open Country Whanganui,-39.9168,175.0784
+Temukanui Road,,Tokomaru,2,Manawatū-Whanganui,street,gravel,1.2,1.2,1,1,Fonterra Longburn,-40.4692,175.4855
+Brightwell Road,,Bulls,5,Manawatū-Whanganui,street,sealed,1.2,0,1,1,Open Country Whanganui,-40.1341,175.3642
+Whanganui River Road,SH 43,Taumarunui,2,Manawatū-Whanganui,state highway,sealed,1.2,0,1,1,Open Country Mokai,-38.8927,175.2486
+Whakapapa Road,,Ōwhango,1,Manawatū-Whanganui,back road,sealed,1.2,0,1,1,Open Country Mokai,-38.9884,175.3785
+Okirae Road,,Rātana,19,Manawatū-Whanganui,back road,gravel,1.1,1.1,1,1,Open Country Whanganui,-39.8913,175.2973
+Stewart Street,,Halcombe,1,Manawatū-Whanganui,back road,sealed,1.1,0,1,1,Fonterra Longburn,-40.1432,175.4834
+Williamson Road East,,Kimbolton,12,Manawatū-Whanganui,back road,gravel,1.1,1.1,1,1,Fonterra Longburn,-40.0615,175.6373
+Raupo Road,,Rongotea,9,Manawatū-Whanganui,back road,sealed,1.1,0,1,1,Fonterra Longburn,-40.3768,175.4304
+River Road,,Rongotea,6,Manawatū-Whanganui,street,sealed,1.1,0,1,1,Fonterra Longburn,-40.3027,175.4998
+Te Ohu Road,,Ormondville,9,Manawatū-Whanganui,back road,sealed,1.1,0,1,1,Fonterra Pahiatua,-40.1418,176.1693
+Scotts Road,,Rātana,3,Manawatū-Whanganui,back road,gravel,1.1,1.1,1,1,Open Country Whanganui,-40.0557,175.2039
+Longacre Road,,Whanganui,6,Manawatū-Whanganui,back road,sealed,1.1,0,1,1,Open Country Whanganui,-39.904,175.1087
+Te Rewa Road,,Tokomaru,5,Manawatū-Whanganui,back road,gravel,1.1,1.1,1,1,Fonterra Longburn,-40.4897,175.4541
+Cloverlea Road,,Longburn,4,Manawatū-Whanganui,back road,sealed,1.1,0,1,1,Fonterra Longburn,-40.3513,175.5591
+Kururau Road,SH 43,Taumarunui,1,Manawatū-Whanganui,state highway,sealed,1.1,0,1,1,Open Country Mokai,-38.8885,175.2548
+Warrens Road,,Marton,10,Manawatū-Whanganui,street,sealed,1,0,1,1,Open Country Whanganui,-39.9876,175.4205
+Ridge Road,,Foxton,3,Manawatū-Whanganui,back road,sealed,1,0,1,1,Fonterra Longburn,-40.4893,175.3056
+Falkner Road,,Eketāhuna,4,Manawatū-Whanganui,back road,sealed,1,0,1,1,Fonterra Pahiatua,-40.6846,175.6876
+Wi Duncan Road,,Dannevirke,5,Manawatū-Whanganui,back road,sealed,1,0,1,1,Fonterra Pahiatua,-40.2364,176.0581
+Hamua Rongomai Road,,Eketāhuna,10,Manawatū-Whanganui,street,sealed,1,0,1,1,Fonterra Pahiatua,-40.5643,175.7453
+McKinlay Road,,Woodville,6,Manawatū-Whanganui,street,sealed,1,0,1,1,Fonterra Pahiatua,-40.3169,175.9318
+Knottingly Road,,Koitiata,13,Manawatū-Whanganui,back road,part gravel,1,0.1,1,1,Open Country Whanganui,-40.1655,175.2266
+Te Houhou Road,,Hunterville,9,Manawatū-Whanganui,back road,gravel,1,1,1,1,Open Country Whanganui,-39.9998,175.511
+Hewitts Road,,Longburn,6,Manawatū-Whanganui,street,sealed,1,0,1,1,Fonterra Longburn,-40.4179,175.5931
+Poplar North Road,,Shannon,7,Manawatū-Whanganui,back road,sealed,1,0,1,1,Fonterra Longburn,-40.4882,175.3803
+Browns Road,,Eketāhuna,10,Manawatū-Whanganui,back road,gravel,1,1,1,1,Fonterra Pahiatua,-40.5572,175.7432
+Koehlers Road,,Palmerston North,5,Manawatū-Whanganui,back road,gravel,1,1,1,1,Fonterra Longburn,-40.346,175.6714
+Watershed Road,,Hiwinui,1,Manawatū-Whanganui,street,sealed,1,0,1,1,Fonterra Longburn,-40.2796,175.6996
+Johnson Street,,Bulls,0,Manawatū-Whanganui,street,sealed,0.9,0,1,1,Fonterra Longburn,-40.1759,175.3821
+Station Road,,Marton,1,Manawatū-Whanganui,local main road,sealed,0.9,0,1,1,Open Country Whanganui,-40.0816,175.3856
+Morgans Road,,Eketāhuna,7,Manawatū-Whanganui,back road,gravel,0.9,0.9,1,1,Fonterra Pahiatua,-40.694,175.6443
+Skerman Line,,Bunnythorpe,7,Manawatū-Whanganui,back road,sealed,0.9,0,1,1,Fonterra Longburn,-40.3054,175.559
+Eastown Road,,Whanganui,3,Manawatū-Whanganui,street,sealed,0.9,0,1,1,Open Country Whanganui,-39.9163,175.0763
+Kahuterawa Road,,Palmerston North,6,Manawatū-Whanganui,back road,sealed,0.9,0,1,1,Fonterra Longburn,-40.4135,175.6146
+Williams Road,,Mangaweka,17,Manawatū-Whanganui,back road,gravel,0.9,0.9,1,1,Fonterra Longburn,-39.9284,175.9194
+Kearney Road,,Woodville,12,Manawatū-Whanganui,back road,sealed,0.9,0,1,1,Fonterra Pahiatua,-40.2487,175.943
+Bryces Line,,Marton,4,Manawatū-Whanganui,back road,sealed,0.9,0,1,1,Open Country Whanganui,-40.033,175.3659
+Bryce Road,,Kimbolton,5,Manawatū-Whanganui,back road,sealed,0.9,0,1,1,Fonterra Longburn,-40.0933,175.752
+Pollock Road,,Pohangina,8,Manawatū-Whanganui,back road,gravel,0.9,0.9,1,1,Fonterra Longburn,-40.1482,175.7011
+Otauru Road,,Shannon,2,Manawatū-Whanganui,back road,sealed,0.9,0,1,1,Fonterra Longburn,-40.5325,175.4314
+Works Road,,Longburn,1,Manawatū-Whanganui,street,sealed,0.9,0,1,1,Fonterra Longburn,-40.3882,175.5415
+Millricks Line,,Tokomaru,5,Manawatū-Whanganui,back road,sealed,0.9,0,1,1,Fonterra Longburn,-40.4397,175.5603
+Wellington Road,,Marton,0,Manawatū-Whanganui,main road,sealed,0.9,0,1,1,Open Country Whanganui,-40.0764,175.3792
+Tangimoana Beach Road,,Tangimoana,1,Manawatū-Whanganui,back road,sealed,0.8,0,1,1,Fonterra Longburn,-40.2997,175.2427
+Morero Terrace,,Taumarunui,1,Manawatū-Whanganui,back road,sealed,0.8,0,1,1,Open Country Mokai,-38.8883,175.2647
+Grey Street,,Shannon,1,Manawatū-Whanganui,back road,sealed,0.8,0,1,1,Fonterra Longburn,-40.5504,175.4202
+Duncan Road,,Rongotea,5,Manawatū-Whanganui,back road,sealed,0.8,0,1,1,Fonterra Longburn,-40.3343,175.4367
+Newth Road,,Foxton,4,Manawatū-Whanganui,back road,sealed,0.8,0,1,1,Fonterra Longburn,-40.4987,175.3088
+Kirton Road,,Taumarunui,6,Manawatū-Whanganui,back road,sealed,0.8,0,1,1,Open Country Mokai,-38.8905,175.335
+Hakiaha Street,SH 4,Taumarunui,1,Manawatū-Whanganui,state highway,sealed,0.8,0,1,1,Open Country Mokai,-38.8824,175.2745
+Third Line South,,Norsewood,2,Manawatū-Whanganui,back road,sealed,0.8,0,1,1,Fonterra Pahiatua,-40.0698,176.1938
+Ruffs Road,,Bunnythorpe,1,Manawatū-Whanganui,back road,sealed,0.8,0,1,1,Fonterra Longburn,-40.2773,175.6242
+Old Kips Road,,Ashhurst,2,Manawatū-Whanganui,street,sealed,0.8,0,1,1,Fonterra Longburn,-40.2718,175.7376
+Bowman Road,,Woodville,4,Manawatū-Whanganui,back road,sealed,0.8,0,1,1,Fonterra Pahiatua,-40.3692,175.8656
+Murphys Road,,Pahiatua,8,Manawatū-Whanganui,back road,sealed,0.8,0,1,1,Fonterra Pahiatua,-40.4156,175.9144
+Bushmill Road,,Woodville,4,Manawatū-Whanganui,back road,sealed,0.8,0,1,1,Fonterra Pahiatua,-40.3041,175.869
+Levett Line,,Kimbolton,10,Manawatū-Whanganui,back road,gravel,0.8,0.8,1,1,Fonterra Longburn,-40.0959,175.6742
+Te Awe Awe Road,,Eketāhuna,8,Manawatū-Whanganui,back road,gravel,0.8,0.8,1,1,Fonterra Pahiatua,-40.5793,175.7255
+Hacketts Road,,Ashhurst,2,Manawatū-Whanganui,street,sealed,0.8,0,1,1,Fonterra Longburn,-40.3065,175.7451
+Easton Road,,Foxton,5,Manawatū-Whanganui,back road,sealed,0.8,0,1,1,Fonterra Longburn,-40.4811,175.3394
+Oringi Road,,Dannevirke,9,Manawatū-Whanganui,back road,sealed,0.8,0,1,1,Fonterra Pahiatua,-40.2638,176.0261
+Station Road,,Ormondville,3,Manawatū-Whanganui,local main road,sealed,0.7,0,1,1,Fonterra Pahiatua,-40.1221,176.2304
+Hurst Road,,Sanson,2,Manawatū-Whanganui,street,sealed,0.7,0,1,1,Fonterra Longburn,-40.1998,175.4111
+East Road,,Shannon,1,Manawatū-Whanganui,back road,sealed,0.7,0,1,1,Fonterra Longburn,-40.5505,175.421
+Banks Road,,Rongotea,1,Manawatū-Whanganui,back road,sealed,0.7,0,1,1,Fonterra Longburn,-40.3001,175.4231
+Chesham Road,,Foxton,8,Manawatū-Whanganui,back road,sealed,0.7,0,1,1,Fonterra Longburn,-40.46,175.3752
+Woods Road,,Shannon,3,Manawatū-Whanganui,back road,sealed,0.7,0,1,1,Fonterra Longburn,-40.5244,175.4347
+Ridge Road,,Pohangina,3,Manawatū-Whanganui,back road,gravel,0.7,0.7,1,1,Fonterra Longburn,-40.1601,175.7581
+Churcher Street,,Feilding,2,Manawatū-Whanganui,street,sealed,0.7,0,1,1,Fonterra Longburn,-40.2094,175.5757
+Church Road,,Ormondville,3,Manawatū-Whanganui,back road,gravel,0.7,0.7,1,1,Fonterra Pahiatua,-40.1148,176.2281
+Te Ngaio Road,,Bunnythorpe,1,Manawatū-Whanganui,back road,sealed,0.7,0,1,1,Fonterra Longburn,-40.2818,175.6175
+Londons Ford Road,,Kimbolton,2,Manawatū-Whanganui,back road,sealed,0.7,0,1,1,Fonterra Longburn,-40.0385,175.7934
+Foley Road,,Woodville,5,Manawatū-Whanganui,street,sealed,0.7,0,1,1,Fonterra Pahiatua,-40.2942,175.8923
+Beagley Road,,Woodville,7,Manawatū-Whanganui,street,sealed,0.7,0,1,1,Fonterra Pahiatua,-40.277,175.8968
+Ridge Road North,,Pahiatua,2,Manawatū-Whanganui,back road,sealed,0.7,0,1,1,Fonterra Pahiatua,-40.4404,175.8168
+Rangataua Road,SH 49,Ohakune,0,Manawatū-Whanganui,state highway,sealed,0.7,0,1,1,Open Country Whanganui,-39.4198,175.4036
+Florida Road,,Ōhau,5,Manawatū-Whanganui,back road,sealed,0.7,0,1,1,Fonterra Longburn,-40.6744,175.3014
+Shannon Buckley Road,,Shannon,1,Manawatū-Whanganui,back road,gravel,0.7,0.7,1,1,Fonterra Longburn,-40.5512,175.4011
+Cummerfield Road,,Foxton,3,Manawatū-Whanganui,back road,sealed,0.7,0,1,1,Fonterra Longburn,-40.4742,175.3158
+Ōhau Gravels Way,,Ōhau,1,Manawatū-Whanganui,street,sealed,0.7,0,1,1,Fonterra Longburn,-40.6667,175.2509
+McIntyre Road,,Hunterville,10,Manawatū-Whanganui,back road,gravel,0.7,0.7,1,1,Fonterra Longburn,-39.8927,175.6686
+Mangahao Road,,Shannon,1,Manawatū-Whanganui,back road,sealed,0.7,0,1,1,Fonterra Longburn,-40.5513,175.4288
+Mowbrays Road,,Eketāhuna,8,Manawatū-Whanganui,back road,gravel,0.7,0.7,1,1,Fonterra Pahiatua,-40.5718,175.6906
+Nga Tawa Road,,Marton,1,Manawatū-Whanganui,local main road,sealed,0.6,0,1,1,Open Country Whanganui,-40.0793,175.3888
+Trickers Road,,Bulls,1,Manawatū-Whanganui,back road,sealed,0.6,0,1,1,Fonterra Longburn,-40.1695,175.3695
+Penny Road,,Sanson,3,Manawatū-Whanganui,back road,sealed,0.6,0,1,1,Fonterra Longburn,-40.2489,175.4214
+Painua Road,,Levin,4,Manawatū-Whanganui,back road,sealed,0.6,0,1,1,Fonterra Longburn,-40.6216,175.2358
+Daltons Road,,Feilding,6,Manawatū-Whanganui,street,sealed,0.6,0,1,1,Fonterra Longburn,-40.2779,175.531
+Westella Road,,Bunnythorpe,4,Manawatū-Whanganui,street,sealed,0.6,0,1,1,Fonterra Longburn,-40.2664,175.5896
+Batchelar Road,,Palmerston North,2,Manawatū-Whanganui,back road,sealed,0.6,0,1,1,Fonterra Longburn,-40.3772,175.6175
+Old Main Road,,Dannevirke,11,Manawatū-Whanganui,street,part gravel,0.6,0.5,1,1,Fonterra Pahiatua,-40.275,176.0068
+Settlement Road,,Woodville,13,Manawatū-Whanganui,street,sealed,0.6,0,1,1,Fonterra Pahiatua,-40.3117,176.0133
+Last Road,,Woodville,11,Manawatū-Whanganui,back road,sealed,0.6,0,1,1,Fonterra Pahiatua,-40.3361,175.9976
+Simpson Road,,Woodville,2,Manawatū-Whanganui,back road,gravel,0.6,0.6,1,1,Fonterra Pahiatua,-40.3573,175.8676
+Bells Road,,Eketāhuna,6,Manawatū-Whanganui,back road,gravel,0.6,0.6,1,1,Fonterra Pahiatua,-40.5964,175.6748
+Edgeley Road,,Norsewood,3,Manawatū-Whanganui,back road,gravel,0.6,0.6,1,1,Fonterra Pahiatua,-40.093,176.1949
+Factory Road,,Pahiatua,7,Manawatū-Whanganui,back road,gravel,0.6,0.6,1,1,Fonterra Pahiatua,-40.3898,175.8103
+Greenaway Road,,Rongotea,3,Manawatū-Whanganui,street,sealed,0.6,0,1,1,Fonterra Longburn,-40.3191,175.4305
+High Street,,Marton,1,Manawatū-Whanganui,main road,sealed,0.5,0,1,1,Open Country Whanganui,-40.0679,175.3722
+Mt Curl Road,,Hunterville,5,Manawatū-Whanganui,back road,sealed,0.5,0,1,1,Open Country Whanganui,-39.9678,175.5204
+Stantialls Road,,Marton,6,Manawatū-Whanganui,back road,sealed,0.5,0,1,1,Fonterra Longburn,-40.1142,175.4179
+Leedstown Road,,Marton,10,Manawatū-Whanganui,back road,sealed,0.5,0,1,1,Open Country Whanganui,-40.0117,175.4657
+Bowe Road,,Foxton,7,Manawatū-Whanganui,back road,gravel,0.5,0.5,1,1,Fonterra Longburn,-40.4722,175.3593
+Otawhiwhi Road,,Shannon,5,Manawatū-Whanganui,back road,sealed,0.5,0,1,1,Fonterra Longburn,-40.549,175.3524
+Taradale Road,,Dannevirke,1,Manawatū-Whanganui,back road,sealed,0.5,0,1,1,Fonterra Pahiatua,-40.2108,176.0878
+Jones Street,,Whanganui,1,Manawatū-Whanganui,main road,sealed,0.5,0,1,1,Open Country Whanganui,-39.9198,175.0559
+Tinirau Street,,Whanganui,2,Manawatū-Whanganui,local main road,sealed,0.5,0,1,1,Open Country Whanganui,-39.9158,175.0639
+Martins Road,,Manakau,2,Manawatū-Whanganui,back road,sealed,0.5,0,1,1,Fonterra Longburn,-40.7076,175.2384
+Jens Andersen Road,,Norsewood,3,Manawatū-Whanganui,back road,sealed,0.5,0,1,1,Fonterra Pahiatua,-40.0484,176.1876
+Vaughan Road,,Norsewood,4,Manawatū-Whanganui,back road,sealed,0.5,0,1,1,Fonterra Pahiatua,-40.0468,176.2426
+Edenmore Road,,Rātana,4,Manawatū-Whanganui,back road,sealed,0.5,0,1,1,Open Country Whanganui,-40.0525,175.2159
+Barrells Road,,Pahiatua,5,Manawatū-Whanganui,back road,sealed,0.5,0,1,1,Fonterra Pahiatua,-40.4262,175.8847
+Gardners Road,,Pahiatua,10,Manawatū-Whanganui,back road,gravel,0.5,0.5,1,1,Fonterra Pahiatua,-40.4864,175.73
+Putara Road,,Eketāhuna,8,Manawatū-Whanganui,back road,gravel,0.5,0.5,1,1,Fonterra Pahiatua,-40.6394,175.613
+333 Side Road,,Pahiatua,6,Manawatū-Whanganui,street,gravel,0.5,0.5,1,1,Fonterra Pahiatua,-40.4021,175.8077
+Riverside Drive,,Ōhau,1,Manawatū-Whanganui,street,unknown,0.5,0,1,1,Fonterra Longburn,-40.6696,175.2529
+Main Street,,Marton,1,Manawatū-Whanganui,local main road,sealed,0.4,0,1,1,Open Country Whanganui,-40.0824,175.3878
+Rawhiti Street,,Dannevirke,1,Manawatū-Whanganui,street,sealed,0.4,0,1,1,Fonterra Pahiatua,-40.2121,176.0885
+Miranui Road,,Shannon,4,Manawatū-Whanganui,back road,sealed,0.4,0,1,1,Fonterra Longburn,-40.5105,175.4362
+Peters Avenue,,Palmerston North,3,Manawatū-Whanganui,street,sealed,0.4,0,1,1,Fonterra Longburn,-40.3503,175.5771
+Lytton Street,,Feilding,1,Manawatū-Whanganui,street,sealed,0.4,0,1,1,Fonterra Longburn,-40.22,175.5777
+Grainger Road,,Dannevirke,9,Manawatū-Whanganui,back road,sealed,0.4,0,1,1,Fonterra Pahiatua,-40.2263,175.9918
+Ridds Road,,Feilding,7,Manawatū-Whanganui,street,gravel,0.4,0.4,1,1,Fonterra Longburn,-40.1915,175.6269
+Corby Road,,Woodville,10,Manawatū-Whanganui,street,sealed,0.4,0,1,1,Fonterra Pahiatua,-40.2849,175.9669
+Haythorne Road,,Kimbolton,3,Manawatū-Whanganui,back road,gravel,0.4,0.4,1,1,Fonterra Longburn,-40.0828,175.7731
+Tokomaru Road,,Tokomaru,0,Manawatū-Whanganui,back road,sealed,0.4,0,1,1,Fonterra Longburn,-40.4748,175.5099
+Austin Road,,Foxton,4,Manawatū-Whanganui,back road,sealed,0.4,0,1,1,Fonterra Longburn,-40.4729,175.325
+East Lane,,Woodville,2,Manawatū-Whanganui,street,sealed,0.4,0,1,1,Fonterra Pahiatua,-40.3328,175.8841
+Stewart Road,,Feilding,6,Manawatū-Whanganui,state highway,sealed,0.3,0,1,1,Fonterra Longburn,-40.2499,175.5062
+Clyde Street,SH 49,Ohakune,0,Manawatū-Whanganui,state highway,sealed,0.3,0,1,1,Open Country Whanganui,-39.4188,175.3999
+Bishops Road,,Ōhau,0,Manawatū-Whanganui,back road,sealed,0.3,0,1,1,Fonterra Longburn,-40.6644,175.2501
+Baker Street,,Foxton,2,Manawatū-Whanganui,back road,sealed,0.3,0,1,1,Fonterra Longburn,-40.4747,175.3029
+Pohangina Valley East Road,,Kimbolton,14,Manawatū-Whanganui,back road,sealed,0.3,0,1,1,Fonterra Longburn,-39.9603,175.8911
+Duncan Street,,Whanganui,2,Manawatū-Whanganui,main road,sealed,0.3,0,1,1,Open Country Whanganui,-39.9172,175.0628
+Station Street,,Woodville,1,Manawatū-Whanganui,back road,sealed,0.3,0,1,1,Fonterra Pahiatua,-40.3447,175.8683
+McConaghty Road,,Woodville,5,Manawatū-Whanganui,street,sealed,0.3,0,1,1,Fonterra Pahiatua,-40.2958,175.897
+Knight Road,,Woodville,8,Manawatū-Whanganui,street,sealed,0.3,0,1,1,Fonterra Pahiatua,-40.29,175.9355
+Waikupa Road,,Whanganui,7,Manawatū-Whanganui,back road,sealed,0.3,0,1,1,Open Country Whanganui,-39.9291,175.1349
+Craws Road,,Longburn,5,Manawatū-Whanganui,back road,gravel,0.3,0.3,1,1,Fonterra Longburn,-40.4236,175.5362
+Eyre Road,,Longburn,5,Manawatū-Whanganui,back road,sealed,0.3,0,1,1,Fonterra Longburn,-40.4267,175.5696
+Elliott Road,,Woodville,5,Manawatū-Whanganui,back road,sealed,0.3,0,1,1,Fonterra Pahiatua,-40.3212,175.9171
+Willoughby Street,,Halcombe,0,Manawatū-Whanganui,street,sealed,0.3,0,1,1,Fonterra Longburn,-40.1382,175.4906
+Ruawhata Road East,,Woodville,6,Manawatū-Whanganui,street,gravel,0.3,0.3,1,1,Fonterra Pahiatua,-40.3888,175.8305
+Newbury Line,,Bunnythorpe,7,Manawatū-Whanganui,back road,sealed,0.3,0,1,1,Fonterra Longburn,-40.3068,175.5572
+Halcombe Road,,Halcombe,0,Manawatū-Whanganui,main road,sealed,0.3,0,1,1,Fonterra Longburn,-40.1389,175.4892
+Witham Street,,Rongotea,1,Manawatū-Whanganui,back road,gravel,0.3,0.3,1,1,Fonterra Longburn,-40.2924,175.4172
+Sandridge Road,,Tangimoana,11,Manawatū-Whanganui,back road,gravel,0.3,0.3,1,1,Fonterra Longburn,-40.1948,175.2243
+Glengarry Road,,Dannevirke,3,Manawatū-Whanganui,back road,sealed,0.3,0,1,1,Fonterra Pahiatua,-40.1821,176.0952
+Ngaire Road South,,Longburn,1,Manawatū-Whanganui,back road,gravel,0.3,0.3,1,1,Fonterra Longburn,-40.386,175.5375
+Fry Road,,Halcombe,10,Manawatū-Whanganui,street,unknown,0.3,0,1,1,Fonterra Longburn,-40.1385,175.6102
+High Street,,Eketāhuna,1,Manawatū-Whanganui,street,sealed,0.2,0,1,1,Fonterra Pahiatua,-40.6459,175.6964
+Platform Road,,Hīmatangi Beach,8,Manawatū-Whanganui,back road,part gravel,0.2,0.2,1,1,Fonterra Longburn,-40.3997,175.3134
+Hokio Sand Road,,Levin,4,Manawatū-Whanganui,back road,sealed,0.2,0,1,1,Fonterra Longburn,-40.6204,175.2373
+Holyoake Street,,Whanganui,3,Manawatū-Whanganui,local main road,sealed,0.2,0,1,1,Open Country Whanganui,-39.912,175.0669
+McLeavey Drive,,Palmerston North,4,Manawatū-Whanganui,main road,sealed,0.2,0,1,1,Fonterra Longburn,-40.3252,175.6423
+Brewster Road,,Feilding,6,Manawatū-Whanganui,street,sealed,0.2,0,1,1,Fonterra Longburn,-40.1845,175.6102
+Whitmore Road,,Longburn,3,Manawatū-Whanganui,back road,sealed,0.2,0,1,1,Fonterra Longburn,-40.401,175.5677
+Puketea Street,,Tokomaru,1,Manawatū-Whanganui,street,sealed,0.2,0,1,1,Fonterra Longburn,-40.4703,175.5039
+Trieste Street,,Longburn,4,Manawatū-Whanganui,street,sealed,0.2,0,1,1,Fonterra Longburn,-40.4088,175.5804
+Juji Nakada Rise,,Rātana,0,Manawatū-Whanganui,street,sealed,0.2,0,1,1,Open Country Whanganui,-40.0365,175.1781
+Godley Street,,Halcombe,0,Manawatū-Whanganui,street,sealed,0.1,0,1,1,Fonterra Longburn,-40.1382,175.4906
+Kiatere Street,,Rātana,0,Manawatū-Whanganui,street,sealed,0.1,0,1,1,Open Country Whanganui,-40.0378,175.1787
+Vickerman Road,,Foxton,7,Manawatū-Whanganui,back road,gravel,0.1,0.1,1,1,Fonterra Longburn,-40.5239,175.3341
+Marlborough Street,,Feilding,2,Manawatū-Whanganui,street,sealed,0.1,0,1,1,Fonterra Longburn,-40.2161,175.576
+Anzac Park Drive,,Norsewood,2,Manawatū-Whanganui,back road,sealed,0.1,0,1,1,Fonterra Pahiatua,-40.057,176.2274
+Bruce Street,,Kimbolton,12,Manawatū-Whanganui,back road,gravel,0.1,0.1,1,1,Fonterra Longburn,-39.9744,175.8732
+Dairy Farm Road,,Palmerston North,2,Manawatū-Whanganui,back road,sealed,0.1,0,1,1,Fonterra Longburn,-40.3786,175.611
+Moana Street,,Whanganui,2,Manawatū-Whanganui,main road,sealed,0.1,0,1,1,Open Country Whanganui,-39.9181,175.0598
+Turaki Street,,Taumarunui,0,Manawatū-Whanganui,back road,sealed,0.1,0,1,1,Open Country Mokai,-38.8829,175.2673
+Hakeke Street,,Whanganui,2,Manawatū-Whanganui,local main road,sealed,0.1,0,1,1,Open Country Whanganui,-39.9134,175.0661
+Welsh Road,,Eketāhuna,10,Manawatū-Whanganui,back road,part gravel,0.1,0.1,1,1,Fonterra Pahiatua,-40.573,175.6394
+Te Whiti Road,,Norsewood,2,Manawatū-Whanganui,back road,sealed,0.1,0,1,1,Fonterra Pahiatua,-40.0765,176.2372
+Nikau Street,,Tokomaru,1,Manawatū-Whanganui,back road,sealed,0.1,0,1,1,Fonterra Longburn,-40.4717,175.5057
+Matipo Street,,Tokomaru,1,Manawatū-Whanganui,back road,sealed,0.1,0,1,1,Fonterra Longburn,-40.4725,175.5055
+Short Street,,Taumarunui,1,Manawatū-Whanganui,local main road,sealed,0.1,0,1,1,Open Country Mokai,-38.8832,175.2563
+Raumi School road,,Pohangina,6,Manawatū-Whanganui,back road,gravel,0.1,0.1,1,1,Fonterra Longburn,-40.2171,175.7694
+Crown Lane,,Rongotea,1,Manawatū-Whanganui,street,unknown,0.1,0,1,1,Fonterra Longburn,-40.2996,175.4214
+Hansens Line,,Feilding,6,Manawatū-Whanganui,back road,sealed,0,0,1,1,Fonterra Longburn,-40.2769,175.5502
+Baker Road,,Dannevirke,10,Manawatū-Whanganui,street,sealed,0,0,1,1,Fonterra Pahiatua,-40.2113,175.9826
+Ross Road,,Dannevirke,12,Manawatū-Whanganui,back road,sealed,0,0,1,1,Fonterra Pahiatua,-40.251,175.9699
+Howan Street,,Foxton,2,Manawatū-Whanganui,back road,sealed,0,0,1,1,Fonterra Longburn,-40.4747,175.3031
+Lees Road,,Feilding,6,Manawatū-Whanganui,back road,sealed,0,0,1,1,Fonterra Longburn,-40.2037,175.4964
+McKays Line,,Halcombe,13,Manawatū-Whanganui,back road,sealed,0,0,1,1,Fonterra Longburn,-40.1152,175.6377
+Ball Road,,Woodville,6,Manawatū-Whanganui,street,sealed,0,0,1,1,Fonterra Pahiatua,-40.3147,175.9342
+Little Road,,Woodville,11,Manawatū-Whanganui,back road,sealed,0,0,1,1,Fonterra Pahiatua,-40.3361,175.998
+Western Gateway Roundabout,SH 3,Ashhurst,2,Manawatū-Whanganui,state highway,sealed,0,0,1,1,Fonterra Longburn,-40.3097,175.7631

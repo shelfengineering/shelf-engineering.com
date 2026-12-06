@@ -1,0 +1,354 @@
+road,ref,near,near_km,region,type,surface,km,km_gravel,sheds,sheds_with_estimates,towards,lat,lon
+East Bank Road,,Edgecumbe,1,Bay of Plenty,back road,sealed,7.6,0,309,309,Fonterra Edgecumbe,-37.9759,176.8345
+Awakeri Road,SH 2,Edgecumbe,1,Bay of Plenty,state highway,sealed,5.5,0,156,156,Fonterra Edgecumbe,-37.9805,176.8347
+Bridge Street,SH 2,Edgecumbe,0,Bay of Plenty,state highway,sealed,0.7,0,152,152,Fonterra Edgecumbe,-37.9768,176.8287
+Matatā Road,SH 2,Edgecumbe,1,Bay of Plenty,state highway,sealed,11.7,0,127,127,Fonterra Edgecumbe,-37.9716,176.8186
+State Highway 30,SH 2;SH 30;SH 34,Edgecumbe,6,Bay of Plenty,state highway,sealed,40.2,0,111,111,Fonterra Edgecumbe,-37.9985,176.8903
+State Highway 2,SH 2,Matatā,3,Bay of Plenty,state highway,sealed,33.7,0,99,99,Fonterra Edgecumbe,-37.8783,176.7273
+White Pine Bush Road,SH 2,Edgecumbe,7,Bay of Plenty,state highway,sealed,12.1,0,99,99,Fonterra Edgecumbe,-38.0005,176.9074
+Pākehā Street,SH 2,Matatā,1,Bay of Plenty,state highway,sealed,1,0,99,99,Fonterra Edgecumbe,-37.8873,176.7502
+Arawa Street,SH 2,Matatā,1,Bay of Plenty,state highway,sealed,0.8,0,99,99,Fonterra Edgecumbe,-37.8862,176.7488
+State Highway 2,SH 2,Tāneatua,1,Bay of Plenty,state highway,sealed,45.5,0,84,84,Fonterra Edgecumbe,-38.0558,176.9984
+Tūhoe Street,SH 2,Tāneatua,0,Bay of Plenty,state highway,sealed,0.4,0,84,84,Fonterra Edgecumbe,-38.0629,177.0023
+SH 2,,Tāneatua,1,Bay of Plenty,state highway,sealed,0,0,84,84,Fonterra Edgecumbe,-38.0547,176.9973
+McKenzie Street,SH 2,Tāneatua,0,Bay of Plenty,state highway,sealed,0.8,0,73,73,Fonterra Edgecumbe,-38.0662,177.0045
+State Highway 5,SH 5,Lake Tarawera,14,Bay of Plenty,state highway,sealed,4.4,0,59,59,Fonterra Reporoa,-38.3134,176.3772
+State Highway 38,SH 38,Lake Tarawera,13,Bay of Plenty,state highway,sealed,15.5,0,51,51,Fonterra Reporoa,-38.3083,176.3912
+Matekerepu Roundabout,SH 2,Ōhiwa,8,Bay of Plenty,state highway,sealed,0.1,0,50,50,Fonterra Edgecumbe,-38.0585,177.1299
+State Highway 5,SH 5,Mamaku,5,Bay of Plenty,state highway,sealed,8.8,0,44,44,Fonterra Tirau,-38.0496,176.0756
+Western Drain Road,,Edgecumbe,4,Bay of Plenty,back road,sealed,7.3,0,37,37,Fonterra Edgecumbe,-38.0139,176.8419
+MacDonald Road,,Te Teko,3,Bay of Plenty,local main road,sealed,5.5,0,36,36,Fonterra Edgecumbe,-38.0444,176.8307
+Galatea Road,,Te Teko,9,Bay of Plenty,main road,sealed,48.1,0,35,35,Fonterra Edgecumbe,-38.1142,176.8105
+State Highway 29,SH 29,Matamata,16,Bay of Plenty,state highway,sealed,24.4,0,32,32,Fonterra Tirau,-37.8656,175.9422
+State Highway 5,SH 5,Waitahanui,27,Bay of Plenty,state highway,sealed,32.4,0,31,31,Open Country Mokai,-38.8791,176.3733
+Bridge Street,SH 2,Ōpōtiki,1,Bay of Plenty,state highway,sealed,1.1,0,27,27,Fonterra Edgecumbe,-38.0123,177.2746
+Waioweka River Bridge,SH 2,Ōpōtiki,2,Bay of Plenty,state highway,sealed,0.3,0,27,27,Fonterra Edgecumbe,-38.0141,177.2707
+Te Puke Highway,,Paengaroa,3,Bay of Plenty,main road,sealed,11.7,0,24,24,Fonterra Edgecumbe,-37.8,176.3976
+Main Road,,Murupara,1,Bay of Plenty,main road,sealed,3.1,0,24,24,Fonterra Reporoa,-38.4648,176.7154
+State Highway 38,SH 38,Murupara,1,Bay of Plenty,state highway,sealed,2.8,0,24,24,Fonterra Reporoa,-38.4569,176.6962
+Rangitaiki River Bridge,,Murupara,1,Bay of Plenty,main road,sealed,0.1,0,24,24,Fonterra Reporoa,-38.4576,176.6972
+Paengaroa Roundabout,SH 2,Paengaroa,3,Bay of Plenty,state highway,sealed,0.1,0,24,24,Fonterra Edgecumbe,-37.801,176.3994
+Old Coach Road,,Pukehina Beach,9,Bay of Plenty,local main road,sealed,17.7,0,19,19,Fonterra Edgecumbe,-37.8343,176.5904
+Whirinaki Road,,Murupara,3,Bay of Plenty,local main road,sealed,8.7,0,19,19,Fonterra Reporoa,-38.4728,176.7278
+Poripori Road,,Tauriko,5,Bay of Plenty,local main road,sealed,6.2,0,18,18,Fonterra Tirau,-37.7522,176.0511
+Dalbeth Road,,Ngongotahā,4,Bay of Plenty,back road,sealed,5.8,0,18,18,Fonterra Tirau,-38.0703,176.1676
+Rerewhakaaitu Road,,Kāingaroa Forest,14,Bay of Plenty,local main road,sealed,4.8,0,18,18,Fonterra Reporoa,-38.3158,176.4562
+Hamurana Road,SH 36,Ngongotahā,3,Bay of Plenty,state highway,sealed,3.5,0,17,17,Fonterra Tirau,-38.0548,176.2078
+Maraeroa Road,,Mamaku,5,Bay of Plenty,local main road,sealed,3.1,0,17,17,Fonterra Tirau,-38.0496,176.0756
+Main Street,,Edgecumbe,0,Bay of Plenty,local main road,sealed,0.9,0,17,17,Fonterra Edgecumbe,-37.9775,176.8292
+State Highway 35,SH 35,Ōpōtiki,0,Bay of Plenty,state highway,sealed,115.6,0,16,16,Fonterra Edgecumbe,-38.0043,177.2898
+Te Teko Road,,Edgecumbe,1,Bay of Plenty,local main road,sealed,6.8,0,16,16,Fonterra Edgecumbe,-37.9846,176.8285
+Crawford Road,,Tauriko,3,Bay of Plenty,local main road,sealed,3.6,0,16,16,Fonterra Tirau,-37.732,176.0679
+Junction Road,,Te Puna,4,Bay of Plenty,back road,part gravel,2.7,1.6,16,16,Fonterra Tirau,-37.7179,176.0549
+Saint John Street,SH 2;SH 35,Ōpōtiki,1,Bay of Plenty,state highway,sealed,1.3,0,16,16,Fonterra Edgecumbe,-38.0121,177.2871
+SH 35,,Ōpōtiki,0,Bay of Plenty,state highway,sealed,0,0,16,16,Fonterra Edgecumbe,-38.0043,177.2872
+Tauranga West Road,SH 2,Te Puna,3,Bay of Plenty,state highway,sealed,16.8,0,15,15,Fonterra Tirau,-37.6905,176.042
+Tauranga Direct Road,SH 36,Hamurana,2,Bay of Plenty,state highway,sealed,11.9,0,15,15,Fonterra Tirau,-38.0397,176.2228
+Minden Road,,Te Puna,3,Bay of Plenty,state highway,sealed,6.1,0,15,15,Fonterra Tirau,-37.705,176.0614
+SH 36,,Hamurana,2,Bay of Plenty,state highway,sealed,0.1,0,15,15,Fonterra Tirau,-38.0399,176.2228
+SH 2,,Te Puna,1,Bay of Plenty,state highway,sealed,0,0,15,15,Fonterra Tirau,-37.696,176.0727
+Troutbeck Road,,Murupara,5,Bay of Plenty,local main road,sealed,13.4,0,11,11,Fonterra Reporoa,-38.4644,176.7568
+Reid Road,,Tāneatua,1,Bay of Plenty,local main road,sealed,8.4,0,11,11,Fonterra Edgecumbe,-38.0716,177.0068
+Ash Pit Road,,Kāingaroa Forest,12,Bay of Plenty,local main road,sealed,8.4,0,11,11,Fonterra Reporoa,-38.3109,176.5
+Waimana Road,,Tāneatua,9,Bay of Plenty,back road,sealed,3.8,0,10,10,Fonterra Edgecumbe,-38.1308,177.0639
+Grant Road,,Murupara,14,Bay of Plenty,local main road,sealed,2.6,0,10,10,Fonterra Edgecumbe,-38.3458,176.787
+Oturoa Road,,Mamaku,6,Bay of Plenty,back road,sealed,9.7,0,8,8,Fonterra Tirau,-38.039,176.0891
+West Bank Road,,Edgecumbe,2,Bay of Plenty,local main road,sealed,4.9,0,8,8,Fonterra Edgecumbe,-37.9588,176.8363
+Gabriels Gully Road,,Ōhiwa,5,Bay of Plenty,back road,part gravel,3.9,0.5,8,8,Fonterra Edgecumbe,-38.0251,177.1944
+Waiotahi Valley Road,,Ōhiwa,4,Bay of Plenty,back road,sealed,3.6,0,8,8,Fonterra Edgecumbe,-38.0219,177.1882
+College Road,,Edgecumbe,1,Bay of Plenty,local main road,sealed,1.5,0,8,8,Fonterra Edgecumbe,-37.9716,176.8288
+Waiotahi Valley Back Road,,Ōhiwa,4,Bay of Plenty,back road,sealed,0.2,0,8,8,Fonterra Edgecumbe,-38.0202,177.1869
+State Highway 2,SH 2,Fairview,6,Bay of Plenty,state highway,sealed,20.3,0,7,7,Fonterra Tirau,-37.634,175.9595
+Otara Road,,Ōpōtiki,2,Bay of Plenty,back road,sealed,7.2,0,7,7,Fonterra Edgecumbe,-38.0203,177.2901
+Otakiri Road,,Edgecumbe,2,Bay of Plenty,local main road,sealed,7,0,7,7,Fonterra Edgecumbe,-37.9853,176.8065
+Haumea Road,,Murupara,10,Bay of Plenty,back road,sealed,4.4,0,7,7,Fonterra Edgecumbe,-38.3791,176.7607
+Jellicoe Street,,Te Puke,1,Bay of Plenty,main road,sealed,2.2,0,7,7,Fonterra Edgecumbe,-37.7863,176.333
+Pongakawa School Road,,Paengaroa,6,Bay of Plenty,back road,sealed,1.4,0,7,7,Fonterra Edgecumbe,-37.83,176.4751
+Thornton Road,,Edgecumbe,7,Bay of Plenty,main road,sealed,13.3,0,6,6,Fonterra Edgecumbe,-37.9217,176.866
+Otamarakau Valley Road,,Pukehina Beach,11,Bay of Plenty,back road,part gravel,7,0.9,6,6,Fonterra Edgecumbe,-37.8489,176.601
+Pongakawa Bush Road,,Paengaroa,7,Bay of Plenty,back road,sealed,6.4,0,6,6,Fonterra Edgecumbe,-37.8499,176.4849
+Wilson Road,,Paengaroa,3,Bay of Plenty,local main road,sealed,5.1,0,6,6,Fonterra Edgecumbe,-37.8015,176.4275
+Maketu Road,,Paengaroa,4,Bay of Plenty,local main road,sealed,4.2,0,6,6,Fonterra Edgecumbe,-37.7941,176.393
+Caverhill Road,,Matatā,5,Bay of Plenty,local main road,sealed,1.6,0,6,6,Fonterra Edgecumbe,-37.9304,176.7493
+Mamaku Street,,Mamaku,1,Bay of Plenty,local main road,sealed,0.7,0,6,6,Fonterra Tirau,-38.0941,176.0814
+Kaponga Street,,Mamaku,1,Bay of Plenty,local main road,sealed,0.2,0,6,6,Fonterra Tirau,-38.0945,176.0816
+Tauranga Eastern Link,SH 2,Paengaroa,3,Bay of Plenty,state highway,sealed,21,0,5,5,Fonterra Edgecumbe,-37.7984,176.3986
+Rotoehu Road,,Pukehina Beach,8,Bay of Plenty,local main road,sealed,12.7,0,5,5,Fonterra Edgecumbe,-37.8569,176.5085
+State Highway 5,SH 5;SH 30,Rotorua,4,Bay of Plenty,state highway,sealed,8.5,0,5,5,Fonterra Reporoa,-38.1766,176.2482
+Pah Road,,Te Puke,4,Bay of Plenty,back road,sealed,4.6,0,5,5,Fonterra Edgecumbe,-37.789,176.3708
+Woodlands Road,,Ōpōtiki,2,Bay of Plenty,street,sealed,4.2,0,5,5,Fonterra Edgecumbe,-38.0142,177.2701
+Wharere Road,,Pukehina Beach,5,Bay of Plenty,back road,part gravel,3.9,2.8,5,5,Fonterra Edgecumbe,-37.8196,176.4853
+Te Tumu Road,,Paengaroa,5,Bay of Plenty,local main road,sealed,3.7,0,5,5,Fonterra Edgecumbe,-37.7826,176.3927
+Ruatoki Valley Road,,Tāneatua,8,Bay of Plenty,local main road,sealed,3.4,0,5,5,Fonterra Edgecumbe,-38.1372,177.0056
+Raroa Road,,Tāneatua,11,Bay of Plenty,back road,part gravel,2.6,1.1,5,5,Fonterra Edgecumbe,-38.1489,177.0706
+Brown Road,,Waiotahe,5,Bay of Plenty,back road,part gravel,1.8,1.1,5,5,Fonterra Edgecumbe,-38.0287,177.2086
+Tāneatua Road,,Tāneatua,1,Bay of Plenty,main road,sealed,6.2,0,4,4,Fonterra Edgecumbe,-38.0545,176.9976
+Kaharoa Road,,Hamurana,4,Bay of Plenty,back road,sealed,5.3,0,4,4,Fonterra Tirau,-37.9998,176.2271
+Greig Road,,Edgecumbe,5,Bay of Plenty,back road,sealed,5.1,0,4,4,Fonterra Edgecumbe,-37.9281,176.8386
+Waioeka Road,SH 2,Ōpōtiki,3,Bay of Plenty,state highway,sealed,5.1,0,4,4,Fonterra Edgecumbe,-38.0346,177.2903
+Mclean Road,,Edgecumbe,5,Bay of Plenty,back road,sealed,4.7,0,4,4,Fonterra Edgecumbe,-37.967,176.8842
+Bell Road,,Pāpāmoa,4,Bay of Plenty,local main road,sealed,4.5,0,4,4,Fonterra Edgecumbe,-37.7329,176.3141
+Sutherland Road,,Edgecumbe,6,Bay of Plenty,street,part gravel,4.3,1.3,4,4,Fonterra Edgecumbe,-37.941,176.7775
+Ōmokoroa Road,,Ōmokoroa,1,Bay of Plenty,main road,sealed,3.5,0,4,4,Fonterra Tirau,-37.6506,176.0289
+Pukehina Beach Road,,Pukehina Beach,3,Bay of Plenty,back road,sealed,3.5,0,4,4,Fonterra Edgecumbe,-37.8101,176.5122
+Powdrell Road,,Edgecumbe,6,Bay of Plenty,back road,sealed,3.4,0,4,4,Fonterra Edgecumbe,-37.9694,176.8935
+Foster Road,,Tāneatua,2,Bay of Plenty,back road,sealed,3.3,0,4,4,Fonterra Edgecumbe,-38.0549,176.9797
+Jolly Road,,Murupara,5,Bay of Plenty,back road,sealed,3.2,0,4,4,Fonterra Reporoa,-38.4446,176.7562
+Pyes Pa Road,SH 36,Hamurana,10,Bay of Plenty,state highway,sealed,2.7,0,4,4,Fonterra Tirau,-37.9607,176.1714
+Ohotu Road,,Tāneatua,8,Bay of Plenty,back road,sealed,2.3,0,4,4,Fonterra Edgecumbe,-38.1411,177.0035
+Waitaruna Road,,Murupara,8,Bay of Plenty,back road,sealed,2.2,0,4,4,Fonterra Edgecumbe,-38.4016,176.7738
+Wilson Road South,,Paengaroa,0,Bay of Plenty,back road,sealed,2.2,0,4,4,Fonterra Edgecumbe,-37.8214,176.4117
+Dip Road,,Ōpōtiki,4,Bay of Plenty,back road,sealed,1.8,0,4,4,Fonterra Edgecumbe,-38.031,177.2615
+Verralls Road,,Waiotahe,5,Bay of Plenty,back road,sealed,1.7,0,4,4,Fonterra Edgecumbe,-38.0304,177.2171
+Hukutaia Road,,Ōpōtiki,3,Bay of Plenty,back road,sealed,1.4,0,4,4,Fonterra Edgecumbe,-38.018,177.2628
+Omokoroa Road,,Ōmokoroa,3,Bay of Plenty,main road,sealed,1.3,0,4,4,Fonterra Tirau,-37.6377,176.0445
+Harbour View Road,,Ōmokoroa,4,Bay of Plenty,street,sealed,0.6,0,4,4,Fonterra Tirau,-37.6289,176.0498
+Myrtle Drive,,Ōmokoroa,4,Bay of Plenty,street,sealed,0.3,0,4,4,Fonterra Tirau,-37.6284,176.0504
+Domain Road,,Pāpāmoa,1,Bay of Plenty,main road,sealed,0.2,0,4,4,Fonterra Edgecumbe,-37.7144,176.2836
+SH 2,,Fairview,2,Bay of Plenty,state highway,sealed,0,0,4,4,Fonterra Tirau,-37.6045,175.9368
+Te Whaiti Road,,Minginui,9,Bay of Plenty,main road,sealed,17.2,0,3,3,Fonterra Reporoa,-38.5567,176.7404
+Pyes Pa Road,SH 36,Tauriko,9,Bay of Plenty,state highway,sealed,16.4,0,3,3,Fonterra Tirau,-37.8157,176.1251
+Manawahe Road,,Matatā,5,Bay of Plenty,back road,sealed,16.3,0,3,3,Fonterra Edgecumbe,-37.9295,176.7299
+Te Matai Road,,Te Puke,9,Bay of Plenty,local main road,sealed,14.4,0,3,3,Fonterra Edgecumbe,-37.8639,176.3057
+Rangiuru Road,,Paengaroa,3,Bay of Plenty,back road,sealed,11.2,0,3,3,Fonterra Edgecumbe,-37.8227,176.373
+Maniatutu Road,,Paengaroa,5,Bay of Plenty,local main road,sealed,9.7,0,3,3,Fonterra Edgecumbe,-37.8501,176.4536
+McLaren Falls Road,,Tauriko,9,Bay of Plenty,back road,sealed,9.5,0,3,3,Fonterra Tirau,-37.8031,176.0435
+Brett Road,,Kāingaroa Forest,14,Bay of Plenty,local main road,sealed,8.7,0,3,3,Fonterra Reporoa,-38.3124,176.4666
+Minginui Road,,Minginui,7,Bay of Plenty,back road,gravel,7.1,7.1,3,3,Fonterra Reporoa,-38.59,176.7752
+Te Matai Road,,Hamurana,11,Bay of Plenty,local main road,sealed,6.9,0,3,3,Fonterra Tirau,-37.9551,176.175
+Otara East Road,,Ōpōtiki,4,Bay of Plenty,back road,sealed,6.8,0,3,3,Fonterra Edgecumbe,-38.0236,177.3273
+Awahou Road,,Tāneatua,1,Bay of Plenty,back road,sealed,5.9,0,3,3,Fonterra Edgecumbe,-38.0738,177.007
+State Highway 30,SH 30,Rotorua,6,Bay of Plenty,state highway,sealed,5.1,0,3,3,Fonterra Reporoa,-38.1885,176.2323
+Kapukapu Road,,Hamurana,6,Bay of Plenty,back road,sealed,4.5,0,3,3,Fonterra Tirau,-37.9823,176.2388
+South Road,,Mamaku,1,Bay of Plenty,back road,part gravel,4.3,3.9,3,3,Fonterra Tirau,-38.1013,176.0796
+Paerata Ridge Road,,Waiotahe,5,Bay of Plenty,back road,sealed,4.3,0,3,3,Fonterra Edgecumbe,-38.0341,177.225
+Gow Road,,Edgecumbe,3,Bay of Plenty,street,sealed,3.7,0,3,3,Fonterra Edgecumbe,-37.9596,176.8036
+Horomanga Road,,Murupara,12,Bay of Plenty,back road,sealed,3.6,0,3,3,Fonterra Edgecumbe,-38.363,176.7711
+Lowe Road,,Tāneatua,13,Bay of Plenty,back road,sealed,3.2,0,3,3,Fonterra Edgecumbe,-38.1561,177.1039
+Sisam Valley Road,,Tāneatua,3,Bay of Plenty,back road,gravel,3.2,3.1,3,3,Fonterra Edgecumbe,-38.0828,176.9742
+Station Road,,Whakatāne,7,Bay of Plenty,back road,sealed,3.1,0,3,3,Fonterra Edgecumbe,-38.0043,176.9445
+Ngamotu Road,,Kāingaroa Forest,13,Bay of Plenty,back road,sealed,3,0,3,3,Fonterra Reporoa,-38.2925,176.5444
+Awaiti South Road,SH 34,Edgecumbe,5,Bay of Plenty,state highway,sealed,2.8,0,3,3,Fonterra Edgecumbe,-37.9535,176.7854
+Motu Road,,Ōpōtiki,9,Bay of Plenty,local main road,sealed,2.8,0,3,3,Fonterra Edgecumbe,-37.9956,177.3923
+Hodges Road,,Tāneatua,11,Bay of Plenty,back road,sealed,2.7,0,3,3,Fonterra Edgecumbe,-38.1463,177.0814
+Kaituna Road,,Maketu,5,Bay of Plenty,local main road,sealed,2.4,0,3,3,Fonterra Edgecumbe,-37.7614,176.3968
+Gault Road,,Ōpōtiki,4,Bay of Plenty,back road,sealed,2.4,0,3,3,Fonterra Edgecumbe,-38.0237,177.3268
+Black Road,,Paengaroa,1,Bay of Plenty,back road,sealed,2.2,0,3,3,Fonterra Edgecumbe,-37.8245,176.4223
+Pyes Pa Bypass,SH 36,Tauriko,4,Bay of Plenty,state highway,sealed,2.1,0,3,3,Fonterra Tirau,-37.7682,176.1155
+Toone Road,,Ōhiwa,6,Bay of Plenty,back road,sealed,2,0,3,3,Fonterra Edgecumbe,-38.0393,177.1685
+Kaweroa Drive,,Tauriko,3,Bay of Plenty,main road,sealed,2,0,3,3,Fonterra Tirau,-37.7617,176.0961
+Matahi Valley Road,,Tāneatua,14,Bay of Plenty,back road,sealed,1.9,0,3,3,Fonterra Edgecumbe,-38.1664,177.1108
+Northern Boundary Road,,Kāingaroa Forest,10,Bay of Plenty,local main road,sealed,1.2,0,3,3,Fonterra Reporoa,-38.3548,176.4661
+Matakokiri Drive,,Tauriko,2,Bay of Plenty,back road,sealed,1,0,3,3,Fonterra Tirau,-37.7556,176.0981
+Mauku Street,,Mamaku,1,Bay of Plenty,local main road,sealed,0.6,0,3,3,Fonterra Tirau,-38.0964,176.0818
+Paraone Koikoi Drive,,Tauriko,2,Bay of Plenty,local main road,sealed,0.3,0,3,3,Fonterra Tirau,-37.7537,176.1021
+SH 30,,Coastlands,2,Bay of Plenty,state highway,sealed,0.1,0,3,3,Fonterra Edgecumbe,-37.9529,176.9652
+Taurikura Drive,,Tauriko,3,Bay of Plenty,main road,sealed,0.1,0,3,3,Fonterra Tirau,-37.7589,176.0811
+SH 36,,Tauriko,4,Bay of Plenty,state highway,sealed,0,0,3,3,Fonterra Tirau,-37.7685,176.1156
+Ōmanawa Road,,Tauriko,4,Bay of Plenty,back road,sealed,14.1,0,2,2,Fonterra Tirau,-37.7635,176.0682
+State Highway 33,SH 33,Tikitere,1,Bay of Plenty,state highway,sealed,10.1,0,2,2,Fonterra Reporoa,-38.0631,176.3307
+Taumata Road,,Tauriko,14,Bay of Plenty,back road,part gravel,9.9,7.8,2,2,Fonterra Tirau,-37.8638,176.1102
+Braemar Road,,Matatā,6,Bay of Plenty,local main road,sealed,9.8,0,2,2,Fonterra Edgecumbe,-37.9389,176.7467
+Wainui Road,,Ōhope,3,Bay of Plenty,main road,sealed,9.6,0,2,2,Fonterra Edgecumbe,-37.9947,177.0571
+Te Ngae Road,SH 30,Rotorua,4,Bay of Plenty,state highway,sealed,7.5,0,2,2,Fonterra Reporoa,-38.1312,176.2999
+Roydon Downs Road,,Paengaroa,8,Bay of Plenty,back road,part gravel,6.8,2.8,2,2,Fonterra Edgecumbe,-37.8938,176.4235
+Wright Road,,Fairview,3,Bay of Plenty,back road,sealed,6.3,0,2,2,Fonterra Tirau,-37.6122,175.9467
+State Highway 29A,SH 29A,Greerton,2,Bay of Plenty,state highway,sealed,6.1,0,2,2,Fonterra Tirau,-37.7387,176.1404
+Te Waerenga Road,,Hamurana,3,Bay of Plenty,back road,sealed,5.2,0,2,2,Fonterra Tirau,-38.0112,176.2287
+Whakamarama Road,,Ōmokoroa,6,Bay of Plenty,back road,sealed,5.1,0,2,2,Fonterra Tirau,-37.708,176.0018
+Central Road,,Hamurana,3,Bay of Plenty,back road,sealed,4,0,2,2,Fonterra Tirau,-38.0493,176.2103
+Ōhope Road,,Ōhope,2,Bay of Plenty,main road,sealed,3.4,0,2,2,Fonterra Edgecumbe,-37.9641,177.0333
+Pōhutukawa Avenue,,Ōhope,1,Bay of Plenty,main road,sealed,3.3,0,2,2,Fonterra Edgecumbe,-37.9748,177.0688
+Republican Road,,Kāingaroa Forest,11,Bay of Plenty,back road,sealed,3.3,0.1,2,2,Fonterra Reporoa,-38.3201,176.5229
+Hereford Park Road,,Pukehina Beach,10,Bay of Plenty,back road,part gravel,3.2,2.7,2,2,Fonterra Edgecumbe,-37.8667,176.5407
+Vaughan Road,,Rotorua,3,Bay of Plenty,local main road,sealed,2.9,0,2,2,Fonterra Reporoa,-38.1362,176.2853
+Kaituna River Road,,Te Puke,4,Bay of Plenty,back road,part gravel,2.9,2,2,2,Fonterra Edgecumbe,-37.7885,176.3671
+Awaiti North Road,,Edgecumbe,5,Bay of Plenty,street,part gravel,2.8,0.2,2,2,Fonterra Edgecumbe,-37.9413,176.7928
+Yankee Road,,Kāingaroa Forest,10,Bay of Plenty,local main road,sealed,2.6,0,2,2,Fonterra Reporoa,-38.3504,176.4766
+Waihī Beach Road,,Waihī Beach,3,Bay of Plenty,main road,sealed,2.5,0,2,2,Fonterra Waitoa,-37.4162,175.9067
+Grieve Road,,Edgecumbe,4,Bay of Plenty,back road,sealed,2.5,0,2,2,Fonterra Edgecumbe,-37.9854,176.7812
+Lockington Road,,Fairview,2,Bay of Plenty,back road,sealed,2.5,0,2,2,Fonterra Tirau,-37.6111,175.9236
+Old Creamery Road,,Waiotahe,4,Bay of Plenty,back road,gravel,2.5,2.5,2,2,Fonterra Edgecumbe,-38.0279,177.2351
+McGregor Road,,Ōpōtiki,5,Bay of Plenty,back road,sealed,2.4,0,2,2,Fonterra Edgecumbe,-38.0429,177.2612
+Bell Road,,Tāneatua,13,Bay of Plenty,back road,sealed,2.3,0,2,2,Fonterra Edgecumbe,-38.1405,177.1185
+Kopuriki Road,,Murupara,14,Bay of Plenty,main road,sealed,2.2,0,2,2,Fonterra Edgecumbe,-38.3459,176.7795
+Seddon Street,,Te Puke,1,Bay of Plenty,back road,part gravel,2.1,1,2,2,Fonterra Edgecumbe,-37.7734,176.3287
+Roy Road,,Hamurana,7,Bay of Plenty,back road,gravel,2.1,2.1,2,2,Fonterra Tirau,-37.994,176.1874
+Moody Road,,Te Teko,5,Bay of Plenty,back road,gravel,2,2,2,2,Fonterra Edgecumbe,-38.0232,176.7347
+McIntosh Road,,Pukehina Beach,4,Bay of Plenty,back road,gravel,1.8,1.8,2,2,Fonterra Edgecumbe,-37.8122,176.4934
+Sala Street,SH 30,Rotorua,3,Bay of Plenty,state highway,sealed,1.7,0,2,2,Fonterra Reporoa,-38.1588,176.2539
+Rewarau Road,,Tāneatua,8,Bay of Plenty,back road,sealed,1.7,0,2,2,Fonterra Edgecumbe,-38.1315,176.9803
+Omeheu Road,,Edgecumbe,3,Bay of Plenty,back road,sealed,1.6,0,2,2,Fonterra Edgecumbe,-37.9655,176.8015
+Mangamutu Road,,Murupara,8,Bay of Plenty,back road,gravel,1.5,1.5,2,2,Fonterra Edgecumbe,-38.4016,176.7673
+Gaskill Road,,Ōpōtiki,9,Bay of Plenty,back road,gravel,1.5,1.5,2,2,Fonterra Edgecumbe,-38.0136,177.3943
+Gorge Road,,Whakatāne,2,Bay of Plenty,main road,sealed,1.4,0,2,2,Fonterra Edgecumbe,-37.9639,177.006
+Bryce Road,,Rotorua,8,Bay of Plenty,back road,sealed,1.4,0,2,2,Fonterra Reporoa,-38.2078,176.2251
+Pukehina Station Road,,Pukehina Beach,7,Bay of Plenty,back road,sealed,1.4,0,2,2,Fonterra Edgecumbe,-37.8424,176.5331
+Hemo Road,SH 30;SH 5,Rotorua,3,Bay of Plenty,state highway,sealed,1.1,0,2,2,Fonterra Reporoa,-38.1633,176.2501
+Pongakawa Station Road,,Pukehina Beach,6,Bay of Plenty,back road,sealed,1.1,0,2,2,Fonterra Edgecumbe,-37.8254,176.4852
+Smith Road,,Edgecumbe,7,Bay of Plenty,back road,sealed,1.1,0,2,2,Fonterra Edgecumbe,-37.9137,176.8389
+Dansey Road,,Mamaku,1,Bay of Plenty,local main road,sealed,1,0,2,2,Fonterra Tirau,-38.0948,176.0861
+Waterford Road,SH 2,Katikati,1,Bay of Plenty,state highway,sealed,1,0,2,2,Fonterra Waitoa,-37.5473,175.9106
+Dickinson Road,,Waiotahe,4,Bay of Plenty,back road,gravel,1,1,2,2,Fonterra Edgecumbe,-38.0262,177.2472
+Domain Road,,Whakatāne,1,Bay of Plenty,main road,sealed,0.8,0,2,2,Fonterra Edgecumbe,-37.9585,176.9824
+Landing Road,,Whakatāne,1,Bay of Plenty,main road,sealed,0.7,0,2,2,Fonterra Edgecumbe,-37.9584,176.9809
+Collins Lane,,Te Puke,3,Bay of Plenty,back road,part gravel,0.7,0.4,2,2,Fonterra Edgecumbe,-37.7664,176.3074
+Pollen Street,,Matatā,0,Bay of Plenty,street,sealed,0.6,0,2,2,Fonterra Edgecumbe,-37.8925,176.7591
+Barrett Road,,Ōmokoroa,3,Bay of Plenty,street,sealed,0.5,0,2,2,Fonterra Tirau,-37.6823,176.0231
+Commerce Lane,,Te Puke,0,Bay of Plenty,back road,sealed,0.4,0,2,2,Fonterra Edgecumbe,-37.7846,176.3294
+Tarena Street,,Mamaku,1,Bay of Plenty,local main road,sealed,0.3,0,2,2,Fonterra Tirau,-38.0964,176.082
+Station Road,,Te Puke,0,Bay of Plenty,street,sealed,0.3,0,2,2,Fonterra Edgecumbe,-37.7815,176.3281
+Old Highway,,Ōmokoroa,3,Bay of Plenty,back road,sealed,0.3,0,2,2,Fonterra Tirau,-37.6846,176.023
+Commerce Street,,Whakatāne,1,Bay of Plenty,main road,sealed,0.2,0,2,2,Fonterra Edgecumbe,-37.9608,176.9912
+Jocelyn Street,,Te Puke,0,Bay of Plenty,back road,sealed,0.2,0,2,2,Fonterra Edgecumbe,-37.7833,176.3272
+McAlister Street,,Whakatāne,1,Bay of Plenty,main road,sealed,0.2,0,2,2,Fonterra Edgecumbe,-37.9586,176.9909
+Crooked Road,,Waiotahe,4,Bay of Plenty,back road,sealed,0.2,0,2,2,Fonterra Edgecumbe,-38.0287,177.2452
+Fenton Street,SH 30,Rotorua,3,Bay of Plenty,state highway,sealed,0.2,0,2,2,Fonterra Reporoa,-38.1597,176.2538
+SH 29A,,Greerton,2,Bay of Plenty,state highway,sealed,0.1,0,2,2,Fonterra Tirau,-37.7386,176.1413
+Tauriko Roundabout,SH 29,Tauriko,0,Bay of Plenty,state highway,sealed,0.1,0,2,2,Fonterra Tirau,-37.7355,176.1081
+Owhata Road,,Rotorua,4,Bay of Plenty,local main road,unknown,0.1,0,2,2,Fonterra Reporoa,-38.1336,176.2962
+King Street,,Te Puke,0,Bay of Plenty,back road,sealed,0.1,0,2,2,Fonterra Edgecumbe,-37.7855,176.3308
+Belk Road South,,Tauriko,13,Bay of Plenty,back road,sealed,0,0,2,2,Fonterra Tirau,-37.8536,176.0993
+SH 30,,Rotorua,3,Bay of Plenty,state highway,sealed,0,0,2,2,Fonterra Reporoa,-38.1589,176.2539
+Ōwhata Roundabout,SH 30,Rotorua,4,Bay of Plenty,state highway,sealed,0,0,2,2,Fonterra Reporoa,-38.1337,176.2965
+Hemo Gorge Roundabout,SH 5;SH 30,Rotorua,3,Bay of Plenty,state highway,sealed,0,0,2,2,Fonterra Reporoa,-38.1653,176.2467
+Barkes Corner Roundabout,SH 29A,Greerton,1,Bay of Plenty,state highway,sealed,0,0,2,2,Fonterra Tirau,-37.735,176.1232
+Te Ngae Roundabout,SH 30,Tikitere,1,Bay of Plenty,state highway,sealed,0,0,2,2,Fonterra Reporoa,-38.0794,176.3259
+Hamiora Place,,Rotorua,2,Bay of Plenty,back road,sealed,0,0,2,2,Fonterra Reporoa,-38.1497,176.2715
+Maniatutu Road,,Ōkere Falls,6,Bay of Plenty,local main road,part gravel,8.9,1.3,1,1,Fonterra Reporoa,-38.0066,176.4107
+Ridge Road,,Paengaroa,9,Bay of Plenty,back road,part gravel,5.5,3.9,1,1,Fonterra Edgecumbe,-37.9017,176.4238
+Matahui Road,,Fairview,5,Bay of Plenty,back road,part gravel,4.6,0.4,1,1,Fonterra Tirau,-37.5837,175.9735
+Kawerau Road,SH 34,Te Teko,4,Bay of Plenty,state highway,sealed,4.5,0,1,1,Fonterra Edgecumbe,-38.0455,176.7543
+Welcome Bay Road,,Welcome Bay,2,Bay of Plenty,main road,sealed,4.1,0,1,1,Fonterra Tirau,-37.7273,176.2052
+Owhakatoro Road,,Tāneatua,9,Bay of Plenty,back road,gravel,4.1,4.1,1,1,Fonterra Edgecumbe,-38.1367,176.9478
+Mangamate Road,,Murupara,6,Bay of Plenty,back road,sealed,3.9,0,1,1,Fonterra Reporoa,-38.4211,176.7547
+Omarumutu Road,,Ōpōtiki,11,Bay of Plenty,back road,sealed,3.3,0,1,1,Fonterra Edgecumbe,-38.0013,177.4081
+Ross Road,,Ōmokoroa,6,Bay of Plenty,back road,sealed,3.2,0,1,1,Fonterra Tirau,-37.6992,175.9827
+Johnson Road,,Pukehina Beach,12,Bay of Plenty,back road,part gravel,3,2.2,1,1,Fonterra Edgecumbe,-37.8852,176.5236
+Otakiri Soldiers Road,,Edgecumbe,7,Bay of Plenty,street,sealed,3,0,1,1,Fonterra Edgecumbe,-37.9826,176.7481
+Tirohanga Road,,Ōpōtiki,6,Bay of Plenty,back road,sealed,2.9,0,1,1,Fonterra Edgecumbe,-38.0031,177.3515
+Hauone Road,,Matatā,10,Bay of Plenty,back road,sealed,2.5,0,1,1,Fonterra Edgecumbe,-37.8579,176.6477
+Golf Road,,Murupara,3,Bay of Plenty,back road,sealed,2.4,0,1,1,Fonterra Reporoa,-38.4864,176.7119
+Upper Ohauiti Road,,Welcome Bay,4,Bay of Plenty,local main road,sealed,2.3,0,1,1,Fonterra Tirau,-37.7646,176.1748
+Campbell Road,,Pukehina Beach,11,Bay of Plenty,back road,gravel,2.3,2.3,1,1,Fonterra Edgecumbe,-37.8668,176.5676
+Pahoia Road,,Ōmokoroa,2,Bay of Plenty,back road,sealed,2.2,0,1,1,Fonterra Tirau,-37.6496,175.999
+Allport Road,,Paengaroa,9,Bay of Plenty,back road,sealed,2.2,0,1,1,Fonterra Edgecumbe,-37.9001,176.4034
+Stewart Road,,Hamurana,5,Bay of Plenty,back road,gravel,2.2,2.2,1,1,Fonterra Tirau,-38.0078,176.1899
+Burnett Road,,Tāneatua,12,Bay of Plenty,street,sealed,2.2,0,1,1,Fonterra Edgecumbe,-38.1157,177.1234
+Ohaua Road,,Tāneatua,8,Bay of Plenty,back road,sealed,2.2,0,1,1,Fonterra Edgecumbe,-38.1328,176.9671
+Te Rahu Road,,Coastlands,5,Bay of Plenty,back road,sealed,2.1,0,1,1,Fonterra Edgecumbe,-37.9741,176.932
+Kirkbride Road,,Tāneatua,11,Bay of Plenty,back road,gravel,2.1,2.1,1,1,Fonterra Edgecumbe,-38.1514,177.061
+Tara Road,,Pāpāmoa,2,Bay of Plenty,main road,sealed,2,0,1,1,Fonterra Edgecumbe,-37.7144,176.2983
+Hamurana Road,,Mourea,1,Bay of Plenty,local main road,sealed,2,0,1,1,Fonterra Reporoa,-38.0399,176.3298
+Ohauiti Road,,Welcome Bay,3,Bay of Plenty,local main road,sealed,2,0,1,1,Fonterra Tirau,-37.7437,176.1617
+Paekoa Road,,Tāneatua,8,Bay of Plenty,back road,sealed,2,0,1,1,Fonterra Edgecumbe,-38.1381,176.9771
+Capamagian Drive,,Island View,2,Bay of Plenty,street,sealed,2,0,1,1,Fonterra Waitoa,-37.4283,175.9408
+Athenree Road,,Athenree,3,Bay of Plenty,main road,sealed,1.9,0,1,1,Fonterra Waitoa,-37.456,175.9373
+Te Puke Quarry Road,,Te Puke,3,Bay of Plenty,back road,sealed,1.9,0,1,1,Fonterra Edgecumbe,-37.7755,176.3001
+Tuite Road,,Tāneatua,13,Bay of Plenty,back road,gravel,1.9,1.9,1,1,Fonterra Edgecumbe,-38.1081,177.1446
+Billing Road,,Pukehina Beach,12,Bay of Plenty,back road,sealed,1.9,0,1,1,Fonterra Edgecumbe,-37.8851,176.5362
+Sharp Road,,Fairview,1,Bay of Plenty,back road,sealed,1.8,0,1,1,Fonterra Tirau,-37.5864,175.9225
+Jackson Road,,Ōpōtiki,9,Bay of Plenty,back road,part gravel,1.8,0.5,1,1,Fonterra Edgecumbe,-37.9991,177.3851
+Golf Links Road,,Coastlands,3,Bay of Plenty,back road,sealed,1.8,0,1,1,Fonterra Edgecumbe,-37.9349,176.9393
+Gavin Road,,Kāingaroa Forest,11,Bay of Plenty,back road,sealed,1.8,0,1,1,Fonterra Reporoa,-38.3157,176.5417
+Putiki Road,,Edgecumbe,2,Bay of Plenty,back road,sealed,1.8,0,1,1,Fonterra Edgecumbe,-37.9768,176.8509
+Warrington Road,,Ōpōtiki,7,Bay of Plenty,back road,part gravel,1.8,0.5,1,1,Fonterra Edgecumbe,-38.0626,177.3034
+State Highway 33,SH 33,Paengaroa,1,Bay of Plenty,state highway,sealed,1.7,0,1,1,Fonterra Edgecumbe,-37.8286,176.408
+Downard Road,,Tāneatua,5,Bay of Plenty,back road,sealed,1.7,0,1,1,Fonterra Edgecumbe,-38.0386,176.9633
+Fermah Road,,Coastlands,7,Bay of Plenty,back road,gravel,1.7,1.7,1,1,Fonterra Edgecumbe,-37.988,176.9252
+Arawa Road,,Whakatāne,3,Bay of Plenty,local main road,sealed,1.6,0,1,1,Fonterra Edgecumbe,-37.9747,176.9768
+Busby Road,,Katikati,2,Bay of Plenty,street,sealed,1.6,0,1,1,Fonterra Waitoa,-37.5533,175.8975
+Cutwater Road,,Pukehina Beach,2,Bay of Plenty,street,sealed,1.6,0,1,1,Fonterra Edgecumbe,-37.7961,176.5038
+Amokura Road,,Ōpōtiki,7,Bay of Plenty,back road,part gravel,1.6,1.2,1,1,Fonterra Edgecumbe,-38.0615,177.2654
+Fergus Road,,Waihī Beach,2,Bay of Plenty,back road,gravel,1.6,1.6,1,1,Fonterra Waitoa,-37.4198,175.9264
+Steele Road,,Athenree,1,Bay of Plenty,main road,sealed,1.5,0,1,1,Fonterra Waitoa,-37.4463,175.9492
+Tablelands Road,,Ōpōtiki,2,Bay of Plenty,back road,sealed,1.5,0,1,1,Fonterra Edgecumbe,-38.0043,177.3124
+Gow Road,,Ōpōtiki,2,Bay of Plenty,back road,sealed,1.4,0,1,1,Fonterra Edgecumbe,-38.0065,177.3062
+Papanui Road,,Kawerau,21,Bay of Plenty,back road,gravel,1.4,1.4,1,1,Fonterra Edgecumbe,-38.2366,176.8431
+Pukehina Parade,,Pukehina Beach,2,Bay of Plenty,street,sealed,1.3,0,1,1,Fonterra Edgecumbe,-37.7893,176.5277
+McGinley Road,,Ōpōtiki,5,Bay of Plenty,back road,gravel,1.3,1.3,1,1,Fonterra Edgecumbe,-38.0454,177.3214
+Angle Road,,Edgecumbe,6,Bay of Plenty,back road,sealed,1.3,0,1,1,Fonterra Edgecumbe,-37.977,176.8974
+Parton Road,,Pāpāmoa,2,Bay of Plenty,local main road,sealed,1.3,0,1,1,Fonterra Edgecumbe,-37.7146,176.308
+Hinemoa Street,,Whakatāne,2,Bay of Plenty,local main road,sealed,1.2,0,1,1,Fonterra Edgecumbe,-37.9589,176.9736
+Tainui Road,,Pukehina Beach,5,Bay of Plenty,back road,part gravel,1.2,0.6,1,1,Fonterra Edgecumbe,-37.81,176.4733
+Onepu Spring Road,,Te Teko,5,Bay of Plenty,back road,sealed,1.2,0,1,1,Fonterra Edgecumbe,-38.0319,176.7372
+Okaro Road,,Lake Tarawera,13,Bay of Plenty,local main road,sealed,1.1,0,1,1,Fonterra Reporoa,-38.3079,176.3916
+Poike Road,,Welcome Bay,2,Bay of Plenty,local main road,sealed,1.1,0,1,1,Fonterra Tirau,-37.7355,176.1619
+Thompsons Track,,Fairview,1,Bay of Plenty,street,sealed,1.1,0,1,1,Fonterra Tirau,-37.6024,175.9159
+Orete Forest Road,,Te Kaha,23,Bay of Plenty,back road,gravel,1.1,1.1,1,1,Fonterra Edgecumbe,-37.6332,177.9004
+Weld Road,,Hamurana,13,Bay of Plenty,back road,sealed,1.1,0,1,1,Fonterra Tirau,-37.9464,176.1503
+Te Ara Raho Road,,Hamurana,13,Bay of Plenty,back road,sealed,1.1,0,1,1,Fonterra Tirau,-37.9496,176.1395
+Kelly Road,,Paengaroa,5,Bay of Plenty,back road,sealed,1,0,1,1,Fonterra Edgecumbe,-37.7801,176.3996
+Thornton Hall Road,,Edgecumbe,7,Bay of Plenty,back road,sealed,1,0,1,1,Fonterra Edgecumbe,-37.9221,176.867
+Te Kooti Road,,Ōhope,6,Bay of Plenty,back road,gravel,1,0.9,1,1,Fonterra Edgecumbe,-38.0217,177.0653
+Tapsell Road,,Paengaroa,5,Bay of Plenty,back road,sealed,1,0,1,1,Fonterra Edgecumbe,-37.7794,176.4043
+Wainui Road,,Ōpōtiki,18,Bay of Plenty,back road,gravel,1,1,1,1,Fonterra Edgecumbe,-37.9575,177.4821
+Benner Road,,Pukehina Beach,5,Bay of Plenty,back road,sealed,0.9,0,1,1,Fonterra Edgecumbe,-37.8216,176.5077
+Looney Road,,Ōhiwa,4,Bay of Plenty,back road,sealed,0.9,0,1,1,Fonterra Edgecumbe,-38.0088,177.1909
+Walker Road,,Ōpōtiki,4,Bay of Plenty,back road,sealed,0.9,0,1,1,Fonterra Edgecumbe,-38.0012,177.3307
+Luke Road,,Edgecumbe,5,Bay of Plenty,back road,sealed,0.9,0,1,1,Fonterra Edgecumbe,-37.9806,176.8879
+Colebrook Road,,Edgecumbe,4,Bay of Plenty,street,sealed,0.9,0,1,1,Fonterra Edgecumbe,-37.9421,176.8123
+Tawa Road,,Kāingaroa Forest,13,Bay of Plenty,back road,gravel,0.9,0.9,1,1,Fonterra Reporoa,-38.2889,176.5471
+Lewis Road,,Te Teko,6,Bay of Plenty,back road,sealed,0.9,0,1,1,Fonterra Edgecumbe,-37.994,176.7555
+Kaikokopu Road,,Paengaroa,4,Bay of Plenty,back road,sealed,0.8,0,1,1,Fonterra Edgecumbe,-37.8086,176.4571
+Raroa Pa Road,,Tāneatua,12,Bay of Plenty,back road,gravel,0.8,0.8,1,1,Fonterra Edgecumbe,-38.1634,177.0573
+Langenberger Road,,Whakatāne,4,Bay of Plenty,back road,gravel,0.8,0.8,1,1,Fonterra Edgecumbe,-37.98,176.9627
+McMillan Road,,Tanners Point,4,Bay of Plenty,back road,part gravel,0.8,0.2,1,1,Fonterra Waitoa,-37.5104,175.9147
+Burt Road,,Matatā,2,Bay of Plenty,back road,sealed,0.8,0,1,1,Fonterra Edgecumbe,-37.9066,176.7658
+Thompson Road,,Te Teko,4,Bay of Plenty,back road,gravel,0.8,0.8,1,1,Fonterra Edgecumbe,-38.0393,176.7452
+Mottram Road,,Tāneatua,13,Bay of Plenty,back road,part gravel,0.8,0.2,1,1,Fonterra Edgecumbe,-38.1321,177.133
+Ford Road,,Maketu,4,Bay of Plenty,street,sealed,0.8,0,1,1,Fonterra Edgecumbe,-37.7569,176.4132
+Pile Road,,Ōpōtiki,7,Bay of Plenty,back road,gravel,0.8,0.8,1,1,Fonterra Edgecumbe,-38.0647,177.2803
+Ohiwa Beach Road,,Ōhiwa,3,Bay of Plenty,local main road,sealed,0.7,0,1,1,Fonterra Edgecumbe,-38.0029,177.1879
+Washer Road,,Te Puke,1,Bay of Plenty,back road,sealed,0.7,0,1,1,Fonterra Edgecumbe,-37.7807,176.3166
+Jackson Road,,Hamurana,4,Bay of Plenty,back road,sealed,0.7,0,1,1,Fonterra Tirau,-38.0332,176.2012
+Waerenga Road,,Pukehina Beach,3,Bay of Plenty,back road,sealed,0.7,0,1,1,Fonterra Edgecumbe,-37.7961,176.4812
+Eagles Road,,Tāneatua,12,Bay of Plenty,back road,sealed,0.7,0,1,1,Fonterra Edgecumbe,-38.1396,177.0976
+Tawhia Road,,Kawerau,22,Bay of Plenty,back road,gravel,0.7,0.7,1,1,Fonterra Edgecumbe,-38.2442,176.8509
+Hydro Road,,Edgecumbe,1,Bay of Plenty,street,sealed,0.7,0,1,1,Fonterra Edgecumbe,-37.9841,176.8335
+Tararua Road,,Mamaku,7,Bay of Plenty,back road,gravel,0.7,0.7,1,1,Fonterra Tirau,-38.0372,176.0861
+James Cook Drive,,Welcome Bay,0,Bay of Plenty,local main road,sealed,0.6,0,1,1,Fonterra Tirau,-37.7267,176.1846
+Park Road,,Katikati,1,Bay of Plenty,local main road,sealed,0.6,0,1,1,Fonterra Waitoa,-37.547,175.9253
+Youngson Road,,Ōmokoroa,1,Bay of Plenty,back road,unknown,0.6,0,1,1,Fonterra Tirau,-37.6668,176.0144
+Arawa Avenue,,Maketu,1,Bay of Plenty,street,sealed,0.6,0,1,1,Fonterra Edgecumbe,-37.7704,176.4594
+Ohutu Road,,Murupara,11,Bay of Plenty,back road,sealed,0.6,0,1,1,Fonterra Edgecumbe,-38.3956,176.81
+Cross Road,,Tāneatua,4,Bay of Plenty,back road,sealed,0.6,0,1,1,Fonterra Edgecumbe,-38.1009,177.0015
+Herema Road,,Ōpōtiki,11,Bay of Plenty,back road,gravel,0.6,0.6,1,1,Fonterra Edgecumbe,-37.9852,177.4077
+Neewood Road,,Welcome Bay,5,Bay of Plenty,back road,sealed,0.6,0,1,1,Fonterra Tirau,-37.7705,176.1784
+Valley Road,,Whakatāne,3,Bay of Plenty,main road,sealed,0.6,0,1,1,Fonterra Edgecumbe,-37.9772,176.9863
+Scott Douglas Drive,,Hamurana,5,Bay of Plenty,street,sealed,0.5,0,1,1,Fonterra Tirau,-38.023,176.1873
+Beach Road,,Katikati,1,Bay of Plenty,local main road,sealed,0.5,0,1,1,Fonterra Waitoa,-37.552,175.9231
+Manoeka Road,,Te Puke,3,Bay of Plenty,back road,sealed,0.5,0,1,1,Fonterra Edgecumbe,-37.7648,176.2995
+Black Road,,Murupara,18,Bay of Plenty,back road,sealed,0.5,0,1,1,Fonterra Edgecumbe,-38.3155,176.8001
+Penny Road,,Hamurana,3,Bay of Plenty,back road,sealed,0.5,0,1,1,Fonterra Tirau,-38.0132,176.2656
+McIvor Road,,Te Teko,7,Bay of Plenty,back road,part gravel,0.5,0.2,1,1,Fonterra Edgecumbe,-38.0138,176.7129
+Addison Road,,Tāneatua,9,Bay of Plenty,back road,gravel,0.5,0.5,1,1,Fonterra Edgecumbe,-38.136,177.0598
+Fraser Road,,Waiotahe,4,Bay of Plenty,back road,gravel,0.5,0.5,1,1,Fonterra Edgecumbe,-38.0274,177.2225
+Rau Road,,Waiotahe,6,Bay of Plenty,back road,gravel,0.5,0.5,1,1,Fonterra Edgecumbe,-38.0385,177.2048
+Te Tawa Road,,Tāneatua,10,Bay of Plenty,back road,gravel,0.5,0.5,1,1,Fonterra Edgecumbe,-38.1506,176.9714
+Magee Road,,Coastlands,6,Bay of Plenty,street,sealed,0.5,0,1,1,Fonterra Edgecumbe,-37.9438,176.9136
+Goodall Road,,Ōmokoroa,7,Bay of Plenty,back road,gravel,0.5,0.5,1,1,Fonterra Tirau,-37.7195,175.9968
+Willow Lane,,Edgecumbe,3,Bay of Plenty,back road,sealed,0.5,0,1,1,Fonterra Edgecumbe,-37.9854,176.7906
+Casuarina Drive,,Paengaroa,5,Bay of Plenty,back road,sealed,0.4,0,1,1,Fonterra Edgecumbe,-37.8426,176.3661
+Johns Road,,Te Teko,7,Bay of Plenty,street,gravel,0.4,0.4,1,1,Fonterra Edgecumbe,-37.9958,176.7249
+Ohiwa Harbour Road,,Ōhiwa,3,Bay of Plenty,local main road,sealed,0.4,0,1,1,Fonterra Edgecumbe,-38.0038,177.1818
+Pokairoa Road,,Murupara,13,Bay of Plenty,back road,gravel,0.4,0.4,1,1,Fonterra Edgecumbe,-38.3451,176.7611
+Orini Road,,Edgecumbe,4,Bay of Plenty,back road,gravel,0.4,0.4,1,1,Fonterra Edgecumbe,-37.9587,176.8718
+Ohinepanea Road,,Pukehina Beach,7,Bay of Plenty,back road,sealed,0.4,0,1,1,Fonterra Edgecumbe,-37.8241,176.5652
+Tawhero Street,,Mamaku,1,Bay of Plenty,street,sealed,0.3,0,1,1,Fonterra Tirau,-38.1013,176.0796
+Coward Road,,Te Teko,3,Bay of Plenty,back road,gravel,0.3,0.3,1,1,Fonterra Edgecumbe,-38.0077,176.7813
+Totara Street,,Edgecumbe,1,Bay of Plenty,street,sealed,0.3,0,1,1,Fonterra Edgecumbe,-37.9821,176.827
+Waikuku Road,,Ōpōtiki,10,Bay of Plenty,back road,gravel,0.3,0.3,1,1,Fonterra Edgecumbe,-37.998,177.3987
+McFetridge Drive,,Hamurana,3,Bay of Plenty,back road,gravel,0.3,0.3,1,1,Fonterra Tirau,-38.0301,176.2031
+Welcome Bay Lane,,Welcome Bay,1,Bay of Plenty,back road,sealed,0.3,0,1,1,Fonterra Tirau,-37.7275,176.1735
+Emerton Road,,Island View,2,Bay of Plenty,main road,sealed,0.3,0,1,1,Fonterra Waitoa,-37.439,175.9457
+Tamaoho Drive,,Kawerau,4,Bay of Plenty,back road,unknown,0.3,0,1,1,Fonterra Edgecumbe,-38.0605,176.7374
+Arawa Road,,Paengaroa,5,Bay of Plenty,street,sealed,0.2,0,1,1,Fonterra Edgecumbe,-37.8233,176.4733
+Taiwhakaea Road,,Coastlands,3,Bay of Plenty,street,sealed,0.2,0,1,1,Fonterra Edgecumbe,-37.9305,176.9406
+Waitaha Road,,Welcome Bay,1,Bay of Plenty,local main road,sealed,0.2,0,1,1,Fonterra Tirau,-37.7255,176.1905
+Cameron Road,,Te Puke,1,Bay of Plenty,back road,sealed,0.1,0,1,1,Fonterra Edgecumbe,-37.782,176.3183
+Hyde Street,,Katikati,1,Bay of Plenty,street,sealed,0.1,0,1,1,Fonterra Waitoa,-37.5488,175.9107
+MacDougall Quarry Road,,Pukehina Beach,9,Bay of Plenty,back road,gravel,0.1,0.1,1,1,Fonterra Edgecumbe,-37.8606,176.5486
+Whataroa Road,,Hamurana,12,Bay of Plenty,back road,sealed,0.1,0,1,1,Fonterra Tirau,-37.9476,176.1527
+Mccutchan Road,,Edgecumbe,5,Bay of Plenty,street,sealed,0,0,1,1,Fonterra Edgecumbe,-37.9659,176.7772
+Bennett Road,,Matatā,4,Bay of Plenty,back road,gravel,0,0,1,1,Fonterra Edgecumbe,-37.8971,176.7997

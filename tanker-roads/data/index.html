@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NZ tanker roads as plain data | NZ Tanker Roads</title>
+<meta name="description" content="Road-by-road files of New Zealand roads on a modelled milk tanker route: name, nearest town, type, sealed or gravel, length and dairy sheds served. Built to be read by people and AI agents.">
+<link rel="canonical" href="https://shelfengineering.com/tanker-roads/data/">
+<link rel="icon" type="image/svg+xml" href="/assets/logo/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/logo/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/logo/favicon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NZ tanker roads as plain data | NZ Tanker Roads">
+<meta property="og:description" content="Road-by-road files of New Zealand roads on a modelled milk tanker route: name, nearest town, type, sealed or gravel, length and dairy sheds served. Built to be read by people and AI agents.">
+<meta property="og:url" content="https://shelfengineering.com/tanker-roads/data/">
+<meta property="og:site_name" content="Shelf Engineering">
+<meta property="og:image" content="https://shelfengineering.com/projects/img/tanker-roads.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" type="text/csv" title="All tanker roads" href="new-zealand.csv">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"NZ Tanker Roads","description":"Road-by-road files of New Zealand roads on a modelled milk tanker route: name, nearest town, type, sealed or gravel, length and dairy sheds served. Built to be read by people and AI agents.","url":"https://shelfengineering.com/tanker-roads/data/","license":"https://opendatacommons.org/licenses/odbl/1-0/","dateModified":"2026-11-22","isAccessibleForFree":true,"creator":{"@type":"Organization","name":"Shelf Engineering","url":"https://shelfengineering.com/"},"spatialCoverage":{"@type":"Place","name":"New Zealand"},"variableMeasured":["road","ref","near","near_km","region","type","surface","km","km_gravel","sheds","sheds_with_estimates","towards","lat","lon"],"distribution":[{"@type":"DataDownload","name":"Northland","encodingFormat":"text/csv","contentUrl":"https://shelfengineering.com/tanker-roads/data/northland.csv"},{"@type":"DataDownload","name":"Waikato","encodingFormat":"text/csv","contentUrl":"https://shelfengineering.com/tanker-roads/data/waikato.csv"},{"@type":"DataDownload","name":"Bay of Plenty","encodingFormat":"text/csv","contentUrl":"https://shelfengineering.com/tanker-roads/data/bayofplenty.csv"},{"@type":"DataDownload","name":"Hawke's Bay","encodingFormat":"text/csv","contentUrl":"https://shelfengineering.com/tanker-roads/data/hawkesbay.csv"},{"@type":"DataDownload","name":"Taranaki","encodingFormat":"text/csv","contentUrl":"https://shelfengineering.com/tanker-roads/data/taranaki.csv"},{"@type":"DataDownload","name":"Manawatū-Whanganui","encodingFormat":"text/csv","contentUrl":"https://shelfengineering.com/tanker-roads/data/manawatu.csv"},{"@type":"DataDownload","name":"Wellington","encodingFormat":"text/csv","contentUrl":"https://shelfengineering.com/tanker-roads/data/wellington.csv"},{"@type":"DataDownload","name":"Tasman","encodingFormat":"text/csv","contentUrl":"https://shelfengineering.com/tanker-roads/data/tasman.csv"},{"@type":"DataDownload","name":"Marlborough","encodingFormat":"text/csv","contentUrl":"https://shelfengineering.com/tanker-roads/data/marlborough.csv"},{"@type":"DataDownload","name":"West Coast","encodingFormat":"text/csv","contentUrl":"https://shelfengineering.com/tanker-roads/data/westcoast.csv"},{"@type":"DataDownload","name":"Canterbury","encodingFormat":"text/csv","contentUrl":"https://shelfengineering.com/tanker-roads/data/canterbury.csv"},{"@type":"DataDownload","name":"Otago","encodingFormat":"text/csv","contentUrl":"https://shelfengineering.com/tanker-roads/data/otago.csv"},{"@type":"DataDownload","name":"Southland","encodingFormat":"text/csv","contentUrl":"https://shelfengineering.com/tanker-roads/data/southland.csv"},{"@type":"DataDownload","name":"All of New Zealand","encodingFormat":"text/csv","contentUrl":"https://shelfengineering.com/tanker-roads/data/new-zealand.csv"},{"@type":"DataDownload","name":"Busiest 500 roads that are not state highways","encodingFormat":"text/csv","contentUrl":"https://shelfengineering.com/tanker-roads/data/new-zealand-busiest.csv"}]}</script>
+<style>
+/* Same survey-sheet look as the map page: one column of text, tables for anything with columns. */
+:root { --ground: #f4f5f1; --panel: #fbfcfa; --ink: #14201f; --ink-2: #4c5856; --ink-3: #7b8684; --rule: #d9ddd6; --link: #1c5cab;
+  --display: "Space Grotesk", "Avenir Next", "Segoe UI", sans-serif; --body: Inter, -apple-system, "Segoe UI", Roboto, sans-serif; --mono: ui-monospace, "SF Mono", Menlo, monospace; }
+@media (prefers-color-scheme: dark) { :root { --ground: #131817; --panel: #1a201f; --ink: #edf1ee; --ink-2: #b4bdb9; --ink-3: #7f8a86; --rule: #2c3533; --link: #6da7ec; color-scheme: dark } }
+body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.55; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 28px max(16px, env(safe-area-inset-left, 0px)) 64px; display: flex; flex-direction: column; gap: 30px; }
+.home { display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px; color: var(--ink-3); }
+.home a { color: var(--ink-2); text-decoration: none; font-weight: 600; } .home a:hover { color: var(--ink); }
+.eyebrow { font-size: 12px; letter-spacing: 0.09em; text-transform: uppercase; color: var(--ink-3); font-weight: 600; }
+h1 { font-family: var(--display); font-weight: 600; font-size: clamp(26px, 4vw, 36px); line-height: 1.12; letter-spacing: -0.01em; margin: 8px 0 10px; text-wrap: balance; }
+h2 { font-family: var(--display); font-weight: 600; font-size: 20px; margin: 0 0 10px; }
+p { margin: 0 0 10px; max-width: 68ch; } .lede { color: var(--ink-2); font-size: 16px; }
+section > :last-child { margin-bottom: 0; }
+ul { margin: 0; padding-left: 20px; max-width: 68ch; } li { margin-bottom: 6px; }
+a { color: var(--link); text-underline-offset: 2px; }
+code { font-family: var(--mono); font-size: 13px; background: var(--panel); border: 1px solid var(--rule); border-radius: 4px; padding: 1px 5px; }
+.note { border-left: 3px solid var(--ink-3); padding: 2px 0 2px 14px; color: var(--ink-2); }
+.tablebox { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th { text-align: left; font-weight: 600; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); padding: 6px 12px 6px 0; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+td { padding: 7px 12px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+tr.region td { font-weight: 600; padding-top: 16px; border-bottom-color: var(--ink-3); }
+.src { font-size: 13px; color: var(--ink-3); }
+</style>
+<!-- Privacy-friendly analytics by Plausible -->
+<script async src="https://plausible.io/js/pa-0yB2bcmPCjhaadLS5fzPl.js"></script>
+<script>
+  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+  plausible.init()
+</script>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <nav class="home"><a href="/projects/"><span aria-hidden="true">///</span> Shelf Engineering</a><span>/</span><a href="/tanker-roads/">Tanker roads map</a><span>/ Data</span></nav>
+    <p class="eyebrow" style="margin-top:22px">New Zealand · modelled from open data · built 2026-11-22</p>
+    <h1>The tanker roads as plain files</h1>
+    <p class="lede">6,688 named New Zealand roads that sit on a modelled milk tanker route, one row each: where the road is, what kind it is, whether it is sealed, and how many dairy sheds send their milk along it. The <a href="/tanker-roads/">map</a> shows the same thing as a picture. These files are for spreadsheets, route planners and AI agents.</p>
+  </header>
+
+  <section>
+    <h2>Why a trip planner might care</h2>
+    <p>The working idea is simple: a road a milk tanker has to get down again and again tends to be kept in better order than the quiet road beside it. People who drive rural New Zealand say this often.</p>
+    <p class="note"><b>That is anecdote, not measurement.</b> Nothing here records road condition, roadworks or closures, and nobody has tested the idea against maintenance records. What the files do hold is which rural roads carry regular heavy traffic, and whether they are sealed.</p>
+    <p>So treat it as a tie-breaker. Between two back roads that look the same on a map, the one more dairy sheds depend on is the better bet. Check closures and conditions with the official road agency and the local council before relying on any road.</p>
+  </section>
+
+  <section>
+    <h2>Files</h2>
+    <p>Comma-separated text, UTF-8, one header row. The region files are small enough to read in one go. <code>index.json</code> lists the same files with row counts and column names.</p>
+    <div class="tablebox"><table><thead><tr><th>Area</th><th class="n">Roads</th><th class="n">Size</th><th>File</th></tr></thead><tbody>
+      <tr><td>Northland</td><td class="n">562</td><td class="n">56 KB</td><td><a href="northland.csv">northland.csv</a></td></tr>
+      <tr><td>Waikato</td><td class="n">1,486</td><td class="n">146 KB</td><td><a href="waikato.csv">waikato.csv</a></td></tr>
+      <tr><td>Bay of Plenty</td><td class="n">353</td><td class="n">37 KB</td><td><a href="bayofplenty.csv">bayofplenty.csv</a></td></tr>
+      <tr><td>Hawke's Bay</td><td class="n">99</td><td class="n">10 KB</td><td><a href="hawkesbay.csv">hawkesbay.csv</a></td></tr>
+      <tr><td>Taranaki</td><td class="n">540</td><td class="n">53 KB</td><td><a href="taranaki.csv">taranaki.csv</a></td></tr>
+      <tr><td>Manawatū-Whanganui</td><td class="n">648</td><td class="n">72 KB</td><td><a href="manawatu.csv">manawatu.csv</a></td></tr>
+      <tr><td>Wellington</td><td class="n">182</td><td class="n">19 KB</td><td><a href="wellington.csv">wellington.csv</a></td></tr>
+      <tr><td>Tasman</td><td class="n">128</td><td class="n">13 KB</td><td><a href="tasman.csv">tasman.csv</a></td></tr>
+      <tr><td>Marlborough</td><td class="n">71</td><td class="n">7 KB</td><td><a href="marlborough.csv">marlborough.csv</a></td></tr>
+      <tr><td>West Coast</td><td class="n">206</td><td class="n">21 KB</td><td><a href="westcoast.csv">westcoast.csv</a></td></tr>
+      <tr><td>Canterbury</td><td class="n">1,038</td><td class="n">107 KB</td><td><a href="canterbury.csv">canterbury.csv</a></td></tr>
+      <tr><td>Otago</td><td class="n">658</td><td class="n">66 KB</td><td><a href="otago.csv">otago.csv</a></td></tr>
+      <tr><td>Southland</td><td class="n">717</td><td class="n">75 KB</td><td><a href="southland.csv">southland.csv</a></td></tr>
+      <tr><td>All of New Zealand</td><td class="n">6,688</td><td class="n">683 KB</td><td><a href="new-zealand.csv">new-zealand.csv</a></td></tr>
+      <tr><td>Busiest 500 roads that are not state highways</td><td class="n">500</td><td class="n">52 KB</td><td><a href="new-zealand-busiest.csv">new-zealand-busiest.csv</a></td></tr>
+      <tr><td>File list for programs</td><td class="n"></td><td class="n"></td><td><a href="index.json">index.json</a></td></tr>
+    </tbody></table></div>
+    <p style="margin-top:10px">Rows are sorted busiest first. Regions with no rows have no public record of dairy sheds: Auckland, Gisborne, Nelson.</p>
+  </section>
+
+  <section>
+    <h2>Columns</h2>
+    <div class="tablebox"><table><thead><tr><th>Column</th><th>Meaning</th></tr></thead><tbody>
+      <tr><td><code>road</code></td><td>Road name, from OpenStreetMap.</td></tr>
+      <tr><td><code>ref</code></td><td>Route or highway number, when the road has one.</td></tr>
+      <tr><td><code>near</code></td><td>Nearest town or locality to the busiest point of the road.</td></tr>
+      <tr><td><code>near_km</code></td><td>Distance to that place, in kilometres.</td></tr>
+      <tr><td><code>region</code></td><td>Region of the dairy sheds that use the road.</td></tr>
+      <tr><td><code>type</code></td><td>state highway, main road, local main road, back road or street (the OpenStreetMap road class in plain words).</td></tr>
+      <tr><td><code>surface</code></td><td>sealed, part gravel, gravel or unknown, from OpenStreetMap.</td></tr>
+      <tr><td><code>km</code></td><td>Kilometres of this road that are on a shed-to-factory route.</td></tr>
+      <tr><td><code>km_gravel</code></td><td>Kilometres of that which are gravel.</td></tr>
+      <tr><td><code>sheds</code></td><td>The most dairy sheds on council record whose milk passes any one point of the road. This is the main number.</td></tr>
+      <tr><td><code>sheds_with_estimates</code></td><td>The same, counting estimated sheds too (Tasman and part of Otago). Equal to sheds everywhere else.</td></tr>
+      <tr><td><code>towards</code></td><td>The milk factory the busiest stretch leads to in the model.</td></tr>
+      <tr><td><code>lat</code></td><td>Latitude of a point on the busiest stretch (WGS84).</td></tr>
+      <tr><td><code>lon</code></td><td>Longitude of that point.</td></tr>
+    </tbody></table></div>
+  </section>
+
+  <section>
+    <h2>Reading the numbers</h2>
+    <ul>
+      <li><b>sheds 1 to 4:</b> a farm road, often a dead end. A tanker comes for those few farms. These counts are the most reliable, because there is only one way in.</li>
+      <li><b>sheds 5 to 24:</b> a collecting road for a valley or a district.</li>
+      <li><b>sheds 25 or more:</b> a main tanker route. In the hundreds it is the approach to a factory.</li>
+      <li><b>surface:</b> 4,489 km of the 25,816 km of tanker road is gravel, so a tanker road is not always a sealed one. Filter on <code>surface</code>.</li>
+      <li><b>Expect trucks.</b> A high count means milk tankers on the road, mostly in the milking season. That matters for cyclists and campervans.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Limits</h2>
+    <ul>
+      <li><b>Modelled, not observed.</b> Each shed is sent along the quickest road to the nearest of 32 milk factories. Which factory a farm really supplies is not public, so counts on main roads are a guess. Back-road counts hold up much better.</li>
+      <li><b>Dairy country only.</b> A road missing from these files is not a bad road. It may simply have no dairy farm on it, which covers most tourist routes.</li>
+      <li><b>Named roads only.</b> Unnamed roads are on the map but not in the files.</li>
+      <li><b>Shed records are from regional councils</b> (9,225 sheds, plus 342 estimated from dairy land maps in Tasman and Otago). Coverage and age vary by region, and the map page lists each source.</li>
+      <li><b>Roads and surfaces are from OpenStreetMap</b> as of November 2026.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>For AI agents</h2>
+    <ul>
+      <li>Fetch the region file for the area in question, then match on <code>road</code> and <code>near</code>. Several places share road names, so use <code>near</code>, <code>lat</code> and <code>lon</code> to tell them apart.</li>
+      <li>Say "probably well used and kept up", not "maintained". The link between tanker traffic and upkeep is an anecdote.</li>
+      <li>This is not a source for closures, weather, road rules or safety. Use official sources for those.</li>
+      <li>Credit it as a modelled estimate from NZ Tanker Roads, Shelf Engineering, and link this page.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>A sample: the busiest tanker back roads in each region</h2>
+    <p>Roads of 3 km or more that are not state highways or main roads. The full lists are in the files.</p>
+    <div class="tablebox"><table><thead><tr><th>Road</th><th>Near</th><th>Type</th><th class="n">km</th><th class="n">Sheds</th><th>Towards</th></tr></thead><tbody>
+      <tr class="region"><td colspan="6">Northland</td></tr>
+      <tr><td>Kokopu Road</td><td>Maungatapere</td><td>local main road</td><td class="n">14.3</td><td class="n">53</td><td>Fonterra Kauri</td></tr>
+      <tr><td>Jordan Valley Road</td><td>Hikurangi</td><td>local main road</td><td class="n">6.9</td><td class="n">27</td><td>Fonterra Kauri</td></tr>
+      <tr><td>Dunn Road</td><td>Ruawai</td><td>back road</td><td class="n">6.7</td><td class="n">20</td><td>Fonterra Maungaturoto</td></tr>
+      <tr><td>Paparoa - Oakleigh Road</td><td>Paparoa</td><td>local main road</td><td class="n">21.1</td><td class="n">19</td><td>Fonterra Maungaturoto</td></tr>
+      <tr><td>Maungakaramea Road</td><td>Maungatapere</td><td>local main road</td><td class="n">10.5</td><td class="n">19</td><td>Fonterra Kauri</td></tr>
+      <tr class="region"><td colspan="6">Waikato</td></tr>
+      <tr><td>Paterangi Road</td><td>Te Awamutu</td><td>local main road</td><td class="n">9</td><td class="n">546</td><td>Fonterra Te Awamutu</td></tr>
+      <tr><td>Ngutumanga Road</td><td>Waihou</td><td>local main road</td><td class="n">6.5</td><td class="n">315</td><td>Fonterra Waitoa</td></tr>
+      <tr><td>Tautiti Road</td><td>Waihou</td><td>local main road</td><td class="n">4.8</td><td class="n">303</td><td>Fonterra Waitoa</td></tr>
+      <tr><td>Okoroire Road</td><td>Tīrau</td><td>local main road</td><td class="n">8.5</td><td class="n">193</td><td>Fonterra Tirau</td></tr>
+      <tr><td>Awaiti Road</td><td>Paeroa</td><td>local main road</td><td class="n">11</td><td class="n">153</td><td>Fonterra Waitoa</td></tr>
+      <tr class="region"><td colspan="6">Bay of Plenty</td></tr>
+      <tr><td>East Bank Road</td><td>Edgecumbe</td><td>back road</td><td class="n">7.6</td><td class="n">309</td><td>Fonterra Edgecumbe</td></tr>
+      <tr><td>Western Drain Road</td><td>Edgecumbe</td><td>back road</td><td class="n">7.3</td><td class="n">37</td><td>Fonterra Edgecumbe</td></tr>
+      <tr><td>MacDonald Road</td><td>Te Teko</td><td>local main road</td><td class="n">5.5</td><td class="n">36</td><td>Fonterra Edgecumbe</td></tr>
+      <tr><td>Old Coach Road</td><td>Pukehina Beach</td><td>local main road</td><td class="n">17.7</td><td class="n">19</td><td>Fonterra Edgecumbe</td></tr>
+      <tr><td>Whirinaki Road</td><td>Murupara</td><td>local main road</td><td class="n">8.7</td><td class="n">19</td><td>Fonterra Reporoa</td></tr>
+      <tr class="region"><td colspan="6">Hawke's Bay</td></tr>
+      <tr><td>Puketitiri Road</td><td>Taradale</td><td>local main road</td><td class="n">24.1</td><td class="n">16</td><td>Open Country Mokai</td></tr>
+      <tr><td>Glengarry Road</td><td>Whirinaki</td><td>back road</td><td class="n">15</td><td class="n">16</td><td>Open Country Mokai</td></tr>
+      <tr><td>Ashley Clinton Road</td><td>Takapau</td><td>back road</td><td class="n">7.5</td><td class="n">6</td><td>Fonterra Pahiatua</td></tr>
+      <tr><td>Hawkston Road</td><td>Whirinaki</td><td>back road</td><td class="n">7</td><td class="n">5</td><td>Open Country Mokai</td></tr>
+      <tr><td>Paget Road</td><td>Takapau</td><td>back road</td><td class="n">6.8</td><td class="n">5</td><td>Fonterra Pahiatua</td></tr>
+      <tr class="region"><td colspan="6">Taranaki</td></tr>
+      <tr><td>Manawapou Road</td><td>Hāwera</td><td>local main road</td><td class="n">7</td><td class="n">1,211</td><td>Fonterra Whareroa</td></tr>
+      <tr><td>Upper Rama Road</td><td>Manaia</td><td>local main road</td><td class="n">6.9</td><td class="n">121</td><td>Fonterra Whareroa</td></tr>
+      <tr><td>Skeet Road</td><td>Manaia</td><td>local main road</td><td class="n">24.2</td><td class="n">111</td><td>Fonterra Whareroa</td></tr>
+      <tr><td>Auroa Road</td><td>Manaia</td><td>back road</td><td class="n">16.6</td><td class="n">98</td><td>Fonterra Whareroa</td></tr>
+      <tr><td>Oeo Road</td><td>Kaponga</td><td>local main road</td><td class="n">12.5</td><td class="n">65</td><td>Fonterra Whareroa</td></tr>
+      <tr class="region"><td colspan="6">Manawatū-Whanganui</td></tr>
+      <tr><td>Scarborough Road</td><td>Pahiatua</td><td>back road</td><td class="n">7.1</td><td class="n">366</td><td>Fonterra Pahiatua</td></tr>
+      <tr><td>Rongotea Road</td><td>Longburn</td><td>local main road</td><td class="n">17.8</td><td class="n">163</td><td>Fonterra Longburn</td></tr>
+      <tr><td>Green Road</td><td>Rongotea</td><td>local main road</td><td class="n">4.9</td><td class="n">35</td><td>Fonterra Longburn</td></tr>
+      <tr><td>Pinfold Road</td><td>Woodville</td><td>local main road</td><td class="n">9.5</td><td class="n">22</td><td>Fonterra Pahiatua</td></tr>
+      <tr><td>Himatangi Block Road</td><td>Foxton</td><td>back road</td><td class="n">9.2</td><td class="n">15</td><td>Fonterra Longburn</td></tr>
+      <tr class="region"><td colspan="6">Wellington</td></tr>
+      <tr><td>Number 1 Line</td><td>Featherston</td><td>back road</td><td class="n">4.4</td><td class="n">37</td><td>Fonterra Pahiatua</td></tr>
+      <tr><td>Kahutara Road</td><td>Featherston</td><td>local main road</td><td class="n">22.2</td><td class="n">35</td><td>Fonterra Pahiatua</td></tr>
+      <tr><td>East West Access Road</td><td>Martinborough</td><td>back road</td><td class="n">12.4</td><td class="n">8</td><td>Fonterra Pahiatua</td></tr>
+      <tr><td>Lake Ferry Road</td><td>Martinborough</td><td>local main road</td><td class="n">25.4</td><td class="n">7</td><td>Fonterra Pahiatua</td></tr>
+      <tr><td>Somerset Road</td><td>Carterton</td><td>back road</td><td class="n">4.4</td><td class="n">6</td><td>Fonterra Pahiatua</td></tr>
+      <tr class="region"><td colspan="6">Tasman</td></tr>
+      <tr><td>Plain Road</td><td>Collingwood</td><td>back road</td><td class="n">5.4</td><td class="n">17</td><td>Fonterra Takaka</td></tr>
+      <tr><td>Collingwood-Bainham Main Road</td><td>Parapara</td><td>back road</td><td class="n">16.5</td><td class="n">14</td><td>Fonterra Takaka</td></tr>
+      <tr><td>Mangles Valley Road</td><td>Murchison</td><td>back road</td><td class="n">13.1</td><td class="n">10</td><td>Westland Hokitika</td></tr>
+      <tr><td>Tadmor - Glenhope Road</td><td>Saint Arnaud</td><td>local main road</td><td class="n">28.7</td><td class="n">7</td><td>Westland Hokitika</td></tr>
+      <tr><td>Tutaki Road South</td><td>Murchison</td><td>back road</td><td class="n">19.7</td><td class="n">6</td><td>Westland Hokitika</td></tr>
+      <tr class="region"><td colspan="6">Marlborough</td></tr>
+      <tr><td>Jacksons Road</td><td>Woodbourne</td><td>local main road</td><td class="n">3.6</td><td class="n">22</td><td>Westland Rolleston</td></tr>
+      <tr><td>Ronga Road</td><td>Rai Valley</td><td>local main road</td><td class="n">7.5</td><td class="n">7</td><td>Westland Hokitika</td></tr>
+      <tr><td>Opouri Road</td><td>Rai Valley</td><td>local main road</td><td class="n">13.7</td><td class="n">5</td><td>Westland Hokitika</td></tr>
+      <tr><td>Queen Charlotte Drive</td><td>Havelock</td><td>local main road</td><td class="n">30.3</td><td class="n">4</td><td>Westland Rolleston</td></tr>
+      <tr><td>Waihopai Valley Road</td><td>Renwick</td><td>back road</td><td class="n">11.6</td><td class="n">3</td><td>Westland Rolleston</td></tr>
+      <tr class="region"><td colspan="6">West Coast</td></tr>
+      <tr><td>Kaniere Road</td><td>Hokitika</td><td>local main road</td><td class="n">3.2</td><td class="n">272</td><td>Westland Hokitika</td></tr>
+      <tr><td>Kaniere Kowhitirangi Road</td><td>Kaniere</td><td>local main road</td><td class="n">18.3</td><td class="n">32</td><td>Westland Hokitika</td></tr>
+      <tr><td>Wilsons Lead Road</td><td>Carters Beach</td><td>back road</td><td class="n">11</td><td class="n">9</td><td>Westland Hokitika</td></tr>
+      <tr><td>Johnston Road</td><td>Kaniere</td><td>back road</td><td class="n">5.8</td><td class="n">8</td><td>Westland Hokitika</td></tr>
+      <tr><td>Upper Kokatahi Road</td><td>Kaniere</td><td>local main road</td><td class="n">11</td><td class="n">7</td><td>Westland Hokitika</td></tr>
+      <tr class="region"><td colspan="6">Canterbury</td></tr>
+      <tr><td>Heslerton Road</td><td>Dunsandel</td><td>back road</td><td class="n">10.5</td><td class="n">306</td><td>Synlait Dunsandel</td></tr>
+      <tr><td>Withells Road</td><td>Hinds</td><td>back road</td><td class="n">7.9</td><td class="n">52</td><td>Fonterra Clandeboye</td></tr>
+      <tr><td>Maronan - Ealing Road</td><td>Hinds</td><td>back road</td><td class="n">6.6</td><td class="n">49</td><td>Fonterra Clandeboye</td></tr>
+      <tr><td>Old Ferry Road</td><td>Glenavy</td><td>local main road</td><td class="n">6.6</td><td class="n">37</td><td>Oceania Dairy Glenavy</td></tr>
+      <tr><td>Pikes Point Road</td><td>Glenavy</td><td>back road</td><td class="n">4.8</td><td class="n">37</td><td>Oceania Dairy Glenavy</td></tr>
+      <tr class="region"><td colspan="6">Otago</td></tr>
+      <tr><td>Mount Wallace Road</td><td>Stirling</td><td>back road</td><td class="n">3.6</td><td class="n">180</td><td>Fonterra Stirling</td></tr>
+      <tr><td>Kaitangata Highway</td><td>Balclutha</td><td>local main road</td><td class="n">8.7</td><td class="n">80</td><td>Fonterra Stirling</td></tr>
+      <tr><td>Seven Mile Road</td><td>Glenavy</td><td>local main road</td><td class="n">11.5</td><td class="n">68</td><td>Oceania Dairy Glenavy</td></tr>
+      <tr><td>Glenkenich Road</td><td>Tapanui</td><td>local main road</td><td class="n">8.3</td><td class="n">18</td><td>Mataura Valley Milk Gore</td></tr>
+      <tr><td>Miller Road</td><td>Clinton</td><td>local main road</td><td class="n">12.8</td><td class="n">15</td><td>Mataura Valley Milk Gore</td></tr>
+      <tr class="region"><td colspan="6">Southland</td></tr>
+      <tr><td>Argyle Otahuti Road</td><td>Wallacetown</td><td>local main road</td><td class="n">16.8</td><td class="n">44</td><td>Open Country Awarua</td></tr>
+      <tr><td>Seaward Downs Gorge Road</td><td>Edendale</td><td>local main road</td><td class="n">13</td><td class="n">42</td><td>Fonterra Edendale</td></tr>
+      <tr><td>Waikaka Road</td><td>Gore</td><td>local main road</td><td class="n">14.4</td><td class="n">36</td><td>Mataura Valley Milk Gore</td></tr>
+      <tr><td>Brydone Glencoe Road</td><td>Edendale</td><td>local main road</td><td class="n">17.5</td><td class="n">34</td><td>Fonterra Edendale</td></tr>
+      <tr><td>Mataura Island Road</td><td>Edendale</td><td>local main road</td><td class="n">6.7</td><td class="n">29</td><td>Fonterra Edendale</td></tr>
+    </tbody></table></div>
+  </section>
+
+  <section>
+    <p class="src">Road names, classes and surfaces &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. These files are offered under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>. Shed records are council open data and stay &copy; the regional councils listed on the <a href="/tanker-roads/">map page</a>; holder names were never downloaded. Herd counts for the estimates: DairyNZ, New Zealand Dairy Statistics 2024/25.</p>
+    <p class="src">A <a href="/projects/">Shelf Engineering project</a>, built with Claude. This is a model, not a record of where any tanker drives, and it is not connected to any dairy company or road authority.</p>
+  </section>
+</div>
+</body>
+</html>

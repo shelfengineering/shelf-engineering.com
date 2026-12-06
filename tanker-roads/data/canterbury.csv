@@ -1,0 +1,1039 @@
+road,ref,near,near_km,region,type,surface,km,km_gravel,sheds,sheds_with_estimates,towards,lat,lon
+Heslerton Road,,Dunsandel,7,Canterbury,back road,gravel,10.5,10.2,306,306,Synlait Dunsandel,-43.6908,172.1149
+Milford-Clandeboye Road,,Milford Huts,8,Canterbury,main road,sealed,7.4,0,295,295,Fonterra Clandeboye,-44.2103,171.3796
+Canal Road,,Milford Huts,8,Canterbury,main road,sealed,3.8,0,283,283,Fonterra Clandeboye,-44.2086,171.3797
+Westland Place,,Rolleston,2,Canterbury,back road,sealed,0.4,0,251,251,Westland Rolleston,-43.5854,172.3695
+Main South Road,SH 1,Dunsandel,7,Canterbury,state highway,sealed,34.3,0,237,237,Synlait Dunsandel,-43.6903,172.1141
+Farm Road,,Winchester,6,Canterbury,main road,sealed,8.3,0,233,233,Fonterra Clandeboye,-44.1831,171.3498
+Link Drive,,Rolleston,2,Canterbury,back road,sealed,1,0,227,227,Westland Rolleston,-43.5844,172.3733
+Hoskyns Road,,Rolleston,1,Canterbury,main road,sealed,10.2,0,226,226,Westland Rolleston,-43.5883,172.3856
+Cooneys Road,,Glenavy,4,Canterbury,back road,gravel,1.2,1.2,162,216,Oceania Dairy Glenavy,-44.8799,171.0949
+Waimate Highway,SH 1,Glenavy,4,Canterbury,state highway,sealed,47.8,0,150,204,Oceania Dairy Glenavy,-44.884,171.0891
+Claremont Roundabout,SH 1,Prebbleton,5,Canterbury,state highway,sealed,0,0,199,199,Westland Rolleston,-43.5614,172.4585
+Pound Road,,Prebbleton,7,Canterbury,main road,sealed,8.7,0,198,198,Westland Rolleston,-43.5187,172.5053
+SH 73,,Prebbleton,7,Canterbury,state highway,sealed,0,0,198,198,Westland Rolleston,-43.5127,172.509
+Russley Road,SH 1,Prebbleton,7,Canterbury,state highway,sealed,9.4,0,197,197,Westland Rolleston,-43.518,172.5354
+Yaldhurst Road,SH 73,Prebbleton,7,Canterbury,state highway,sealed,2.1,0,197,197,Westland Rolleston,-43.5199,172.5329
+Johns Road,SH 1,Christchurch,9,Canterbury,state highway,sealed,9.9,0,195,195,Westland Rolleston,-43.478,172.5564
+Western Belfast Bypass,SH 1,Kainga,6,Canterbury,state highway,sealed,8,0,195,195,Westland Rolleston,-43.4502,172.6105
+Sawyers Arms Roundabout,SH 1,Christchurch,8,Canterbury,state highway,sealed,0.1,0,195,195,Westland Rolleston,-43.4715,172.5701
+SH 1,,Kainga,7,Canterbury,state highway,sealed,0.1,0,195,195,Westland Rolleston,-43.4575,172.5973
+Harewood Road Roundabout,SH 1,Christchurch,9,Canterbury,state highway,sealed,0.1,0,195,195,Westland Rolleston,-43.4785,172.5559
+Christchurch Northern Motorway,SH 1,Kainga,1,Canterbury,state highway,sealed,11.9,0,194,194,Westland Rolleston,-43.4112,172.6454
+Orari Rangitata Highway,SH 1,Orari,2,Canterbury,state highway,sealed,13,0,183,183,Fonterra Clandeboye,-44.1158,171.3111
+Rakaia Bridge,SH 1,Rakaia,3,Canterbury,state highway,sealed,1.8,0,181,181,Synlait Dunsandel,-43.7379,172.0452
+Bridge Street,SH 1,Rakaia,1,Canterbury,state highway,sealed,1.1,0,181,181,Synlait Dunsandel,-43.7517,172.0286
+Main North Road,SH 1,Woodend,3,Canterbury,state highway,sealed,14.1,0,170,170,Westland Rolleston,-43.3518,172.6632
+Pegasus Roundabout,SH 1,Woodend,1,Canterbury,state highway,sealed,0,0,166,166,Westland Rolleston,-43.3093,172.674
+Innes Street,SH 1,Glenavy,0,Canterbury,state highway,sealed,0.4,0,107,161,Oceania Dairy Glenavy,-44.9155,171.1007
+Omihi Road,SH 1,Waipara,1,Canterbury,state highway,sealed,22.4,0,153,153,Westland Rolleston,-43.069,172.755
+Ashworths Road,SH 1,Leithfield Beach,3,Canterbury,state highway,sealed,8.8,0,153,153,Westland Rolleston,-43.231,172.725
+Glasnevin Road,SH 1,Amberley,2,Canterbury,state highway,sealed,8.8,0,153,153,Westland Rolleston,-43.1326,172.73
+Carters Road,SH 1,Amberley,1,Canterbury,state highway,sealed,2.4,0,153,153,Westland Rolleston,-43.1471,172.7295
+Rangitata Highway,SH 1,Hinds,13,Canterbury,state highway,sealed,13.6,0,135,135,Fonterra Clandeboye,-44.046,171.4169
+Rangitata Bridge,SH 1,Orari,13,Canterbury,state highway,sealed,0.6,0,135,135,Fonterra Clandeboye,-44.0497,171.409
+Weka Pass Road,SH 7,Waikari,0,Canterbury,state highway,sealed,7.2,0,88,88,Westland Rolleston,-42.9714,172.7056
+Waipara Flat Road,SH 7,Waipara,1,Canterbury,state highway,sealed,6.5,0,88,88,Westland Rolleston,-43.0647,172.7524
+State Highway 7,SH 7,Waipara,6,Canterbury,state highway,sealed,0,0,88,88,Westland Rolleston,-43.0224,172.7087
+Rakaia Highway,SH 1,Rakaia,1,Canterbury,state highway,sealed,25.3,0,86,86,Synlait Dunsandel,-43.7644,172.02
+Karaka Road,SH 7,Hawarden,7,Canterbury,state highway,sealed,13.4,0,84,84,Westland Rolleston,-42.8961,172.7207
+Culverden Road,SH 7,Hawarden,12,Canterbury,state highway,sealed,12.2,0,81,81,Westland Rolleston,-42.8687,172.7702
+Hurunui River Bridge,SH 7,Hawarden,11,Canterbury,state highway,sealed,0.4,0,81,81,Westland Rolleston,-42.8743,172.7674
+West Coast Road,SH 73;72,Darfield,4,Canterbury,state highway,sealed,30,0,78,78,Fonterra Darfield,-43.456,172.0767
+Thompsons Track,,Rakaia,6,Canterbury,main road,sealed,39.3,0,73,73,Synlait Dunsandel,-43.7584,171.9537
+Elizabeth Avenue,,Rakaia,0,Canterbury,main road,sealed,0.7,0,73,73,Synlait Dunsandel,-43.7558,172.0234
+Railway Terrace East,,Rakaia,0,Canterbury,main road,sealed,0.7,0,73,73,Synlait Dunsandel,-43.7578,172.019
+Waimakariri Gorge Road,72,Waddington,0,Canterbury,main road,part gravel,13.1,7.4,71,71,Fonterra Darfield,-43.3957,172.0344
+Route 72,72,Waddington,0,Canterbury,main road,sealed,0,0,71,71,Fonterra Darfield,-43.3993,172.0323
+Greta Road,SH 1,Motunau Beach,14,Canterbury,state highway,sealed,15.1,0,65,65,Westland Rolleston,-42.9203,173.0949
+Greta River Culvert,SH 1,Motunau Beach,14,Canterbury,state highway,sealed,0.1,0,65,65,Westland Rolleston,-42.9234,173.0912
+Domett Road,SH 1,Cheviot,16,Canterbury,state highway,sealed,17.8,0,64,64,Westland Rolleston,-42.8964,173.1132
+Depot Road,72,Sheffield,6,Canterbury,main road,sealed,11.6,0,64,64,Fonterra Darfield,-43.3486,172.0604
+Benmore Stream Bridge,SH 1,Cheviot,13,Canterbury,state highway,sealed,0,0,64,64,Westland Rolleston,-42.8889,173.1507
+Telegraph Gully,SH 1,Motunau Beach,15,Canterbury,state highway,sealed,0,0,64,64,Westland Rolleston,-42.91,173.102
+Parnassus Road,SH 1,Cheviot,5,Canterbury,state highway,sealed,30.5,0,63,63,Westland Rolleston,-42.7677,173.2779
+Hall Street,SH 1,Cheviot,0,Canterbury,state highway,sealed,0.9,0,63,63,Westland Rolleston,-42.8151,173.2735
+Jed River,SH 1,Cheviot,1,Canterbury,state highway,sealed,0,0,63,63,Westland Rolleston,-42.8166,173.272
+State Highway 1,SH 1,Kaikōura,12,Canterbury,state highway,sealed,27.4,0,59,59,Westland Rolleston,-42.4579,173.5527
+Hundalee Road,SH 1,Kaikōura,26,Canterbury,state highway,sealed,8.1,0,59,59,Westland Rolleston,-42.5623,173.444
+Mountainview Road,SH 7,Culverden,1,Canterbury,state highway,sealed,1.1,0,59,59,Westland Rolleston,-42.7767,172.846
+Packers Road,,Waimate,7,Canterbury,back road,gravel,0.3,0.3,59,59,Fonterra Studholme,-44.7266,171.1264
+Hawkswood Railway Overbridge,SH 1,Cheviot,17,Canterbury,state highway,sealed,0.1,0,59,59,Westland Rolleston,-42.6645,173.3139
+Homestead Stock Underpass,SH 1,Cheviot,19,Canterbury,state highway,sealed,0.1,0,59,59,Westland Rolleston,-42.6464,173.3183
+Churchill Street,SH 1,Kaikōura,1,Canterbury,state highway,sealed,1.2,0,57,57,Westland Rolleston,-42.4056,173.6795
+Withells Road,,Hinds,13,Canterbury,back road,gravel,7.9,7.9,52,52,Fonterra Clandeboye,-44.0438,171.4162
+Maronan - Ealing Road,,Hinds,13,Canterbury,back road,sealed,6.6,0,49,49,Fonterra Clandeboye,-44.0438,171.4162
+Athelney Road,SH 1,Kaikōura,3,Canterbury,state highway,sealed,2.9,0,49,49,Westland Rolleston,-42.3767,173.6812
+Beach Road,SH 1,Kaikōura,0,Canterbury,state highway,sealed,2.5,0,49,49,Westland Rolleston,-42.3994,173.68
+Factory Road,,Winchester,6,Canterbury,main road,sealed,8.2,0,48,48,Fonterra Clandeboye,-44.184,171.3477
+Kincaid Road,SH 1,Kaikōura,5,Canterbury,state highway,sealed,4.6,0,48,48,Westland Rolleston,-42.351,173.676
+Methven Highway,SH 77,Methven,12,Canterbury,state highway,sealed,18.2,0,43,43,Synlait Dunsandel,-43.7364,171.6423
+State Highway 1,SH 1,Kaikōura,26,Canterbury,state highway,sealed,49.5,0,42,42,Westland Rolleston,-42.2088,173.8732
+Rangitata-Orari Bridge Highway,SH 79,Orari,9,Canterbury,state highway,sealed,9.1,0,40,40,Fonterra Clandeboye,-44.0671,171.3697
+Old Ferry Road,,Glenavy,6,Canterbury,local main road,sealed,6.6,0,37,37,Oceania Dairy Glenavy,-44.8763,171.0545
+Pikes Point Road,,Glenavy,6,Canterbury,back road,gravel,4.8,4.7,37,37,Oceania Dairy Glenavy,-44.8765,171.0554
+Geraldine Arundel Road,72,Woodbury,5,Canterbury,main road,sealed,8.8,0,34,34,Fonterra Clandeboye,-44.0337,171.2681
+Bangor Road,SH 77,Darfield,0,Canterbury,state highway,sealed,7.8,0,34,34,Fonterra Darfield,-43.4881,172.1057
+Ealing Road,,Hinds,13,Canterbury,back road,sealed,14.2,0,33,33,Fonterra Clandeboye,-44.0508,171.4291
+Mouse Point Road,SH 7,Culverden,1,Canterbury,state highway,sealed,12.4,0,32,32,Westland Rolleston,-42.7683,172.8527
+Orari Station Road,,Orari,1,Canterbury,local main road,sealed,6.4,0,32,32,Fonterra Clandeboye,-44.1314,171.2921
+State Highway 1,SH 1,Orari,0,Canterbury,state highway,sealed,0.4,0,32,32,Fonterra Clandeboye,-44.1351,171.2991
+Hinds - Arundel Road,,Hinds,11,Canterbury,back road,sealed,5,0,31,31,Fonterra Clandeboye,-43.9858,171.4368
+Peters Street,SH 1,Hinds,0,Canterbury,state highway,sealed,1.3,0,31,31,Fonterra Clandeboye,-44.0022,171.5698
+Arundel Rakaia Gorge Road,72,Woodbury,10,Canterbury,main road,sealed,31.3,0,29,29,Fonterra Clandeboye,-43.9715,171.3096
+Ikawai Middle Road,,Glenavy,9,Canterbury,local main road,sealed,10.4,0,29,29,Oceania Dairy Glenavy,-44.8854,170.9935
+Maronan Ealing Road,,Hinds,11,Canterbury,back road,sealed,8.5,0,29,29,Fonterra Clandeboye,-43.9858,171.4369
+Duntroon Georgetown Road,SH 83,Duntroon,10,Canterbury,state highway,sealed,13,0,21,28,Oceania Dairy Glenavy,-44.8891,170.8038
+Pendarves - Rakaia Road,,Rakaia,3,Canterbury,local main road,sealed,12.4,0,28,28,Synlait Dunsandel,-43.7761,171.9947
+Homebush Road,SH 77;72,Coalgate,4,Canterbury,state highway,sealed,6.9,0,28,28,Fonterra Darfield,-43.4765,172.0091
+SH 77;72,,Coalgate,3,Canterbury,state highway,sealed,0,0,28,28,Fonterra Darfield,-43.4777,172.0034
+South Eyre Road,,Oxford,5,Canterbury,local main road,sealed,37.3,0,27,27,Fonterra Darfield,-43.3271,172.1646
+Terrace Road,,Rakaia,7,Canterbury,back road,sealed,7.6,0,27,27,Synlait Dunsandel,-43.6985,172.0714
+Breadings Road,,Rakaia,8,Canterbury,back road,sealed,0.1,0,27,27,Synlait Dunsandel,-43.7028,172.0856
+Sharlands Road,,Dunsandel,7,Canterbury,back road,part gravel,14.5,1.3,26,26,Synlait Dunsandel,-43.6817,172.1146
+Weedons Road,,Rolleston,2,Canterbury,main road,sealed,7.2,0,26,26,Westland Rolleston,-43.5891,172.4115
+Coach Road,,Orari,1,Canterbury,local main road,sealed,3.2,0,26,26,Fonterra Clandeboye,-44.127,171.2874
+Leeston Dunsandel Road,,Dunsandel,1,Canterbury,local main road,sealed,15.3,0,25,25,Synlait Dunsandel,-43.6665,172.1983
+Tramway Road,,Dunsandel,0,Canterbury,local main road,sealed,0.2,0,25,25,Synlait Dunsandel,-43.6604,172.1948
+Browns Road,,Dunsandel,0,Canterbury,local main road,sealed,0.1,0,25,25,Synlait Dunsandel,-43.6611,172.193
+Winchester - Geraldine Road,72,Geraldine,4,Canterbury,main road,sealed,6.1,0,24,24,Fonterra Clandeboye,-44.1258,171.2502
+Two Chain Road,,Rolleston,1,Canterbury,local main road,sealed,5.5,0,24,24,Westland Rolleston,-43.5899,172.3719
+Tiplady Road,,Geraldine,3,Canterbury,local main road,sealed,2.6,0,24,24,Fonterra Clandeboye,-44.1126,171.2244
+Main Street,72,Oxford,1,Canterbury,main road,sealed,1.9,0,24,24,Fonterra Darfield,-43.299,172.1847
+Izone Drive,,Rolleston,2,Canterbury,back road,sealed,0.6,0,24,24,Westland Rolleston,-43.5848,172.3732
+Jones Road,,Rolleston,1,Canterbury,local main road,sealed,0.2,0,24,24,Westland Rolleston,-43.5894,172.3751
+Wilkin Street,,Temuka,0,Canterbury,local main road,sealed,0.9,0,23,23,Fonterra Clandeboye,-44.247,171.2839
+Domain Avenue,,Temuka,0,Canterbury,local main road,sealed,0.6,0,23,23,Fonterra Clandeboye,-44.2462,171.2799
+Rotherham Road South,70,Culverden,3,Canterbury,main road,sealed,7.7,0,22,22,Westland Rolleston,-42.7484,172.8691
+McDougalls Road,,Hinds,11,Canterbury,back road,sealed,3.3,0,22,22,Fonterra Clandeboye,-43.9201,171.4915
+Rotherham Road,70,Culverden,3,Canterbury,main road,sealed,0,0,22,22,Westland Rolleston,-42.7488,172.8678
+Geraldine Fairlie Highway,SH 79,Geraldine,3,Canterbury,state highway,sealed,41.9,0,21,21,Fonterra Clandeboye,-44.1135,171.216
+Main Rakaia Road,,Rakaia,3,Canterbury,local main road,sealed,14.8,0,21,21,Synlait Dunsandel,-43.7348,172.0493
+Wairiri Road,SH 77;72,Glentunnel,1,Canterbury,state highway,sealed,8.5,0,21,21,Fonterra Darfield,-43.4808,171.9268
+Junction Road,,Hinds,12,Canterbury,back road,sealed,5.8,0,21,21,Fonterra Clandeboye,-44.0783,171.466
+Boundary Road,,Lincoln,3,Canterbury,local main road,sealed,5.1,0,21,21,Westland Rolleston,-43.623,172.457
+West Street,SH 1,Ashburton,1,Canterbury,state highway,sealed,2.6,0,21,21,Synlait Dunsandel,-43.8932,171.7635
+Archibald Street,SH 1,Ashburton,1,Canterbury,state highway,sealed,2.4,0,21,21,Synlait Dunsandel,-43.9112,171.7366
+East Street,SH 1,Ashburton,1,Canterbury,state highway,sealed,0.4,0,21,21,Synlait Dunsandel,-43.9082,171.7419
+Ashburton River Bridge,SH 1,Ashburton,1,Canterbury,state highway,sealed,0.3,0,21,21,Synlait Dunsandel,-43.9093,171.74
+bridge 769,SH 77;72,Glentunnel,2,Canterbury,state highway,sealed,0,0,21,21,Fonterra Darfield,-43.4908,171.9107
+Oxford Road,72,Oxford,3,Canterbury,main road,sealed,16.7,0,20,20,Fonterra Darfield,-43.3006,172.2378
+Windwhistle Road,SH 77;72,Whitecliffs,8,Canterbury,state highway,sealed,10.7,0,20,20,Fonterra Darfield,-43.5198,171.8373
+Mayfield Valetta Road,,Mount Somers,11,Canterbury,main road,sealed,9.3,0,20,20,Synlait Dunsandel,-43.7371,171.5334
+Rakaia Terrace Road,,Rakaia,7,Canterbury,local main road,part gravel,21.7,8.6,19,19,Synlait Dunsandel,-43.6936,171.9986
+St Leonards Road,,Culverden,1,Canterbury,local main road,sealed,9,0,19,19,Westland Rolleston,-42.7742,172.8662
+Walkers Road,,Rolleston,3,Canterbury,local main road,sealed,0.8,0,19,19,Westland Rolleston,-43.5995,172.3504
+Hakataramea Highway,SH 82,Duntroon,16,Canterbury,state highway,sealed,57.6,0,18,18,Oceania Dairy Glenavy,-44.8718,170.8876
+Acton Road,,Rakaia,3,Canterbury,back road,sealed,19.6,0,18,18,Synlait Dunsandel,-43.7724,172.0515
+Michael Street,,Rakaia,1,Canterbury,street,sealed,0.7,0,18,18,Synlait Dunsandel,-43.7566,172.0334
+Timaru Temuka Highway,SH 1,Temuka,3,Canterbury,state highway,sealed,9.4,0,17,17,Fonterra Clandeboye,-44.2663,171.2661
+Molloys Road,,Waimate,7,Canterbury,local main road,sealed,5.7,0,17,17,Fonterra Studholme,-44.7215,171.1241
+State Highway 1,SH 1,Temuka,2,Canterbury,state highway,sealed,1.9,0,17,17,Fonterra Clandeboye,-44.2609,171.2711
+King Street,,Temuka,0,Canterbury,main road,sealed,0.4,0,17,17,Fonterra Clandeboye,-44.2482,171.2781
+Maronan Road,,Hinds,11,Canterbury,local main road,sealed,7.2,0,16,16,Fonterra Clandeboye,-43.9199,171.4914
+Hinds Highway,SH 1,Hinds,1,Canterbury,state highway,sealed,8,0,15,15,Fonterra Clandeboye,-43.9954,171.5815
+Rakaia Gorge Road,SH 77;72,Methven,12,Canterbury,state highway,sealed,6.2,0,15,15,Fonterra Darfield,-43.5281,171.7
+Edward Street,,Lincoln,1,Canterbury,main road,sealed,1.5,0,15,15,Westland Rolleston,-43.6437,172.4978
+East Belt,,Lincoln,0,Canterbury,street,sealed,0.4,0,15,15,Westland Rolleston,-43.6377,172.4881
+James Street,,Lincoln,0,Canterbury,main road,sealed,0.2,0,15,15,Westland Rolleston,-43.6363,172.489
+Arundel Rakaia Gorge Road,SH 77;72,Methven,13,Canterbury,state highway,sealed,23.4,0,14,14,Fonterra Darfield,-43.5187,171.6532
+Poplar Road,,Hinds,9,Canterbury,back road,part gravel,12.1,4.7,14,14,Fonterra Clandeboye,-44.08,171.5386
+Isleworth Road,,Hinds,3,Canterbury,back road,sealed,10.1,0,14,14,Fonterra Clandeboye,-44.0255,171.5839
+Dunsandel and Brookside Road,,Dunsandel,1,Canterbury,back road,sealed,7.4,0,14,14,Synlait Dunsandel,-43.667,172.1994
+SH 77;72,,Methven,13,Canterbury,state highway,sealed,0.2,0,14,14,Fonterra Darfield,-43.5182,171.6558
+Camping Gulley Bridge,SH 77;72,Methven,12,Canterbury,state highway,sealed,0,0,14,14,Fonterra Darfield,-43.527,171.6719
+Goulds Road,,Rolleston,4,Canterbury,local main road,sealed,8.1,0,13,13,Westland Rolleston,-43.6333,172.3782
+Dunns Crossing Road,,Rolleston,3,Canterbury,main road,sealed,4.1,0,13,13,Westland Rolleston,-43.607,172.3565
+South Terrace,SH 73,Darfield,0,Canterbury,state highway,sealed,1.2,0,13,13,Fonterra Darfield,-43.4895,172.109
+Ealing - Montalto Road,,Woodbury,16,Canterbury,back road,sealed,20.9,0,12,12,Fonterra Clandeboye,-43.9301,171.3449
+Maronan - Valetta Road,,Hinds,10,Canterbury,back road,sealed,9.1,0,12,12,Fonterra Clandeboye,-43.9147,171.5246
+Rolleston Road,,Milford Huts,8,Canterbury,back road,sealed,7.2,0,12,12,Fonterra Clandeboye,-44.2095,171.381
+Rise Road,,Winchester,1,Canterbury,back road,sealed,6.1,0,12,12,Fonterra Clandeboye,-44.1918,171.2814
+Temuka Orari Highway,SH 1,Winchester,0,Canterbury,state highway,sealed,1.7,0,12,12,Fonterra Clandeboye,-44.1854,171.2784
+Selwyn Road,,Rolleston,4,Canterbury,local main road,sealed,1.4,0,12,12,Westland Rolleston,-43.6334,172.378
+Balmoral Station Road,,Hawarden,11,Canterbury,local main road,sealed,11.4,0,11,11,Westland Rolleston,-42.8537,172.7475
+Badham Road,,Winchester,7,Canterbury,back road,sealed,10.5,0,11,11,Fonterra Clandeboye,-44.1799,171.3601
+Kurow Duntroon Road,SH 83,Duntroon,0,Canterbury,state highway,sealed,19.2,0,10,10,Oceania Dairy Glenavy,-44.8564,170.6874
+Tram Road,,Kainga,2,Canterbury,main road,sealed,13.5,0,10,10,Westland Rolleston,-43.4085,172.6402
+Winchmore - Dromore Road,,Ashburton,10,Canterbury,back road,sealed,10.1,0,10,10,Synlait Dunsandel,-43.8419,171.8384
+State Highway 83,SH 83,Duntroon,1,Canterbury,state highway,sealed,0.1,0,10,10,Oceania Dairy Glenavy,-44.857,170.6884
+Telegraph Road,,Darfield,2,Canterbury,main road,sealed,16,0,9,9,Fonterra Darfield,-43.5023,172.1186
+Tinwald Westerfield Mayfield Road,,Ashburton,5,Canterbury,local main road,sealed,15.2,0,9,9,Synlait Dunsandel,-43.89,171.6844
+Livingstone - Duntroon Road,,Duntroon,1,Canterbury,local main road,sealed,12.2,0,2,9,Oceania Dairy Glenavy,-44.8592,170.6892
+Tramway Road,,Mount Somers,11,Canterbury,back road,sealed,10.5,0,9,9,Synlait Dunsandel,-43.7355,171.5326
+Winchester Hanging Rock Road,,Winchester,1,Canterbury,back road,part gravel,9.7,0.8,9,9,Fonterra Clandeboye,-44.1741,171.2682
+Arowhenua Road,,Pleasant Point,3,Canterbury,state highway,sealed,8.9,0,9,9,Fonterra Clandeboye,-44.2696,171.1583
+Lineside Road,SH 71,Kaiapoi,2,Canterbury,state highway,sealed,6.6,0,9,9,Westland Rolleston,-43.3657,172.6367
+McCrorys Road,,Rakaia,15,Canterbury,local main road,sealed,5.6,0,9,9,Synlait Dunsandel,-43.8864,171.9821
+Trentham Road,,Fairlie,10,Canterbury,back road,sealed,5,0,9,9,Fonterra Clandeboye,-44.0068,170.856
+Pyes Road,,Hinds,9,Canterbury,back road,sealed,4.3,0,9,9,Fonterra Clandeboye,-44.08,171.5386
+Lincoln Tai Tapu Road,,Lincoln,2,Canterbury,main road,sealed,4.2,0,9,9,Westland Rolleston,-43.6503,172.5091
+Westerfield Lismore Road,,Hinds,13,Canterbury,back road,gravel,4,4,9,9,Fonterra Clandeboye,-43.8844,171.5166
+Pleasant Point Highway,SH 8,Pleasant Point,2,Canterbury,state highway,sealed,3.5,0,9,9,Fonterra Clandeboye,-44.2685,171.155
+Mount Michael Road,,Fairlie,7,Canterbury,back road,sealed,3,0,9,9,Fonterra Clandeboye,-44.0481,170.8876
+Tarbottons Road,,Ashburton,3,Canterbury,back road,sealed,1.3,0,9,9,Synlait Dunsandel,-43.9134,171.7206
+Nixon Street,,Ashburton,2,Canterbury,back road,sealed,0.5,0,9,9,Synlait Dunsandel,-43.9107,171.7256
+Melcombe Street,,Ashburton,2,Canterbury,street,sealed,0.3,0,9,9,Synlait Dunsandel,-43.9133,171.7325
+Bray Street,,Darfield,0,Canterbury,main road,sealed,0.2,0,9,9,Fonterra Darfield,-43.4896,172.1099
+Mainwarings Road,,Rakaia,4,Canterbury,back road,part gravel,19,1.3,8,8,Synlait Dunsandel,-43.7948,172.0105
+Christys Road,,Lake Hood,13,Canterbury,local main road,sealed,15.8,0,8,8,Synlait Dunsandel,-43.9151,171.9151
+Stanley Road,,Ashburton,9,Canterbury,back road,part gravel,10.9,5.5,8,8,Synlait Dunsandel,-43.8806,171.8539
+School Road,,Culverden,1,Canterbury,local main road,sealed,5.4,0,8,8,Westland Rolleston,-42.7666,172.8443
+Archibald Road,,Glenavy,5,Canterbury,back road,gravel,5.3,5.3,8,8,Oceania Dairy Glenavy,-44.87,171.1046
+Maytown Road,,Waimate,2,Canterbury,local main road,sealed,2.8,0,8,8,Fonterra Studholme,-44.7214,171.0602
+Ludstone Road,,Kaikōura,0,Canterbury,back road,sealed,2.6,0,8,8,Westland Rolleston,-42.3997,173.6791
+Bathgates Road,,Waimate,2,Canterbury,local main road,sealed,1.1,0,8,8,Fonterra Studholme,-44.7318,171.0709
+Timaru Road,SH 82,Waimate,2,Canterbury,state highway,sealed,0,0,8,8,Fonterra Studholme,-44.7251,171.0669
+Christchurch Akaroa Road,SH 75,Tai Tapu,6,Canterbury,state highway,sealed,45.9,0,7,7,Westland Rolleston,-43.7112,172.5647
+Ashburton Staveley Road,,Methven,11,Canterbury,back road,sealed,27.9,0,7,7,Synlait Dunsandel,-43.7028,171.5571
+Danseys Pass Road,,Duntroon,14,Canterbury,back road,part gravel,20.9,15.4,0,7,Oceania Dairy Glenavy,-44.9527,170.5632
+Pareora River Road,,Pareora,4,Canterbury,main road,sealed,16.9,0,7,7,Fonterra Studholme,-44.4859,171.1593
+Surveyors Road,,Hinds,6,Canterbury,back road,sealed,10.9,0,7,7,Fonterra Clandeboye,-44.0527,171.5999
+Makikihi Hunter Road,,Makikihi,5,Canterbury,local main road,sealed,7.3,0,7,7,Fonterra Studholme,-44.6146,171.0888
+Winchmore Lauriston Road,,Methven,16,Canterbury,back road,sealed,6.9,0,7,7,Synlait Dunsandel,-43.7519,171.7557
+Hororata Road,,Coalgate,1,Canterbury,main road,sealed,6.1,0,7,7,Fonterra Darfield,-43.491,171.959
+Clayton Road,,Fairlie,12,Canterbury,local main road,sealed,5.9,0.1,7,7,Fonterra Clandeboye,-43.9927,170.8472
+Isolated Hill Road,,Culverden,6,Canterbury,back road,gravel,5.8,5.8,7,7,Westland Rolleston,-42.7764,172.9176
+Muff Road,,Winchester,4,Canterbury,back road,sealed,5.7,0,7,7,Fonterra Clandeboye,-44.1842,171.3332
+Fields Road,,Hinds,6,Canterbury,back road,gravel,5.4,5.4,7,7,Fonterra Clandeboye,-44.0222,171.5039
+Domain Road,,Oxford,4,Canterbury,back road,part gravel,4.9,3.7,7,7,Fonterra Darfield,-43.3318,172.1814
+Hunters Road,,Dunsandel,8,Canterbury,back road,gravel,4.8,4.8,7,7,Synlait Dunsandel,-43.6691,172.0932
+Cust Road,72,Cust,1,Canterbury,main road,sealed,4.4,0,7,7,Fonterra Darfield,-43.3115,172.3706
+Branch Drain Road,,Doyleston,5,Canterbury,back road,sealed,4.2,0,7,7,Synlait Dunsandel,-43.708,172.2805
+Montalto Road,,Mount Somers,17,Canterbury,back road,sealed,4,0,7,7,Fonterra Clandeboye,-43.8363,171.2849
+Waihao Back Road,,Waimate,2,Canterbury,local main road,sealed,3.2,0,7,7,Fonterra Studholme,-44.7477,171.0496
+McConnells Road,,Hinds,8,Canterbury,back road,gravel,1.7,1.7,7,7,Fonterra Clandeboye,-44.0277,171.4846
+McNamaras Road,,Waimate,2,Canterbury,local main road,sealed,1.6,0,7,7,Fonterra Studholme,-44.7402,171.0601
+George Street,70,Rotherham,1,Canterbury,main road,sealed,1.4,0,7,7,Westland Rolleston,-42.7023,172.9387
+Bridge Street,,Coalgate,1,Canterbury,main road,sealed,1.3,0,7,7,Fonterra Darfield,-43.4864,171.9612
+East Street,,Rotherham,1,Canterbury,back road,sealed,1.1,0,7,7,Westland Rolleston,-42.7025,172.9496
+Park Road,,Waimate,1,Canterbury,back road,gravel,0.8,0.8,7,7,Fonterra Studholme,-44.7405,171.0575
+South Street,,Rotherham,1,Canterbury,back road,sealed,0.7,0,7,7,Westland Rolleston,-42.7063,172.9446
+Racecourse Road,,Waimate,1,Canterbury,back road,sealed,0.4,0,7,7,Fonterra Studholme,-44.7447,171.0532
+Settlement Road,,Waimate,1,Canterbury,back road,sealed,0.4,0,7,7,Fonterra Studholme,-44.7439,171.0436
+Frederick Street,,Makikihi,0,Canterbury,local main road,sealed,0.3,0,7,7,Fonterra Studholme,-44.6322,171.1408
+Selwyn River,,Coalgate,1,Canterbury,main road,sealed,0.1,0,7,7,Fonterra Darfield,-43.4874,171.9601
+Heaton Street,,Rotherham,1,Canterbury,back road,sealed,0,0,7,7,Westland Rolleston,-42.6994,172.9537
+Otematata Kurow Road,SH 83,Otematata,1,Canterbury,state highway,sealed,27.3,0,6,6,Oceania Dairy Glenavy,-44.6051,170.2018
+Omarama-Otematata Road,SH 83,Omarama,3,Canterbury,state highway,sealed,22.9,0,6,6,Oceania Dairy Glenavy,-44.4939,170.0078
+Thongcaster Road,,Sheffield,6,Canterbury,back road,part gravel,14.5,10.6,6,6,Fonterra Darfield,-43.348,172.0668
+Frasers Road,,Ashburton,7,Canterbury,back road,part gravel,14.1,5,6,6,Synlait Dunsandel,-43.9113,171.6593
+Line Road,,Methven,15,Canterbury,local main road,sealed,13.1,0,6,6,Synlait Dunsandel,-43.734,171.7791
+North Rakaia Road,,Rakaia,7,Canterbury,local main road,part gravel,10.8,7.3,6,6,Synlait Dunsandel,-43.759,172.1145
+Valetta - Westerfield Road,,Mount Somers,11,Canterbury,back road,sealed,9.8,0,6,6,Synlait Dunsandel,-43.7455,171.5271
+Hudsons Road,,Lincoln,3,Canterbury,back road,sealed,9.4,0,6,6,Westland Rolleston,-43.6629,172.495
+Hamilton Road,,Fairlie,4,Canterbury,back road,gravel,9.4,9.4,6,6,Fonterra Clandeboye,-44.0648,170.8474
+Dromore - Methven Road,,Ashburton,11,Canterbury,back road,sealed,8.6,0,6,6,Synlait Dunsandel,-43.8312,171.8377
+Mount Palm Road,,Rotherham,3,Canterbury,back road,sealed,8.1,0,6,6,Westland Rolleston,-42.708,172.9733
+Tram Road,,Cust,6,Canterbury,main road,sealed,8,0,6,6,Fonterra Darfield,-43.314,172.3039
+Waitohi Temuka Road,,Temuka,0,Canterbury,local main road,sealed,8,0,6,6,Fonterra Clandeboye,-44.2455,171.2763
+South Two Chain Road,,Dunsandel,11,Canterbury,back road,gravel,7.6,7.6,6,6,Synlait Dunsandel,-43.6526,172.0651
+Stonylea Road,,Hinds,11,Canterbury,back road,gravel,6.8,6.8,6,6,Fonterra Clandeboye,-43.9857,171.437
+Chertsey - Kyle Road,,Rakaia,17,Canterbury,back road,sealed,6.7,0,6,6,Synlait Dunsandel,-43.9119,172.0027
+Waimate Hunter Road,,Waimate,3,Canterbury,local main road,sealed,6.3,0,6,6,Fonterra Studholme,-44.7083,171.0373
+Dobsons Ferry Road,,Southbridge,11,Canterbury,back road,gravel,5.4,5.4,6,6,Synlait Dunsandel,-43.8698,172.1481
+Racecourse Road,,Ashburton,2,Canterbury,local main road,sealed,4.8,0,6,6,Synlait Dunsandel,-43.8838,171.7578
+Southbridge - Rakaia Road,,Southbridge,4,Canterbury,local main road,sealed,4.2,0,6,6,Synlait Dunsandel,-43.7829,172.2194
+Ellesmere Road,,Lincoln,2,Canterbury,local main road,sealed,3.4,0,6,6,Westland Rolleston,-43.6584,172.4976
+Northbank Road,,Rakaia,7,Canterbury,back road,gravel,1.2,1.2,6,6,Synlait Dunsandel,-43.7448,172.1065
+Bledisloe Street,SH 83,Kurow,0,Canterbury,state highway,sealed,1.2,0,6,6,Oceania Dairy Glenavy,-44.7311,170.469
+Parsonage Road,,Waimate,2,Canterbury,local main road,sealed,1,0,6,6,Fonterra Studholme,-44.7155,171.0353
+Lagmhor Road,,Ashburton,3,Canterbury,local main road,sealed,0.7,0,6,6,Synlait Dunsandel,-43.9181,171.7165
+Twizel Omarama Road,SH 8,Omarama,3,Canterbury,state highway,sealed,24.2,0,5,5,Oceania Dairy Glenavy,-44.468,169.9884
+Pleasant Point - Cave Highway,SH 8,Pleasant Point,1,Canterbury,state highway,sealed,14.9,0,5,5,Fonterra Clandeboye,-44.261,171.117
+Teschemaker Valley Road,,Makikihi,5,Canterbury,back road,sealed,10,0,5,5,Fonterra Studholme,-44.6146,171.0888
+Rotherham Road North,70,Rotherham,1,Canterbury,main road,sealed,9.9,0,5,5,Westland Rolleston,-42.6926,172.9483
+Seafield Road,,Lake Hood,12,Canterbury,back road,part gravel,8.6,2,5,5,Synlait Dunsandel,-43.9282,171.9096
+Sleemans Road,,Whitecliffs,9,Canterbury,back road,gravel,8.2,8.2,5,5,Fonterra Darfield,-43.5311,171.8305
+Springs Road,,Lincoln,1,Canterbury,main road,sealed,6.4,0,5,5,Westland Rolleston,-43.6423,172.4704
+Wrights Road,,Hororata,12,Canterbury,back road,gravel,5.6,5.6,5,5,Synlait Dunsandel,-43.6103,172.0576
+Crowes Road,,Glenavy,6,Canterbury,back road,part gravel,5.3,1,5,5,Oceania Dairy Glenavy,-44.8657,171.0854
+Cryers Road,,Southbridge,2,Canterbury,back road,sealed,4.8,0,5,5,Synlait Dunsandel,-43.8096,172.2331
+Lovetts Road,,Hinds,6,Canterbury,back road,gravel,4.5,4.5,5,5,Fonterra Clandeboye,-43.9586,171.6243
+Frisbys Road,,Hinds,4,Canterbury,back road,gravel,4.3,3.9,5,5,Fonterra Clandeboye,-44.0215,171.5272
+Springfield Road West,,Methven,10,Canterbury,back road,sealed,3.8,0,5,5,Synlait Dunsandel,-43.7206,171.6415
+Old South Road,,Dunsandel,5,Canterbury,back road,part gravel,3.4,0.2,5,5,Synlait Dunsandel,-43.6701,172.1369
+Wrights Road,,Oxford,9,Canterbury,back road,gravel,3,3,5,5,Fonterra Darfield,-43.3727,172.2027
+Prohibition Road,,Omarama,2,Canterbury,main road,sealed,2.6,0,5,5,Oceania Dairy Glenavy,-44.4778,169.9924
+Lloyds Road,,Hinds,15,Canterbury,back road,sealed,2.2,0,5,5,Fonterra Clandeboye,-44.1254,171.5127
+Sheats Road,,Dunsandel,5,Canterbury,back road,gravel,1.9,1.9,5,5,Synlait Dunsandel,-43.68,172.1414
+Ohoka Road,,Kaiapoi,2,Canterbury,main road,sealed,1.7,0,5,5,Westland Rolleston,-43.3839,172.632
+Wyllies Road,,Sefton,2,Canterbury,local main road,sealed,1.4,0,5,5,Westland Rolleston,-43.266,172.6849
+Taylors Road,,Duntroon,5,Canterbury,back road,part gravel,1.2,0.6,5,5,Oceania Dairy Glenavy,-44.8785,170.7385
+Downs Road,,Whitecliffs,8,Canterbury,back road,sealed,0.1,0,5,5,Fonterra Darfield,-43.5216,171.8344
+Inland Road,70,Waiau,1,Canterbury,main road,sealed,36.3,0,4,4,Westland Rolleston,-42.6496,173.0463
+Chertsey Road,,Rakaia,9,Canterbury,back road,part gravel,15.8,7.2,4,4,Synlait Dunsandel,-43.8027,171.9354
+Summit Road,,Duvauchelle,5,Canterbury,local main road,sealed,15.5,0,4,4,Westland Rolleston,-43.7437,172.8819
+Leslie Hills Road,,Culverden,10,Canterbury,local main road,part gravel,15.2,7.2,4,4,Westland Rolleston,-42.6928,172.7989
+Woolshed Valley Road,,Makikihi,5,Canterbury,back road,part gravel,14.2,1.5,4,4,Fonterra Studholme,-44.5863,171.1421
+Downs Road,,Cust,11,Canterbury,back road,part gravel,9.9,6,4,4,Fonterra Darfield,-43.4088,172.3552
+Boundary Creek Road,,Dunsandel,1,Canterbury,back road,part gravel,8.7,4.2,4,4,Synlait Dunsandel,-43.6574,172.2124
+Hororata Dunsandel Road,,Hororata,11,Canterbury,back road,sealed,7.7,0,4,4,Synlait Dunsandel,-43.6095,172.0566
+Klondyke Terrace,,Mount Somers,15,Canterbury,back road,gravel,7.2,7.2,4,4,Fonterra Clandeboye,-43.8099,171.2757
+Lismore - Mayfield Road,,Hinds,12,Canterbury,back road,sealed,7,0,4,4,Fonterra Clandeboye,-43.9085,171.4876
+Te Pirita Road,,Hororata,12,Canterbury,local main road,part gravel,6.6,2.2,4,4,Synlait Dunsandel,-43.6343,171.8934
+Harmans Gorge Road,,Sheffield,5,Canterbury,back road,sealed,6.2,0,4,4,Fonterra Darfield,-43.3528,172.0544
+Mill Road,,Kaiapoi,3,Canterbury,local main road,sealed,6,0,4,4,Westland Rolleston,-43.3755,172.6111
+Greendale Road,,Darfield,0,Canterbury,local main road,sealed,6,0,4,4,Fonterra Darfield,-43.4906,172.1055
+Fernside Road,,Rangiora,4,Canterbury,local main road,sealed,5.7,0,4,4,Westland Rolleston,-43.338,172.6002
+Parish Road,,Waddington,8,Canterbury,back road,gravel,5.6,5.6,4,4,Fonterra Darfield,-43.3445,172.1063
+Trevors Road,,Woodbury,14,Canterbury,local main road,sealed,5.4,0,4,4,Fonterra Clandeboye,-43.9586,171.3564
+Hawarden Waikari Road,,Hawarden,2,Canterbury,local main road,sealed,5.3,0,4,4,Westland Rolleston,-42.9359,172.6479
+Long Plantation Road,,Culverden,4,Canterbury,local main road,sealed,5,0,4,4,Westland Rolleston,-42.7977,172.808
+Glenavy Tawai Road,,Glenavy,1,Canterbury,local main road,sealed,5,0,4,4,Oceania Dairy Glenavy,-44.9134,171.0898
+Tinwald Westerfield Mayfield Road,,Mount Somers,11,Canterbury,main road,sealed,4.9,0,4,4,Fonterra Clandeboye,-43.805,171.4386
+Pahau Reserve Road,,Culverden,4,Canterbury,back road,part gravel,4.7,2.7,4,4,Westland Rolleston,-42.8047,172.843
+Horsley Down Road,,Hawarden,0,Canterbury,local main road,sealed,4.5,0,4,4,Westland Rolleston,-42.9198,172.6398
+Butlers Road,,Fairlie,16,Canterbury,back road,gravel,4.4,4.4,4,4,Fonterra Clandeboye,-43.9538,170.8649
+Lowry Peaks Road,,Culverden,9,Canterbury,back road,gravel,3.9,3.9,4,4,Westland Rolleston,-42.7878,172.9631
+Morven Glenavy Road,,Glenavy,7,Canterbury,back road,part gravel,3.9,0.3,4,4,Oceania Dairy Glenavy,-44.8504,171.1139
+Carleton Road,,Oxford,5,Canterbury,back road,part gravel,3.8,1.7,4,4,Fonterra Darfield,-43.2965,172.2634
+Settlement Road,,Duntroon,5,Canterbury,back road,gravel,3.6,3.6,4,4,Oceania Dairy Glenavy,-44.8812,170.7299
+Karanga Road,,Hororata,11,Canterbury,back road,sealed,3,0,4,4,Synlait Dunsandel,-43.6095,172.0566
+Essendon Road,,Darfield,6,Canterbury,back road,part gravel,2.6,1.9,4,4,Fonterra Darfield,-43.5364,172.0648
+Tengawai Road,,Pleasant Point,1,Canterbury,back road,sealed,2.6,0,4,4,Fonterra Clandeboye,-44.2533,171.1228
+Tuahiwi Road,,Woodend,2,Canterbury,back road,sealed,2.5,0,4,4,Westland Rolleston,-43.3197,172.6377
+Springston - Rolleston Road,,Springston,2,Canterbury,main road,sealed,2.5,0,4,4,Westland Rolleston,-43.6361,172.4493
+Greens Road,,Woodend,2,Canterbury,back road,sealed,2.3,0,4,4,Westland Rolleston,-43.3362,172.6534
+Princes Street,,Waikari,1,Canterbury,local main road,sealed,2.2,0,4,4,Westland Rolleston,-42.9686,172.6958
+Boys Road,,Woodend,3,Canterbury,local main road,sealed,2,0,4,4,Westland Rolleston,-43.3077,172.6349
+Lower Sefton Road,,Sefton,2,Canterbury,local main road,sealed,1.9,0,4,4,Westland Rolleston,-43.2634,172.682
+Englishs Road,,Lincoln,4,Canterbury,back road,sealed,1.8,0,4,4,Westland Rolleston,-43.6776,172.477
+Rangiora Woodend Road,,Woodend,3,Canterbury,main road,sealed,1.7,0,4,4,Westland Rolleston,-43.3077,172.6349
+Earlys Road,,Cust,4,Canterbury,back road,sealed,1.7,0,4,4,Fonterra Darfield,-43.349,172.3816
+Butchers Road,,Kaiapoi,3,Canterbury,back road,sealed,1.6,0,4,4,Westland Rolleston,-43.3836,172.6202
+OCarrolls Road,,Hawarden,1,Canterbury,local main road,sealed,0.9,0,4,4,Westland Rolleston,-42.9276,172.6434
+Pa Road,,Woodend,3,Canterbury,back road,sealed,0.7,0,4,4,Westland Rolleston,-43.3483,172.6639
+Leslie Street,70,Waiau,0,Canterbury,main road,sealed,0.4,0,4,4,Westland Rolleston,-42.656,173.0412
+Flaxton Road,,Rangiora,4,Canterbury,main road,sealed,0.4,0,4,4,Westland Rolleston,-43.3384,172.6019
+Lyndon Street,70,Waiau,0,Canterbury,main road,sealed,0.2,0,4,4,Westland Rolleston,-42.6554,173.0389
+McLaughlins Road,,Darfield,0,Canterbury,local main road,sealed,0.2,0,4,4,Fonterra Darfield,-43.4894,172.105
+Christmas Road,,Kaiapoi,3,Canterbury,back road,sealed,0.2,0,4,4,Westland Rolleston,-43.3782,172.6153
+McDonald Road,,Lincoln,4,Canterbury,back road,sealed,0.1,0,4,4,Westland Rolleston,-43.6758,172.4746
+Rakaia Barrhill Methven Road,,Rakaia,1,Canterbury,local main road,sealed,32.6,0,3,3,Synlait Dunsandel,-43.7531,172.0151
+Wards Road,,Rolleston,2,Canterbury,local main road,sealed,11.8,0,3,3,Westland Rolleston,-43.5885,172.3692
+Kyle Road,,Rakaia,7,Canterbury,back road,gravel,10.4,10.4,3,3,Synlait Dunsandel,-43.8117,171.9852
+Drain Road,,Doyleston,1,Canterbury,back road,part gravel,9.3,2,3,3,Synlait Dunsandel,-43.7511,172.3307
+River Road,,Waiau,4,Canterbury,local main road,part gravel,8.5,1.8,3,3,Westland Rolleston,-42.6373,173.0012
+Totara Valley Road,,Pleasant Point,5,Canterbury,back road,sealed,8.1,0,3,3,Fonterra Clandeboye,-44.2372,171.0736
+Grahams Road,,Lake Hood,3,Canterbury,local main road,sealed,7.6,0,3,3,Synlait Dunsandel,-43.9409,171.7418
+Longbeach Road,,Hinds,13,Canterbury,back road,sealed,7.5,0,3,3,Fonterra Clandeboye,-44.0707,171.6976
+Coaltrack Road,,Dunsandel,5,Canterbury,back road,part gravel,7.1,1.2,3,3,Synlait Dunsandel,-43.6405,172.2457
+Peel Forest Road,,Woodbury,6,Canterbury,local main road,sealed,6.8,0,3,3,Fonterra Clandeboye,-44.0146,171.2781
+Medbury Road,,Hawarden,9,Canterbury,local main road,sealed,6.7,0,3,3,Westland Rolleston,-42.8832,172.7401
+Boltons Road,,Hinds,13,Canterbury,back road,gravel,6.6,6.6,3,3,Fonterra Clandeboye,-43.9827,171.4104
+Mt Fyffe Road,,Kaikōura,4,Canterbury,back road,sealed,6.5,0,3,3,Westland Rolleston,-42.3691,173.6547
+Old Main South Road,,Orari,4,Canterbury,back road,sealed,6.4,0,3,3,Fonterra Clandeboye,-44.1133,171.3379
+Singletree Road,,Ashburton,9,Canterbury,back road,sealed,5.6,0,3,3,Synlait Dunsandel,-43.8812,171.8531
+Red Swamp Road,,Kaikōura,3,Canterbury,back road,sealed,5.4,0,3,3,Westland Rolleston,-42.3958,173.6492
+The Peaks Road,,Hawarden,8,Canterbury,back road,gravel,5.2,5.2,3,3,Westland Rolleston,-42.8513,172.6215
+North Eyre Road,,Cust,5,Canterbury,back road,part gravel,5.1,2.3,3,3,Fonterra Darfield,-43.3548,172.3839
+Ridge Road,,Tai Tapu,5,Canterbury,back road,part gravel,5.1,1,3,3,Westland Rolleston,-43.6998,172.5253
+Barnswood Road,,Hinds,13,Canterbury,back road,sealed,4.8,0,3,3,Fonterra Clandeboye,-43.924,171.4468
+Days Road,,Springston,2,Canterbury,back road,sealed,4.7,0,3,3,Westland Rolleston,-43.6635,172.4416
+Fords Road,,Lake Hood,5,Canterbury,back road,sealed,4.7,0,3,3,Synlait Dunsandel,-43.9415,171.7076
+Coldstream Road,,Hinds,11,Canterbury,back road,sealed,4.6,0,3,3,Fonterra Clandeboye,-44.0958,171.536
+Carrolls Road,,Glenavy,3,Canterbury,back road,gravel,4.6,4.6,3,3,Oceania Dairy Glenavy,-44.8936,171.093
+Fountaines Road,,Hinds,6,Canterbury,back road,gravel,4.6,4.6,3,3,Fonterra Clandeboye,-43.9756,171.5086
+Grahams Road,,Lake Hood,12,Canterbury,back road,sealed,4.5,0,3,3,Fonterra Clandeboye,-44.0687,171.7107
+Simpsons Road,,Hinds,11,Canterbury,back road,gravel,4.2,4.2,3,3,Fonterra Clandeboye,-43.9044,171.5904
+Orari Back Road,,Orari,3,Canterbury,back road,sealed,4.2,0,3,3,Fonterra Clandeboye,-44.1112,171.2804
+Bealey Road,,Hororata,6,Canterbury,main road,sealed,4.1,0,3,3,Fonterra Darfield,-43.5516,172.0278
+Ardlui Road,,Hororata,12,Canterbury,back road,gravel,4.1,4.1,3,3,Synlait Dunsandel,-43.6424,171.978
+Ashburton Gorge Road,,Mount Somers,1,Canterbury,back road,sealed,4.1,0,3,3,Synlait Dunsandel,-43.7082,171.4101
+Waiau West Road,,Cheviot,8,Canterbury,back road,gravel,4.1,4.1,3,3,Westland Rolleston,-42.738,173.267
+Seadown Road,,Waipopo,5,Canterbury,local main road,part gravel,4.1,0.5,3,3,Fonterra Clandeboye,-44.2987,171.2751
+Courtenay Road,,Dunsandel,8,Canterbury,back road,gravel,3.8,3.8,3,3,Fonterra Darfield,-43.5877,172.1811
+Braemar Road,,Methven,12,Canterbury,back road,sealed,3.8,0,3,3,Synlait Dunsandel,-43.7394,171.664
+Orton Rangitata Mouth Road,,Orari,14,Canterbury,back road,sealed,3.8,0,3,3,Fonterra Clandeboye,-44.1786,171.464
+Browns Road,,Cust,11,Canterbury,back road,part gravel,3.7,2.3,3,3,Fonterra Darfield,-43.4009,172.43
+Gumtree Flat Road,,Waimate,7,Canterbury,back road,sealed,3.5,0,3,3,Fonterra Studholme,-44.7938,171.0862
+Cock and Hen Road,,Glenavy,12,Canterbury,back road,part gravel,3.4,1.5,3,3,Oceania Dairy Glenavy,-44.8708,170.9654
+Winslow - Willowby Road,,Lake Hood,8,Canterbury,back road,sealed,3.3,0,3,3,Fonterra Clandeboye,-43.9616,171.666
+Steeles Road,,Hororata,12,Canterbury,back road,gravel,3.3,3.3,3,3,Synlait Dunsandel,-43.6074,171.8429
+Derretts Road,,Hororata,4,Canterbury,back road,part gravel,3.1,0.4,3,3,Fonterra Darfield,-43.5569,171.9951
+Hamptons Road,,Rakaia,18,Canterbury,back road,gravel,3.1,3.1,3,3,Synlait Dunsandel,-43.9148,172.0051
+Crows Road,,Hinds,15,Canterbury,back road,part gravel,3.1,1.2,3,3,Fonterra Clandeboye,-44.1306,171.5501
+Cordys Road,,Hororata,0,Canterbury,local main road,sealed,3,0,3,3,Fonterra Darfield,-43.5383,171.9546
+Duvauchelle Stock Route,,Duvauchelle,2,Canterbury,back road,part gravel,3,2.6,3,3,Westland Rolleston,-43.7498,172.9184
+Hilton Highway,SH 1,Timaru,5,Canterbury,state highway,sealed,2.9,0,3,3,Fonterra Clandeboye,-44.3513,171.2376
+Rakaia Selwyn Road,,Dunsandel,6,Canterbury,back road,gravel,2.9,2.9,3,3,Synlait Dunsandel,-43.7089,172.153
+Lynnford Road,,Hinds,3,Canterbury,back road,sealed,2.9,0,3,3,Fonterra Clandeboye,-44.011,171.6071
+Burnham Road,,Burnham,3,Canterbury,main road,sealed,2.9,0,3,3,Westland Rolleston,-43.6369,172.3293
+Parkins Road,,Dunsandel,7,Canterbury,back road,gravel,2.8,2.8,3,3,Synlait Dunsandel,-43.6905,172.1135
+Donehue Road,,Milford Huts,8,Canterbury,back road,sealed,2.8,0,3,3,Fonterra Clandeboye,-44.2115,171.3859
+Morven Beach Road,,Glenavy,10,Canterbury,back road,sealed,2.7,0,3,3,Oceania Dairy Glenavy,-44.8265,171.131
+Thompsons Road,,Oxford,6,Canterbury,back road,gravel,2.5,2.5,3,3,Fonterra Darfield,-43.2765,172.2647
+Te Awa Road,,Winchester,3,Canterbury,back road,sealed,2.5,0,3,3,Fonterra Clandeboye,-44.209,171.2594
+Trig Pole Road,,Hinds,11,Canterbury,back road,sealed,2.5,0,3,3,Fonterra Clandeboye,-44.0988,171.6077
+Inniskillen Drive,,Rotherham,6,Canterbury,back road,gravel,2.5,2.5,3,3,Westland Rolleston,-42.7553,172.9359
+Ellesmere Junction Road,,Springston,1,Canterbury,main road,sealed,2.4,0,3,3,Westland Rolleston,-43.6453,172.4416
+Dobbins Road,,Southbridge,5,Canterbury,back road,sealed,2.4,0,3,3,Synlait Dunsandel,-43.839,172.2103
+Cracroft - Maronan Road,,Hinds,13,Canterbury,local main road,sealed,2.3,0,3,3,Fonterra Clandeboye,-43.9243,171.4466
+Budd Road,,Winchester,3,Canterbury,back road,gravel,2.3,2.3,3,3,Fonterra Clandeboye,-44.1948,171.3124
+Buckleys Road,,Doyleston,6,Canterbury,back road,sealed,2.1,0,3,3,Synlait Dunsandel,-43.7013,172.289
+Garterys Road,,Cust,4,Canterbury,back road,sealed,2.1,0,3,3,Fonterra Darfield,-43.3075,172.4277
+MacAulay Road,,Waipopo,4,Canterbury,back road,sealed,2.1,0,3,3,Fonterra Clandeboye,-44.2389,171.3457
+Bakers Road,,Hawarden,6,Canterbury,back road,gravel,1.8,1.8,3,3,Westland Rolleston,-42.8672,172.6311
+Dominion Road East,,Temuka,6,Canterbury,local main road,sealed,1.7,0,3,3,Fonterra Clandeboye,-44.2949,171.2545
+Plaskett Road,,Fernside,2,Canterbury,local main road,sealed,1.6,0,3,3,Westland Rolleston,-43.3223,172.5573
+Springfield Road,,Temuka,2,Canterbury,back road,sealed,1.6,0,3,3,Fonterra Clandeboye,-44.2246,171.2927
+High Street,,Oxford,0,Canterbury,back road,sealed,1.4,0,3,3,Fonterra Darfield,-43.295,172.1979
+Bethels Road,,Burnham,4,Canterbury,back road,sealed,1.3,0,3,3,Westland Rolleston,-43.6392,172.3308
+Top Pahau Ford Road,,Culverden,11,Canterbury,local main road,sealed,1.3,0,3,3,Westland Rolleston,-42.7786,172.7137
+Giddings Road,,Hinds,9,Canterbury,back road,sealed,1.2,0,3,3,Fonterra Clandeboye,-44.0323,171.4644
+Hannaton Road,,Waimate,7,Canterbury,back road,sealed,1.2,0,3,3,Fonterra Studholme,-44.737,171.1366
+Shands Road,,Springston,1,Canterbury,main road,sealed,1.1,0,3,3,Westland Rolleston,-43.6444,172.4443
+Mitchells Road,,Rakaia,9,Canterbury,back road,sealed,1,0,3,3,Synlait Dunsandel,-43.678,172.0076
+Foleys Road,,Waimate,8,Canterbury,back road,sealed,1,0,3,3,Fonterra Studholme,-44.7315,171.1379
+Timaru Track Road,,Hinds,15,Canterbury,back road,sealed,0.9,0,3,3,Fonterra Clandeboye,-43.8694,171.5185
+Lake Sumner Road,,Hawarden,5,Canterbury,back road,sealed,0.8,0,3,3,Westland Rolleston,-42.8811,172.6347
+Southbrook Road,,Rangiora,2,Canterbury,main road,sealed,0.8,0,3,3,Westland Rolleston,-43.3248,172.5987
+Andrews Road,,Selwyn Huts,4,Canterbury,back road,part gravel,0.7,0.2,3,3,Westland Rolleston,-43.6907,172.4835
+Lindsays Road,,Waimate,8,Canterbury,back road,sealed,0.7,0,3,3,Fonterra Studholme,-44.7424,171.1374
+Hassal Street,,Ashburton,4,Canterbury,street,sealed,0.5,0,3,3,Synlait Dunsandel,-43.9244,171.7127
+Graham Street,,Ashburton,3,Canterbury,local main road,sealed,0.5,0,3,3,Synlait Dunsandel,-43.9242,171.7225
+Hansen Street,,Waimate,7,Canterbury,back road,gravel,0.2,0.2,3,3,Fonterra Studholme,-44.7287,171.1255
+Overpass Bridge - Sleemans Road,,Hororata,12,Canterbury,back road,gravel,0,0,3,3,Fonterra Darfield,-43.5588,171.8098
+Pareroa River Road,,Pareora,12,Canterbury,main road,unknown,0,0,3,3,Fonterra Studholme,-44.4349,171.0822
+Blue Cliffs Road,,Saint Andrews,2,Canterbury,local main road,sealed,14.8,0,2,2,Fonterra Studholme,-44.5272,171.1656
+Loburn Whiterock Road,,Ashley,10,Canterbury,local main road,sealed,14.5,0,2,2,Westland Rolleston,-43.2175,172.5058
+Cave - Albury Road,SH 8,Cave,7,Canterbury,state highway,sealed,10.7,0,2,2,Fonterra Clandeboye,-44.261,170.8932
+Southbridge - Dunsandel Road,,Leeston,6,Canterbury,back road,sealed,10.6,0,2,2,Synlait Dunsandel,-43.74,172.2294
+Leeston Road,,Selwyn Huts,6,Canterbury,main road,sealed,9.3,0,2,2,Westland Rolleston,-43.6897,172.3724
+Boundary Road,,Hinds,5,Canterbury,back road,part gravel,9.2,3.2,2,2,Fonterra Clandeboye,-44.0426,171.5426
+Elephant Hill Road,,Waimate,15,Canterbury,local main road,part gravel,9.1,3.6,2,2,Fonterra Studholme,-44.7977,170.872
+Hinds Lismore Road,,Hinds,1,Canterbury,back road,part gravel,8.4,4.8,2,2,Fonterra Clandeboye,-43.9939,171.5624
+Pleasant Valley Road,,Woodbury,5,Canterbury,back road,part gravel,8.2,1.9,2,2,Fonterra Clandeboye,-44.0651,171.1615
+Forks Road,,Methven,11,Canterbury,back road,sealed,7.8,0,2,2,Synlait Dunsandel,-43.7028,171.5571
+Chalmers Road,,Orari,8,Canterbury,back road,gravel,7.8,7.8,2,2,Fonterra Clandeboye,-44.1033,171.3842
+Pareora Gorge Road,,Cave,11,Canterbury,main road,sealed,7.7,0,2,2,Fonterra Studholme,-44.4,171.0206
+Inland Kaikōura Road,70,Kaikōura,5,Canterbury,main road,sealed,7.6,0,2,2,Westland Rolleston,-42.4132,173.6289
+Buckleys Road,,Lake Hood,17,Canterbury,back road,gravel,7.5,7.5,2,2,Synlait Dunsandel,-43.9587,171.9808
+Albury - Fairlie Road,SH 8,Cave,11,Canterbury,state highway,sealed,6.9,0,2,2,Fonterra Clandeboye,-44.2258,170.8729
+Arundel Belfield Road,,Geraldine,5,Canterbury,back road,part gravel,6.8,3.6,2,2,Fonterra Clandeboye,-44.0944,171.2998
+Anama Valetta Road,,Mount Somers,10,Canterbury,back road,gravel,6.6,6.6,2,2,Synlait Dunsandel,-43.7492,171.5157
+Swamp Road,,Hinds,2,Canterbury,back road,sealed,6.4,0,2,2,Fonterra Clandeboye,-43.9804,171.5785
+Westerfield School Road,,Hinds,15,Canterbury,back road,gravel,6.3,6.3,2,2,Fonterra Clandeboye,-43.8692,171.5186
+Pesters Road,,Cust,8,Canterbury,back road,part gravel,5.8,0.8,2,2,Fonterra Darfield,-43.3695,172.3298
+Stoney Creek Road,,Waimate,10,Canterbury,back road,sealed,5.7,0,2,2,Fonterra Studholme,-44.7841,170.9373
+Watsons Reserve Road,,Sheffield,6,Canterbury,back road,gravel,5.5,5.5,2,2,Fonterra Darfield,-43.3465,172.0668
+Dip Road,,Methven,8,Canterbury,back road,gravel,5.5,5.5,2,2,Synlait Dunsandel,-43.7025,171.6239
+Rangitata Island Road,,Orari,13,Canterbury,back road,sealed,5.4,0,2,2,Fonterra Clandeboye,-44.1194,171.4616
+Saunders Road,,Hororata,11,Canterbury,back road,gravel,5.2,5.2,2,2,Synlait Dunsandel,-43.6334,171.9581
+Windermere Road,,Hinds,5,Canterbury,back road,gravel,5.2,5.2,2,2,Fonterra Clandeboye,-44.0006,171.6379
+Main Waitohi Road,,Pleasant Point,6,Canterbury,back road,sealed,5.1,0,2,2,Fonterra Clandeboye,-44.2171,171.1818
+Marshalls Road,,Saint Andrews,4,Canterbury,back road,sealed,5.1,0,2,2,Fonterra Studholme,-44.5534,171.1482
+Hakataramea Valley Road,,Kurow,2,Canterbury,local main road,sealed,5.1,0,2,2,Oceania Dairy Glenavy,-44.7153,170.4838
+Braemar - Lauriston Road,,Methven,14,Canterbury,back road,gravel,5,5,2,2,Synlait Dunsandel,-43.7438,171.7327
+Special School Road,,Duntroon,11,Canterbury,local main road,sealed,5,0,2,2,Oceania Dairy Glenavy,-44.8334,170.5513
+Two Chain Road,,Fernside,9,Canterbury,local main road,sealed,4.9,0,2,2,Westland Rolleston,-43.3804,172.48
+Raincliff Road,,Pleasant Point,10,Canterbury,back road,sealed,4.9,0,2,2,Fonterra Clandeboye,-44.2205,171.0149
+Leeston And Lake Road,,Leeston,1,Canterbury,local main road,sealed,4.8,0,2,2,Synlait Dunsandel,-43.7646,172.2964
+Monument Road,,Fairlie,11,Canterbury,back road,part gravel,4.8,4.2,2,2,Fonterra Clandeboye,-44.0022,170.8376
+Maronan - Valetta Road,,Mount Somers,14,Canterbury,back road,sealed,4.7,0,2,2,Synlait Dunsandel,-43.7854,171.5358
+River Road,,Lincoln,3,Canterbury,back road,sealed,4.6,0,2,2,Westland Rolleston,-43.6575,172.5075
+Bells Road,,Lake Hood,8,Canterbury,back road,sealed,4.6,0,2,2,Fonterra Clandeboye,-44.0127,171.6934
+Burnt Hill Road,,Oxford,6,Canterbury,back road,part gravel,4.5,1.7,2,2,Fonterra Darfield,-43.3435,172.166
+Alford Forest Cemetery Road,,Mount Somers,12,Canterbury,back road,gravel,4.5,4.5,2,2,Fonterra Darfield,-43.6214,171.4918
+Eastern Road,,Duntroon,8,Canterbury,back road,gravel,4.5,4.5,2,2,Oceania Dairy Glenavy,-44.8304,170.5826
+Mcleays Road,,Glenavy,7,Canterbury,back road,gravel,4.4,4.4,2,2,Oceania Dairy Glenavy,-44.8527,171.1272
+Tawai Ikawai Road,,Glenavy,9,Canterbury,back road,gravel,4.3,4.3,2,2,Oceania Dairy Glenavy,-44.892,170.9869
+Claremont Road,,Timaru,4,Canterbury,back road,sealed,4.2,0,2,2,Fonterra Clandeboye,-44.3877,171.1953
+Wolffs Road,,Oxford,11,Canterbury,back road,gravel,4.2,4.1,2,2,Fonterra Darfield,-43.3805,172.2616
+Grange Road,,Burnham,2,Canterbury,back road,sealed,4.1,0,2,2,Westland Rolleston,-43.604,172.3065
+Morris Road,,Glenavy,9,Canterbury,back road,gravel,4,4,2,2,Oceania Dairy Glenavy,-44.8416,171.1515
+Barford Road,,Hinds,14,Canterbury,back road,part gravel,3.9,1.7,2,2,Fonterra Clandeboye,-43.8835,171.5156
+Cowans Road,,Southbridge,2,Canterbury,back road,sealed,3.8,0,2,2,Synlait Dunsandel,-43.8043,172.2716
+Greenhills Road,,Waimate,8,Canterbury,back road,gravel,3.8,3.7,2,2,Fonterra Studholme,-44.8033,171.0603
+Leaches Road,,Hororata,4,Canterbury,local main road,sealed,3.7,0,2,2,Fonterra Darfield,-43.5561,171.9198
+Ashburton River Road,,Methven,10,Canterbury,back road,gravel,3.7,3.7,2,2,Synlait Dunsandel,-43.7127,171.5969
+Max Smith Drive,,Twizel,3,Canterbury,back road,sealed,3.7,0,2,2,Oceania Dairy Glenavy,-44.2778,170.0847
+Goodwin Road,,Winchester,4,Canterbury,back road,part gravel,3.6,1.6,2,2,Fonterra Clandeboye,-44.1713,171.2344
+Number 10 Road,,Fernside,5,Canterbury,back road,sealed,3.6,0,2,2,Westland Rolleston,-43.3517,172.5064
+Plantation Road,,Fairlie,19,Canterbury,back road,gravel,3.5,3.5,2,2,Fonterra Clandeboye,-43.9316,170.8598
+Ridgens Road,,Kirwee,7,Canterbury,back road,sealed,3.4,0,2,2,Fonterra Darfield,-43.5441,172.1555
+Dixon Road,,Oxford,9,Canterbury,back road,gravel,3.4,3.4,2,2,Fonterra Darfield,-43.3758,172.2112
+Steffens Road,,Oxford,7,Canterbury,back road,gravel,3.4,3.4,2,2,Fonterra Darfield,-43.3045,172.2811
+Maori Road,,Waimate,11,Canterbury,back road,sealed,3.4,0,2,2,Fonterra Studholme,-44.8068,171.1372
+Gates Road,,Mount Somers,5,Canterbury,back road,gravel,3.4,3.4,2,2,Synlait Dunsandel,-43.7182,171.4574
+Knyvetts Road,,Rakaia,9,Canterbury,back road,gravel,3.4,3.4,2,2,Synlait Dunsandel,-43.7465,172.1369
+Main North Road,SH 79;72,Geraldine,2,Canterbury,state highway,sealed,3.3,0,2,2,Fonterra Clandeboye,-44.072,171.2479
+Springbank Road,,Cust,5,Canterbury,back road,gravel,3.3,3.3,2,2,Fonterra Darfield,-43.3281,172.4312
+Horseshoe Bend Road,,Makikihi,4,Canterbury,back road,sealed,3.3,0,2,2,Fonterra Studholme,-44.5961,171.147
+Winslow Westerfield Road,,Ashburton,12,Canterbury,back road,sealed,3.2,0,2,2,Synlait Dunsandel,-43.8483,171.6257
+Winchmore School Road,,Ashburton,13,Canterbury,back road,sealed,3.2,0,2,2,Synlait Dunsandel,-43.787,171.7672
+Shortcut Road,,Culverden,13,Canterbury,back road,sealed,3.2,0,2,2,Westland Rolleston,-42.7988,172.6956
+Aitkens Road,,Glentunnel,3,Canterbury,back road,gravel,3,3,2,2,Fonterra Darfield,-43.5052,171.9367
+Four Peaks Road,,Woodbury,6,Canterbury,back road,gravel,3,3,2,2,Fonterra Clandeboye,-44.0619,171.1536
+Ruddenklau Road,,Orari,11,Canterbury,back road,gravel,3,3,2,2,Fonterra Clandeboye,-44.1315,171.437
+Illingworth Road,,Hororata,9,Canterbury,back road,gravel,2.9,2.9,2,2,Synlait Dunsandel,-43.6038,172.0282
+Mount Hutt Station Road,,Methven,11,Canterbury,main road,sealed,2.9,0,2,2,Fonterra Darfield,-43.5364,171.6203
+Middle Road,,Fairlie,15,Canterbury,back road,gravel,2.8,2.7,2,2,Fonterra Clandeboye,-43.9626,170.8385
+Dixons Road,,Ashley,4,Canterbury,local main road,sealed,2.7,0,2,2,Westland Rolleston,-43.2691,172.5539
+Aylesbury Road,,Burnham,5,Canterbury,local main road,sealed,2.7,0,2,2,Westland Rolleston,-43.5711,172.2861
+Pinegrove Road,,Waddington,3,Canterbury,back road,gravel,2.7,2.7,2,2,Fonterra Darfield,-43.4238,172.0526
+Pannetts Road,,Rakaia,14,Canterbury,back road,sealed,2.7,0,2,2,Synlait Dunsandel,-43.7456,171.8505
+Dobsons Road,,Hinds,11,Canterbury,back road,sealed,2.7,0,2,2,Fonterra Clandeboye,-44.0988,171.6077
+Watts Road,,Mount Somers,14,Canterbury,back road,gravel,2.7,2.7,2,2,Fonterra Clandeboye,-43.831,171.3946
+Horsnells Road,,Waimate,10,Canterbury,back road,sealed,2.7,0,2,2,Fonterra Studholme,-44.8037,171.1149
+Dolans Road,,Southbridge,14,Canterbury,back road,gravel,2.7,2.7,2,2,Synlait Dunsandel,-43.8962,172.1327
+Mitchells Road,,Hororata,9,Canterbury,back road,gravel,2.6,2.6,2,2,Synlait Dunsandel,-43.6038,172.0282
+Corbetts Road North,,Southbridge,12,Canterbury,back road,gravel,2.6,2.6,2,2,Synlait Dunsandel,-43.9001,172.175
+Upper Hook Road,,Waimate,7,Canterbury,back road,sealed,2.6,0,2,2,Fonterra Studholme,-44.6725,171.0186
+Bealey Road,,Kirwee,7,Canterbury,main road,sealed,2.5,0,2,2,Fonterra Darfield,-43.5437,172.1557
+Clintons Road,,Darfield,9,Canterbury,back road,sealed,2.5,0,2,2,Fonterra Darfield,-43.5689,172.131
+Washdyke Flat Road,,Timaru,5,Canterbury,local main road,sealed,2.5,0,2,2,Fonterra Clandeboye,-44.3556,171.2195
+Harrisons Road,,Southbridge,11,Canterbury,back road,gravel,2.5,2.5,2,2,Synlait Dunsandel,-43.8464,172.1248
+New Park Road,,Hinds,8,Canterbury,back road,gravel,2.5,2.5,2,2,Fonterra Clandeboye,-44.0482,171.637
+Broad Road,,Waikuku Beach,3,Canterbury,back road,sealed,2.4,0,2,2,Westland Rolleston,-43.2582,172.7095
+Banks Road,,Rotherham,3,Canterbury,back road,gravel,2.4,2.4,2,2,Westland Rolleston,-42.708,172.9733
+Brookside Road,,Burnham,4,Canterbury,back road,gravel,2.4,2.4,2,2,Westland Rolleston,-43.6393,172.3305
+Haymans Road,,Waimate,10,Canterbury,back road,gravel,2.4,2.4,2,2,Fonterra Studholme,-44.7492,171.161
+Rushford Road,,Ashburton,12,Canterbury,back road,gravel,2.4,2.4,2,2,Synlait Dunsandel,-43.8483,171.6257
+Mayfield Klondyke Road,,Mount Somers,14,Canterbury,back road,gravel,2.4,2.4,2,2,Fonterra Clandeboye,-43.8056,171.2997
+Hedley Road,,Duntroon,5,Canterbury,back road,gravel,2.3,2.3,2,2,Oceania Dairy Glenavy,-44.8888,170.7164
+Seaward Road,,Orari,9,Canterbury,back road,gravel,2.3,2.3,2,2,Fonterra Clandeboye,-44.0663,171.3671
+Smarts Road,,Rangiora,2,Canterbury,back road,sealed,2.2,0,2,2,Westland Rolleston,-43.3042,172.626
+Boiling Down Road,,Waipopo,3,Canterbury,back road,sealed,2.1,0,2,2,Fonterra Clandeboye,-44.2467,171.334
+Cones Road,72,Ashley,1,Canterbury,main road,sealed,2,0,2,2,Westland Rolleston,-43.2774,172.5832
+Cascade Road,,Culverden,12,Canterbury,back road,gravel,2,2,2,2,Westland Rolleston,-42.7764,172.7074
+Old Main South Road,,Hinds,11,Canterbury,back road,sealed,2,0,2,2,Fonterra Clandeboye,-44.0549,171.4525
+Beach Road,,Waipopo,4,Canterbury,back road,sealed,2,0,2,2,Fonterra Clandeboye,-44.3032,171.2978
+Arowhenua Station Road,,Temuka,4,Canterbury,back road,sealed,2,0,2,2,Fonterra Clandeboye,-44.276,171.2712
+Cochranes Road,,Ashburton,5,Canterbury,back road,sealed,2,0,2,2,Synlait Dunsandel,-43.9106,171.8171
+Mill Road,,Waimate,2,Canterbury,back road,sealed,1.9,0,2,2,Fonterra Studholme,-44.7276,171.0219
+Grahams Road,,Doyleston,4,Canterbury,back road,gravel,1.9,1.9,2,2,Synlait Dunsandel,-43.72,172.2868
+Flintoft Mouse Point Road,,Culverden,6,Canterbury,local main road,sealed,1.9,0,2,2,Westland Rolleston,-42.7174,172.8706
+Greenpark Road,,Selwyn Huts,4,Canterbury,back road,sealed,1.9,0,2,2,Westland Rolleston,-43.6947,172.4879
+Kellands Hill Road,,Timaru,4,Canterbury,local main road,sealed,1.9,0,2,2,Fonterra Clandeboye,-44.3674,171.2077
+Hendersons Road,,Rotherham,2,Canterbury,back road,gravel,1.9,1.9,2,2,Westland Rolleston,-42.6974,172.9258
+Mackle Road,,Milford Huts,9,Canterbury,street,gravel,1.9,1.9,2,2,Fonterra Clandeboye,-44.1999,171.396
+Isleworth Settlement Road,,Hinds,6,Canterbury,back road,gravel,1.9,1.9,2,2,Fonterra Clandeboye,-44.0455,171.6198
+Ohapi Settlement Road,,Orari,4,Canterbury,back road,part gravel,1.8,0.4,2,2,Fonterra Clandeboye,-44.1669,171.3171
+Harrs Road,,Kainga,10,Canterbury,back road,gravel,1.7,1.7,2,2,Westland Rolleston,-43.4284,172.5368
+Ashley Street,72,Rangiora,1,Canterbury,main road,sealed,1.7,0,2,2,Westland Rolleston,-43.292,172.5934
+Constitution Road,,Rotherham,5,Canterbury,back road,gravel,1.7,1.7,2,2,Westland Rolleston,-42.7402,172.9695
+Brookside Irwell Road,,Doyleston,5,Canterbury,back road,sealed,1.6,0,2,2,Synlait Dunsandel,-43.7039,172.3039
+Dunbars Road,,Waimate,6,Canterbury,back road,gravel,1.6,1.6,2,2,Fonterra Studholme,-44.7136,171.1099
+Top Pahau Ford Road,,Culverden,5,Canterbury,local main road,sealed,1.5,0,2,2,Westland Rolleston,-42.7634,172.7871
+Mountain View Road,,Timaru,4,Canterbury,local main road,sealed,1.5,0,2,2,Fonterra Clandeboye,-44.3802,171.2057
+Akatere Road,,Waimate,7,Canterbury,back road,gravel,1.5,1.5,2,2,Fonterra Studholme,-44.6799,171.0019
+Pudding Hill Road,,Methven,9,Canterbury,back road,sealed,1.4,0,2,2,Fonterra Darfield,-43.5994,171.55
+Strathallan Road,,Fairlie,8,Canterbury,back road,gravel,1.4,1.4,2,2,Fonterra Clandeboye,-44.0342,170.7942
+McKenzie Street,SH 79;72,Geraldine,1,Canterbury,state highway,sealed,1.4,0,2,2,Fonterra Clandeboye,-44.0876,171.2451
+Jaines Road,,Woodbury,19,Canterbury,back road,gravel,1.4,1.4,2,2,Fonterra Clandeboye,-43.9009,171.3659
+Hides Road,,Waipopo,4,Canterbury,street,gravel,1.3,1.3,2,2,Fonterra Clandeboye,-44.3004,171.3009
+Pawsons Valley Road,,Duvauchelle,1,Canterbury,street,sealed,1.3,0,2,2,Westland Rolleston,-43.7458,172.9321
+Ohau Canal Road,,Twizel,4,Canterbury,back road,sealed,1.2,0,2,2,Oceania Dairy Glenavy,-44.272,170.0484
+Griggs Road,,Rakaia,12,Canterbury,back road,gravel,1.2,1.2,2,2,Synlait Dunsandel,-43.8458,172.1043
+Pithie Road,,Woodbury,8,Canterbury,back road,gravel,1.2,1.2,2,2,Fonterra Clandeboye,-43.9627,171.2472
+Painstown Road,,Waimate,1,Canterbury,local main road,sealed,1.1,0,2,2,Fonterra Studholme,-44.7229,171.0453
+Emersons Road,,Hinds,12,Canterbury,back road,sealed,1.1,0,2,2,Fonterra Clandeboye,-44.1067,171.5782
+Gunns Road,,Waimate,7,Canterbury,back road,gravel,1.1,1.1,2,2,Fonterra Studholme,-44.6799,171.0088
+Burnham School Road,,Burnham,2,Canterbury,back road,gravel,1,1,2,2,Westland Rolleston,-43.6349,172.285
+Tanseys Road,,Lake Hood,13,Canterbury,back road,gravel,1,1,2,2,Fonterra Clandeboye,-44.0757,171.7193
+Lowes Road,,Ashburton,11,Canterbury,back road,gravel,1,1,2,2,Synlait Dunsandel,-43.8806,171.6197
+Bluecliffs Road,,Saint Andrews,1,Canterbury,local main road,sealed,0.9,0,2,2,Fonterra Studholme,-44.5282,171.18
+Mitcham Road,,Ashburton,7,Canterbury,back road,sealed,0.9,0,2,2,Synlait Dunsandel,-43.8406,171.7623
+Ivory Street,,Rangiora,1,Canterbury,main road,sealed,0.8,0,2,2,Westland Rolleston,-43.308,172.5979
+Thomsons Road,,Burnham,2,Canterbury,back road,sealed,0.8,0,2,2,Westland Rolleston,-43.6349,172.285
+Hinds - Arundel Road,,Woodbury,11,Canterbury,local main road,sealed,0.8,0,2,2,Fonterra Clandeboye,-43.9713,171.3133
+Hunts Road,,Waimate,2,Canterbury,street,sealed,0.8,0,2,2,Fonterra Studholme,-44.7266,171.023
+Buchans Road,,Ashburton,6,Canterbury,back road,gravel,0.8,0.8,2,2,Synlait Dunsandel,-43.8526,171.718
+Milton Avenue,72,Ashley,1,Canterbury,main road,sealed,0.7,0,2,2,Westland Rolleston,-43.2878,172.5919
+Browns Road,,Waimate,2,Canterbury,back road,sealed,0.7,0,2,2,Fonterra Studholme,-44.7176,171.0374
+Rakaia Selwyn Road,,Dunsandel,4,Canterbury,back road,sealed,0.7,0,2,2,Synlait Dunsandel,-43.679,172.2338
+Market Street,,Leeston,1,Canterbury,local main road,sealed,0.7,0,2,2,Synlait Dunsandel,-43.7638,172.2953
+Cemetery Road,,Culverden,1,Canterbury,back road,sealed,0.7,0,2,2,Westland Rolleston,-42.769,172.8379
+Percival Street,,Rangiora,1,Canterbury,main road,sealed,0.7,0,2,2,Westland Rolleston,-43.3122,172.5961
+Storriers Road,,Hinds,11,Canterbury,back road,gravel,0.7,0.7,2,2,Fonterra Clandeboye,-44.0958,171.536
+Milnes Road,,Hororata,4,Canterbury,local main road,sealed,0.6,0,2,2,Fonterra Darfield,-43.5557,171.9205
+Lochheads Road,,Mount Somers,5,Canterbury,back road,gravel,0.5,0.5,2,2,Synlait Dunsandel,-43.6945,171.4569
+Wards Road,,Fernside,5,Canterbury,back road,sealed,0.5,0,2,2,Westland Rolleston,-43.3498,172.5076
+Allandale Road,SH 79,Fairlie,0,Canterbury,state highway,sealed,0.5,0,2,2,Fonterra Clandeboye,-44.0967,170.8334
+Pineview Road,,Hinds,16,Canterbury,back road,gravel,0.5,0.5,2,2,Fonterra Clandeboye,-43.898,171.4216
+Wai-Iti Road,,Timaru,4,Canterbury,local main road,sealed,0.5,0,2,2,Fonterra Clandeboye,-44.3875,171.2013
+Delamaine Street,,Hinds,0,Canterbury,local main road,sealed,0.4,0,2,2,Fonterra Clandeboye,-43.9989,171.5675
+Lloyd Road,,Woodbury,9,Canterbury,back road,gravel,0.3,0.3,2,2,Fonterra Clandeboye,-43.9593,171.2614
+Tekapo-Twizel Road,SH 8,Twizel,3,Canterbury,state highway,sealed,0.2,0,2,2,Oceania Dairy Glenavy,-44.2828,170.0896
+Seafield Road,,Ashburton,5,Canterbury,local main road,sealed,0.2,0,2,2,Synlait Dunsandel,-43.91,171.8179
+Fitzmaurice Road,,Waimate,2,Canterbury,local main road,sealed,0.2,0,2,2,Fonterra Studholme,-44.7217,171.029
+Pages Road,,Timaru,4,Canterbury,local main road,sealed,0.2,0,2,2,Fonterra Clandeboye,-44.3747,171.2082
+Bentley Street,,Prebbleton,7,Canterbury,state highway,sealed,0.1,0,2,2,Westland Rolleston,-43.5173,172.536
+Northbrook Road,,Rangiora,1,Canterbury,main road,sealed,0.1,0,2,2,Westland Rolleston,-43.3106,172.5982
+Victoria Street,,Rangiora,1,Canterbury,main road,sealed,0.1,0,2,2,Westland Rolleston,-43.3107,172.597
+Route 72,72,Rangiora,0,Canterbury,main road,sealed,0,0,2,2,Westland Rolleston,-43.3014,172.5956
+Gleniti Road,,Timaru,4,Canterbury,local main road,sealed,0,0,2,2,Fonterra Clandeboye,-44.3875,171.1966
+Fairlie Tekapo Road,SH 8,Lake Tekapo,7,Canterbury,state highway,sealed,41.6,0,1,1,Fonterra Clandeboye,-44.0658,170.5059
+Tekapo-Twizel Road,SH 8,Twizel,14,Canterbury,state highway,sealed,34.5,0,1,1,Fonterra Clandeboye,-44.2017,170.2531
+Omarama Lindis Pass Road,SH 8,Omarama,1,Canterbury,state highway,sealed,31.8,0,1,1,Oceania Dairy Glenavy,-44.4895,169.9582
+Inland Kaikōura Road,70,Kaikōura,22,Canterbury,main road,sealed,19.9,0,1,1,Westland Rolleston,-42.3902,173.4195
+Ashley Gorge Road,,Oxford,8,Canterbury,back road,sealed,9.8,0,1,1,Fonterra Darfield,-43.2281,172.2417
+Poyntzs Road,,Cust,7,Canterbury,back road,part gravel,8.9,7.3,1,1,Fonterra Darfield,-43.3577,172.3123
+Gebbies Pass Road,,Tai Tapu,7,Canterbury,main road,sealed,8.8,0,1,1,Westland Rolleston,-43.7151,172.602
+Hook School Road,,Waimate,9,Canterbury,back road,sealed,8.7,0,1,1,Fonterra Studholme,-44.656,171.0307
+Back Track,,Methven,9,Canterbury,back road,sealed,8.2,0,1,1,Synlait Dunsandel,-43.6518,171.756
+Coskeries Road,,Mount Somers,14,Canterbury,back road,gravel,7.7,7.7,1,1,Fonterra Clandeboye,-43.8281,171.3593
+Okains Bay Road,,Duvauchelle,6,Canterbury,back road,sealed,7.6,0,1,1,Westland Rolleston,-43.7267,173.0069
+The Lake Road,,Selwyn Huts,3,Canterbury,back road,sealed,7.3,0,1,1,Westland Rolleston,-43.6969,172.4128
+Hurunui Mouth Road,,Gore Bay,5,Canterbury,local main road,sealed,7.2,0,1,1,Westland Rolleston,-42.882,173.2603
+Woodstock Road,,Springfield,7,Canterbury,local main road,part gravel,6.6,1.4,1,1,Fonterra Darfield,-43.2929,171.9981
+Tekoa Road,,Culverden,13,Canterbury,back road,sealed,6.5,0,1,1,Westland Rolleston,-42.8105,172.6984
+Tancreds Road,,Lincoln,2,Canterbury,back road,sealed,6.4,0,1,1,Westland Rolleston,-43.626,172.4968
+Station Road,,Pleasant Point,4,Canterbury,back road,part gravel,6.4,2.9,1,1,Fonterra Clandeboye,-44.2544,171.1834
+Sherwood Road,,Makikihi,7,Canterbury,back road,part gravel,6.2,2.2,1,1,Fonterra Studholme,-44.6295,171.0497
+Pahau Downs Road,,Culverden,9,Canterbury,back road,gravel,6.2,6.2,1,1,Westland Rolleston,-42.744,172.7429
+Timaru Pareora Highway,SH 1,Pareora,4,Canterbury,state highway,sealed,5.8,0,1,1,Fonterra Studholme,-44.4525,171.2326
+Earl Road,,Winchester,4,Canterbury,local main road,sealed,5.8,0,1,1,Fonterra Clandeboye,-44.2115,171.2426
+Selwyn Lake Road,,Dunsandel,5,Canterbury,back road,sealed,5.7,0,1,1,Synlait Dunsandel,-43.6593,172.2614
+Morris Road,,Fairlie,14,Canterbury,back road,gravel,5.5,5.5,1,1,Fonterra Clandeboye,-43.9714,170.7816
+Arundel Rangitata Road,,Geraldine,10,Canterbury,back road,gravel,5.4,5.3,1,1,Fonterra Clandeboye,-44.0438,171.3525
+Ōhau Canal Road,,Twizel,5,Canterbury,back road,sealed,5.3,0,1,1,Oceania Dairy Glenavy,-44.2659,170.0392
+Clarkesfield Road,,Duntroon,11,Canterbury,back road,gravel,5.1,5.1,1,1,Fonterra Studholme,-44.8209,170.8192
+Morgans Road,,Hororata,2,Canterbury,back road,gravel,4.9,4.9,1,1,Fonterra Darfield,-43.556,171.9478
+Tripp Settlement Road,,Geraldine,4,Canterbury,local main road,sealed,4.9,0,1,1,Fonterra Clandeboye,-44.0528,171.256
+Hamptons Road,,Prebbleton,2,Canterbury,local main road,sealed,4.8,0,1,1,Westland Rolleston,-43.5918,172.502
+Mitcham Road,,Rakaia,14,Canterbury,back road,sealed,4.8,0,1,1,Synlait Dunsandel,-43.7655,171.846
+Reynolds Road,,Methven,5,Canterbury,back road,part gravel,4.6,3,1,1,Synlait Dunsandel,-43.6682,171.6066
+Charteris Bay Road,,Governors Bay,5,Canterbury,local main road,sealed,4.5,0,1,1,Westland Rolleston,-43.6694,172.6656
+Timaru Track Road,,Ashburton,7,Canterbury,back road,gravel,4.5,4.5,1,1,Synlait Dunsandel,-43.8733,171.6733
+Looker Road,,Orari,9,Canterbury,back road,gravel,4.3,4.3,1,1,Fonterra Clandeboye,-44.163,171.4068
+Cracroft - Maronan Road,,Woodbury,16,Canterbury,back road,part gravel,4.3,1.5,1,1,Fonterra Clandeboye,-43.9305,171.3442
+Beach Road East,,Lake Hood,6,Canterbury,back road,sealed,4.3,0,1,1,Synlait Dunsandel,-43.986,171.841
+Mairos Road,,Glenavy,3,Canterbury,back road,gravel,4.3,4.3,1,1,Oceania Dairy Glenavy,-44.8847,171.104
+Woodbury Road,,Geraldine,3,Canterbury,local main road,sealed,4.2,0,1,1,Fonterra Clandeboye,-44.0662,171.2428
+Muirheads Road,,Mount Somers,9,Canterbury,back road,gravel,4.2,4.2,1,1,Synlait Dunsandel,-43.6775,171.5008
+Riverview Road,,Gore Bay,8,Canterbury,back road,gravel,4.2,4.2,1,1,Westland Rolleston,-42.899,173.2271
+Boundary Road,,Cust,6,Canterbury,back road,sealed,4.1,0,1,1,Fonterra Darfield,-43.312,172.4546
+Waitohi Pleasant Point Road,,Pleasant Point,3,Canterbury,back road,sealed,4.1,0,1,1,Fonterra Clandeboye,-44.2418,171.1584
+John Talbot Road,,Temuka,4,Canterbury,back road,sealed,4.1,0,1,1,Fonterra Clandeboye,-44.2278,171.2364
+Blacks Road,,Culverden,6,Canterbury,back road,part gravel,4,2.8,1,1,Westland Rolleston,-42.8281,172.846
+Inwoods Road,,Southbridge,4,Canterbury,back road,sealed,4,0,1,1,Synlait Dunsandel,-43.835,172.2856
+Sodwall Road,,Makikihi,12,Canterbury,back road,gravel,4,4,1,1,Fonterra Studholme,-44.5599,171.0297
+Blackford Road,,Methven,15,Canterbury,local main road,sealed,3.9,0,1,1,Fonterra Darfield,-43.4997,171.6099
+Grassy Hills Road,,Duntroon,8,Canterbury,back road,gravel,3.9,3.9,1,1,Fonterra Studholme,-44.84,170.7807
+Waipuna Road,,Hinds,15,Canterbury,back road,gravel,3.8,3.8,1,1,Fonterra Clandeboye,-44.1272,171.6168
+Brogdens Road,,Hinds,15,Canterbury,back road,part gravel,3.8,1,1,1,Fonterra Clandeboye,-44.13,171.5881
+Highfield Road,,Burnham,8,Canterbury,back road,sealed,3.7,0,1,1,Westland Rolleston,-43.5702,172.228
+Stranges Road,,Lake Hood,2,Canterbury,back road,sealed,3.7,0,1,1,Synlait Dunsandel,-43.9749,171.7537
+Pole Road,,Ashburton,13,Canterbury,back road,gravel,3.6,3.6,1,1,Synlait Dunsandel,-43.7928,171.7117
+Waimarama Road,SH 77,Methven,7,Canterbury,state highway,sealed,3.6,0,1,1,Fonterra Darfield,-43.5788,171.5939
+Harewood Road,,Oxford,1,Canterbury,back road,sealed,3.5,0,1,1,Fonterra Darfield,-43.2992,172.1848
+Powells Road,,Selwyn Huts,4,Canterbury,back road,sealed,3.5,0,1,1,Westland Rolleston,-43.6819,172.4318
+Hepburns Road,,Ashburton,9,Canterbury,back road,gravel,3.4,3.4,1,1,Synlait Dunsandel,-43.8435,171.8345
+Tramway Reserve Road,,Doyleston,3,Canterbury,back road,gravel,3.4,3.4,1,1,Synlait Dunsandel,-43.7677,172.3347
+Lake Road South,,Doyleston,4,Canterbury,back road,sealed,3.3,0,1,1,Westland Rolleston,-43.7417,172.3777
+Swamp Road,,Springston,5,Canterbury,back road,sealed,3.3,0,1,1,Westland Rolleston,-43.6443,172.3615
+Ashwick Flat Road,,Fairlie,12,Canterbury,back road,gravel,3.3,3.3,1,1,Fonterra Clandeboye,-43.9918,170.799
+Rockwood Road,,Hororata,3,Canterbury,back road,part gravel,3.2,0.8,1,1,Fonterra Darfield,-43.5622,171.9728
+Minchins Road,,Waddington,2,Canterbury,back road,sealed,3.2,0,1,1,Fonterra Darfield,-43.3893,172.0572
+Creyke Road,,Kirwee,4,Canterbury,local main road,sealed,3.2,0,1,1,Fonterra Darfield,-43.4761,172.1731
+Keens Road,,Springfield,4,Canterbury,back road,gravel,3.1,3.1,1,1,Fonterra Darfield,-43.3288,171.9727
+Essendon Road,,Darfield,4,Canterbury,back road,gravel,3.1,3.1,1,1,Fonterra Darfield,-43.5197,172.1342
+Chertsey - Kyle Road,,Rakaia,10,Canterbury,back road,sealed,3.1,0,1,1,Synlait Dunsandel,-43.8293,171.9472
+Hinds River Road,,Hinds,5,Canterbury,back road,gravel,3.1,3.1,1,1,Fonterra Clandeboye,-44.0329,171.6175
+Crombie Road,,Pleasant Point,5,Canterbury,back road,gravel,3.1,3.1,1,1,Fonterra Clandeboye,-44.2201,171.1624
+Engelbrechts Road,,Waimate,10,Canterbury,back road,gravel,3.1,3.1,1,1,Fonterra Studholme,-44.6474,170.9915
+Fleming Road,,Glenavy,7,Canterbury,back road,gravel,3.1,3.1,1,1,Oceania Dairy Glenavy,-44.88,171.0209
+Grants Road,,Kurow,9,Canterbury,back road,sealed,3.1,0,1,1,Oceania Dairy Glenavy,-44.8029,170.5217
+Boundary Road,,Lake Hood,5,Canterbury,back road,sealed,3,0,1,1,Synlait Dunsandel,-43.9695,171.7055
+Burdons Road,,Burnham,2,Canterbury,back road,sealed,3,0,1,1,Westland Rolleston,-43.6207,172.2763
+Ashburton River Road,,Methven,9,Canterbury,back road,gravel,3,3,1,1,Fonterra Darfield,-43.601,171.5496
+Bussells Road,,Makikihi,7,Canterbury,back road,gravel,3,3,1,1,Fonterra Studholme,-44.6123,171.0608
+Wabys Road,,Southbridge,4,Canterbury,back road,gravel,2.9,2.9,1,1,Synlait Dunsandel,-43.791,172.2154
+Barford Road,,Mount Somers,11,Canterbury,back road,sealed,2.9,0,1,1,Fonterra Clandeboye,-43.8054,171.4387
+McKenzie Road,,Geraldine,4,Canterbury,back road,gravel,2.9,2.9,1,1,Fonterra Clandeboye,-44.1261,171.25
+Waihaorunga Road,,Waimate,11,Canterbury,back road,part gravel,2.9,1.4,1,1,Fonterra Studholme,-44.7679,170.9182
+Allanholme Road,,Waimate,14,Canterbury,back road,gravel,2.9,2.9,1,1,Fonterra Studholme,-44.74,170.8668
+Homebush Road,,Darfield,3,Canterbury,back road,gravel,2.8,2.7,1,1,Fonterra Darfield,-43.4654,172.0858
+Bay Paddock Road,,Kaikōura,7,Canterbury,back road,sealed,2.8,0,1,1,Westland Rolleston,-42.3415,173.6882
+Talbot Road,,Fairlie,2,Canterbury,back road,part gravel,2.8,1.8,1,1,Fonterra Clandeboye,-44.1078,170.8544
+Clandeboye Settlement Road,,Milford Huts,6,Canterbury,back road,sealed,2.8,0,1,1,Fonterra Clandeboye,-44.2322,171.3996
+Iverachs Road,,Waiau,5,Canterbury,back road,gravel,2.8,2.8,1,1,Westland Rolleston,-42.6972,173.0326
+Skewbridge Road,,Kaiapoi,4,Canterbury,main road,sealed,2.7,0,1,1,Westland Rolleston,-43.3601,172.6092
+Waikimihia Road,,Dunsandel,5,Canterbury,back road,gravel,2.7,2.7,1,1,Synlait Dunsandel,-43.7018,172.1733
+Auchenflower Road,,Darfield,5,Canterbury,back road,gravel,2.7,2.7,1,1,Fonterra Darfield,-43.4468,172.1222
+Dalethorpe Road,,Sheffield,3,Canterbury,local main road,sealed,2.7,0,1,1,Fonterra Darfield,-43.3726,171.9904
+Blythe Road,,Gore Bay,6,Canterbury,back road,part gravel,2.7,2.2,1,1,Westland Rolleston,-42.9066,173.275
+Island Road,,Oxford,7,Canterbury,back road,part gravel,2.7,0.4,1,1,Fonterra Darfield,-43.2956,172.1171
+Elgin Road,,Lake Hood,5,Canterbury,back road,sealed,2.7,0,1,1,Synlait Dunsandel,-43.9282,171.808
+Waterholes Road,,Springston,0,Canterbury,back road,sealed,2.7,0,1,1,Westland Rolleston,-43.6423,172.4235
+Toppings Road,,Waikuku,3,Canterbury,local main road,part gravel,2.6,1,1,1,Westland Rolleston,-43.2729,172.6692
+Bruces Road,,Sefton,4,Canterbury,back road,sealed,2.6,0,1,1,Westland Rolleston,-43.2101,172.6593
+River Road,,Pleasant Point,2,Canterbury,back road,gravel,2.6,2.6,1,1,Fonterra Clandeboye,-44.2378,171.1343
+McLachlans Road,,Rakaia,3,Canterbury,back road,gravel,2.6,2.6,1,1,Synlait Dunsandel,-43.7808,172.0379
+Buttericks Road,,Lake Hood,6,Canterbury,back road,sealed,2.6,0,1,1,Synlait Dunsandel,-43.9662,171.8465
+Stevens Road,,Hinds,17,Canterbury,back road,part gravel,2.6,1.8,1,1,Fonterra Clandeboye,-44.1516,171.5338
+Moorhouse Road,,Mount Somers,18,Canterbury,back road,sealed,2.6,0,1,1,Fonterra Clandeboye,-43.8467,171.2871
+Lysaght Road,,Woodbury,3,Canterbury,local main road,part gravel,2.6,1.3,1,1,Fonterra Clandeboye,-44.0102,171.2275
+Springbank Road,,Saint Andrews,5,Canterbury,back road,part gravel,2.5,1.5,1,1,Fonterra Studholme,-44.5706,171.1571
+Beattys Road,,Coalgate,3,Canterbury,back road,part gravel,2.5,0.9,1,1,Fonterra Darfield,-43.4871,172.0011
+North Rakaia Road,,Southbridge,7,Canterbury,back road,sealed,2.5,0,1,1,Synlait Dunsandel,-43.8711,172.2392
+Denshires Road North,,Rakaia,15,Canterbury,back road,gravel,2.5,2.5,1,1,Synlait Dunsandel,-43.8873,171.9808
+Rawles Crossing Road,,Ashburton,6,Canterbury,back road,gravel,2.5,2.5,1,1,Synlait Dunsandel,-43.8572,171.7145
+Dobson Drive,,Kainga,1,Canterbury,back road,gravel,2.4,2.4,1,1,Westland Rolleston,-43.4116,172.6503
+Connolly Road,,Waipopo,2,Canterbury,back road,sealed,2.4,0,1,1,Fonterra Clandeboye,-44.288,171.3288
+Selwyn Lake Road,,Doyleston,5,Canterbury,back road,sealed,2.4,0,1,1,Westland Rolleston,-43.7042,172.3614
+Lewis Road,,Woodbury,8,Canterbury,back road,gravel,2.4,2.4,1,1,Fonterra Clandeboye,-44.0332,171.313
+McLennans Bush Road,,Methven,8,Canterbury,back road,sealed,2.4,0,1,1,Fonterra Darfield,-43.5751,171.5799
+Kingsburys Road,,Makikihi,6,Canterbury,back road,gravel,2.4,2.4,1,1,Fonterra Studholme,-44.6844,171.1035
+Back Line Road,,Makikihi,10,Canterbury,back road,gravel,2.4,2.4,1,1,Fonterra Studholme,-44.5991,171.0229
+Kimberley Road,,Darfield,5,Canterbury,local main road,sealed,2.4,0,1,1,Fonterra Darfield,-43.4466,172.1212
+Miles Road,,Kirwee,3,Canterbury,back road,gravel,2.3,2.3,1,1,Fonterra Darfield,-43.5029,172.1821
+Robertsons Road,,Ashburton,15,Canterbury,back road,gravel,2.3,2.3,1,1,Synlait Dunsandel,-43.7681,171.7742
+Cricklewood Road,,Fairlie,8,Canterbury,back road,gravel,2.3,2.3,1,1,Fonterra Clandeboye,-44.1701,170.8344
+Hayes Road,,Kurow,5,Canterbury,back road,gravel,2.3,2.3,1,1,Oceania Dairy Glenavy,-44.6939,170.4912
+Siberia Road,,Hinds,10,Canterbury,back road,gravel,2.3,2.3,1,1,Fonterra Clandeboye,-43.9095,171.5441
+Taaffes Glen Road,,Cust,16,Canterbury,back road,gravel,2.3,2.3,1,1,Westland Rolleston,-43.17,172.4381
+Creans Road,,Hawarden,13,Canterbury,back road,gravel,2.3,2.3,1,1,Westland Rolleston,-42.8196,172.5741
+Holme Station Road,,Pareora,12,Canterbury,local main road,sealed,2.2,0,1,1,Fonterra Studholme,-44.4296,171.0912
+Daledew Road,,Makikihi,10,Canterbury,back road,gravel,2.2,2.2,1,1,Fonterra Studholme,-44.5836,171.0352
+North Eyre Road,,Cust,5,Canterbury,back road,gravel,2.1,2,1,1,Fonterra Darfield,-43.3351,172.323
+Tilsons Road,,Hinds,8,Canterbury,back road,sealed,2.1,0,1,1,Fonterra Clandeboye,-44.0433,171.4988
+Bleakhouse Road,,Waddington,5,Canterbury,back road,gravel,2.1,2.1,1,1,Fonterra Darfield,-43.4409,172.0665
+Daniels Road,,Pareora,4,Canterbury,back road,sealed,2.1,0,1,1,Fonterra Studholme,-44.448,171.2193
+Franks Road,,Methven,12,Canterbury,back road,gravel,2.1,2.1,1,1,Synlait Dunsandel,-43.7164,171.7341
+West Coast Road,SH 73,Kirwee,6,Canterbury,state highway,sealed,2,0,1,1,Westland Rolleston,-43.5295,172.2797
+Tallotts Road,,Cust,3,Canterbury,back road,gravel,2,2,1,1,Fonterra Darfield,-43.323,172.4072
+Silverton Road,,Woodbury,5,Canterbury,back road,gravel,2,2,1,1,Fonterra Clandeboye,-44.0075,171.2564
+Dawsons Road,,Lake Hood,9,Canterbury,back road,sealed,2,0,1,1,Fonterra Clandeboye,-44.0387,171.7205
+Lower Beach Road,,Lake Hood,13,Canterbury,back road,gravel,2,2,1,1,Fonterra Clandeboye,-44.078,171.7142
+Longs Road,,Rakaia,17,Canterbury,back road,gravel,2,2,1,1,Synlait Dunsandel,-43.9063,172.0158
+Corrigans Road,,Waimate,6,Canterbury,back road,gravel,2,2,1,1,Fonterra Studholme,-44.6978,171.1019
+Rodgers Road,,Makikihi,2,Canterbury,back road,gravel,2,2,1,1,Fonterra Studholme,-44.64,171.1235
+Veritys Road,,Cave,8,Canterbury,back road,gravel,2,2,1,1,Fonterra Studholme,-44.3815,170.9683
+Creasers Road,,Waimate,9,Canterbury,back road,gravel,2,2,1,1,Fonterra Studholme,-44.659,170.9992
+River Road,,Waikuku,3,Canterbury,back road,gravel,1.9,1.9,1,1,Westland Rolleston,-43.2733,172.6627
+McQueens Valley Road,,Tai Tapu,10,Canterbury,back road,sealed,1.9,0,1,1,Westland Rolleston,-43.7275,172.6241
+Thongcaster Road,,West Melton,10,Canterbury,back road,gravel,1.9,1.9,1,1,Fonterra Darfield,-43.4364,172.3608
+Lauriston Barrhill Road,,Methven,16,Canterbury,back road,sealed,1.9,0,1,1,Synlait Dunsandel,-43.6864,171.8351
+Prossers Road,,Leeston,3,Canterbury,back road,sealed,1.9,0,1,1,Synlait Dunsandel,-43.758,172.2587
+Mount Harris Road,,Glenavy,13,Canterbury,back road,gravel,1.9,1.9,1,1,Oceania Dairy Glenavy,-44.8517,170.9678
+Redcliff Back Road,,Duntroon,15,Canterbury,local main road,gravel,1.9,1.9,1,1,Oceania Dairy Glenavy,-44.853,170.8679
+Earthquake Road,,Duntroon,7,Canterbury,back road,gravel,1.9,1.9,1,1,Oceania Dairy Glenavy,-44.905,170.6312
+Westenras Road,,Dunsandel,8,Canterbury,back road,gravel,1.9,1.9,1,1,Synlait Dunsandel,-43.6162,172.1218
+Greens Road,,Lake Hood,4,Canterbury,back road,gravel,1.8,1.8,1,1,Synlait Dunsandel,-43.9804,171.7258
+Marshmans Road,,Sefton,6,Canterbury,back road,part gravel,1.8,0.9,1,1,Westland Rolleston,-43.1955,172.6628
+Pembertons Road,,Sefton,0,Canterbury,back road,sealed,1.8,0,1,1,Westland Rolleston,-43.2481,172.6685
+College Road,,Dunsandel,8,Canterbury,back road,gravel,1.8,1.8,1,1,Synlait Dunsandel,-43.6868,172.1009
+Powells Road,,Oxford,2,Canterbury,back road,sealed,1.8,0,1,1,Fonterra Darfield,-43.2749,172.2039
+Crossgates Road,,Southbridge,4,Canterbury,back road,sealed,1.8,0,1,1,Synlait Dunsandel,-43.807,172.211
+Phar Lap Road,,Waipopo,7,Canterbury,back road,sealed,1.8,0,1,1,Fonterra Clandeboye,-44.3181,171.2687
+Le Bretons Road,,Lake Hood,10,Canterbury,back road,gravel,1.8,1.8,1,1,Synlait Dunsandel,-43.9632,171.8922
+Uretane Road,,Waimate,4,Canterbury,back road,gravel,1.8,1.8,1,1,Fonterra Studholme,-44.7649,171.0535
+Moodies Road,,Mount Somers,4,Canterbury,back road,gravel,1.8,1.8,1,1,Synlait Dunsandel,-43.6966,171.4499
+Heywards Road,,Kainga,3,Canterbury,street,sealed,1.8,0,1,1,Westland Rolleston,-43.4066,172.6228
+Leadleys Road,,Prebbleton,3,Canterbury,local main road,sealed,1.7,0,1,1,Westland Rolleston,-43.604,172.5323
+Evans Street,SH 1,Timaru,2,Canterbury,state highway,sealed,1.7,0,1,1,Fonterra Clandeboye,-44.3725,171.2414
+Phoebe Road,,Cheviot,8,Canterbury,back road,gravel,1.7,1.7,1,1,Westland Rolleston,-42.745,173.256
+Clarks Road,,Tai Tapu,5,Canterbury,back road,part gravel,1.7,0.4,1,1,Westland Rolleston,-43.7004,172.5268
+Earlys Road,,Methven,10,Canterbury,back road,part gravel,1.7,1.2,1,1,Synlait Dunsandel,-43.6374,171.52
+Chapmans Boundary Road,,Cust,7,Canterbury,back road,gravel,1.7,1.7,1,1,Fonterra Darfield,-43.3681,172.4026
+Glasseys Road,,Dunsandel,9,Canterbury,back road,gravel,1.7,1.7,1,1,Synlait Dunsandel,-43.7417,172.1729
+Hackthorne Road,,Ashburton,17,Canterbury,back road,gravel,1.7,1.7,1,1,Synlait Dunsandel,-43.7954,171.601
+McGraths Road,,Oxford,7,Canterbury,back road,gravel,1.7,1.7,1,1,Fonterra Darfield,-43.3004,172.1117
+Cairnbrae Road,,Methven,5,Canterbury,back road,gravel,1.7,1.7,1,1,Synlait Dunsandel,-43.6549,171.6999
+Byrnes Road,,Waimate,12,Canterbury,back road,sealed,1.7,0,1,1,Fonterra Studholme,-44.7947,171.165
+Dickeys Road,,Kainga,4,Canterbury,back road,sealed,1.6,0,1,1,Westland Rolleston,-43.4365,172.6365
+Thomsons Road,,Makikihi,5,Canterbury,back road,gravel,1.6,1.6,1,1,Fonterra Studholme,-44.5973,171.1
+Darrochs Road,,Rakaia,8,Canterbury,back road,gravel,1.6,1.6,1,1,Synlait Dunsandel,-43.6883,171.9732
+Duncans Road,,Rakaia,1,Canterbury,back road,gravel,1.6,1.6,1,1,Synlait Dunsandel,-43.7644,172.0266
+Caldwells Road,,Doyleston,4,Canterbury,back road,part gravel,1.6,0.2,1,1,Synlait Dunsandel,-43.7069,172.3052
+Hoattens Road,,Ashburton,6,Canterbury,back road,gravel,1.6,1.6,1,1,Synlait Dunsandel,-43.9208,171.8177
+Factory Road,,Sefton,2,Canterbury,back road,sealed,1.6,0,1,1,Westland Rolleston,-43.2549,172.6887
+Carleton Road,,Kirwee,9,Canterbury,back road,gravel,1.6,1.6,1,1,Fonterra Darfield,-43.4194,172.2124
+Geraldine Flat Road,,Orari,5,Canterbury,back road,gravel,1.6,1.6,1,1,Fonterra Clandeboye,-44.1451,171.2363
+Blair Road,,Woodbury,9,Canterbury,back road,gravel,1.6,1.6,1,1,Fonterra Clandeboye,-43.9489,171.242
+Jamesons Road,,Rotherham,5,Canterbury,back road,gravel,1.6,1.6,1,1,Westland Rolleston,-42.7479,172.9512
+Dog Kennel Road,,Glenavy,8,Canterbury,back road,gravel,1.6,1.6,1,1,Oceania Dairy Glenavy,-44.856,171.0512
+Rockford Road,,Sheffield,8,Canterbury,back road,gravel,1.5,1.5,1,1,Fonterra Darfield,-43.3244,172.0735
+Woodfields Road,,Fernside,5,Canterbury,back road,sealed,1.5,0,1,1,Westland Rolleston,-43.3456,172.4868
+Middlemiss Road,,Woodbury,2,Canterbury,back road,gravel,1.5,1.5,1,1,Fonterra Clandeboye,-44.046,171.2198
+Yesbergs Road,,Waimate,4,Canterbury,back road,gravel,1.5,1.5,1,1,Fonterra Studholme,-44.7565,171.0881
+Serpentine Valley Road,,Waimate,12,Canterbury,local main road,sealed,1.5,0,1,1,Fonterra Studholme,-44.7881,170.9047
+Wains Crossing Road,,Waimate,6,Canterbury,back road,gravel,1.5,1.5,1,1,Fonterra Studholme,-44.7812,171.0641
+Hills Road,,Ashburton,6,Canterbury,back road,gravel,1.5,1.5,1,1,Synlait Dunsandel,-43.8613,171.7051
+Brothers Road,,Cave,2,Canterbury,back road,gravel,1.5,1.5,1,1,Fonterra Clandeboye,-44.298,170.9764
+George Road,,Orari,15,Canterbury,back road,gravel,1.5,1.5,1,1,Fonterra Clandeboye,-44.1712,171.4794
+Bradleys Road,,Fernside,6,Canterbury,local main road,sealed,1.4,0,1,1,Westland Rolleston,-43.3612,172.5696
+Railway Road,,Kirwee,6,Canterbury,back road,gravel,1.4,1.3,1,1,Westland Rolleston,-43.5307,172.2689
+Gardiners Road,,Rakaia,8,Canterbury,back road,sealed,1.4,0,1,1,Synlait Dunsandel,-43.824,172.0433
+Southbridge - Leeston Road,,Leeston,3,Canterbury,local main road,sealed,1.4,0,1,1,Synlait Dunsandel,-43.7789,172.2755
+Stranges Road,,Dunsandel,4,Canterbury,back road,gravel,1.4,1.4,1,1,Synlait Dunsandel,-43.6275,172.1774
+Parsons Road,,Kaikōura,8,Canterbury,back road,sealed,1.4,0,1,1,Westland Rolleston,-42.3276,173.7046
+Rooneys Road,,Ashburton,14,Canterbury,back road,gravel,1.4,1.4,1,1,Synlait Dunsandel,-43.7853,171.6885
+Ben Omar Road,,Omarama,3,Canterbury,back road,gravel,1.4,1.4,1,1,Oceania Dairy Glenavy,-44.4636,169.987
+Paeroa Gorge Road,,Cave,7,Canterbury,main road,sealed,1.4,0,1,1,Fonterra Studholme,-44.371,170.9769
+Eagle Hill Road,,Springfield,7,Canterbury,back road,gravel,1.4,1.4,1,1,Fonterra Darfield,-43.3018,171.9929
+Thorntons Road,,Glenavy,14,Canterbury,back road,gravel,1.4,1.4,1,1,Oceania Dairy Glenavy,-44.8687,170.9305
+Ashworths Road,,Fernside,5,Canterbury,local main road,part gravel,1.3,0.4,1,1,Westland Rolleston,-43.3543,172.5482
+Oxford Road,72,Fernside,0,Canterbury,main road,sealed,1.3,0,1,1,Westland Rolleston,-43.3111,172.5349
+Duck Pond Road,,Tai Tapu,8,Canterbury,back road,sealed,1.3,0,1,1,Westland Rolleston,-43.7254,172.5806
+Volckman Road,,Leeston,1,Canterbury,back road,sealed,1.3,0,1,1,Synlait Dunsandel,-43.7578,172.3084
+Jamiesons Road,,Rakaia,10,Canterbury,back road,gravel,1.3,1.3,1,1,Synlait Dunsandel,-43.8093,171.9161
+Springburn Bushside Road,,Mount Somers,8,Canterbury,back road,gravel,1.3,1.3,1,1,Synlait Dunsandel,-43.6586,171.4751
+Ocean View Road,,Hinds,15,Canterbury,back road,gravel,1.3,1.3,1,1,Fonterra Clandeboye,-44.1365,171.5988
+Teschemaker Bush Road,,Makikihi,13,Canterbury,back road,gravel,1.3,1.3,1,1,Fonterra Studholme,-44.5754,170.9909
+Sandersons Road,,Waiau,7,Canterbury,back road,gravel,1.3,1.3,1,1,Westland Rolleston,-42.7162,173.044
+Hoods Road,,Mount Somers,2,Canterbury,back road,sealed,1.3,0,1,1,Synlait Dunsandel,-43.6924,171.3961
+Chamberlains Road,,Springston,5,Canterbury,back road,gravel,1.3,1.3,1,1,Westland Rolleston,-43.6674,172.3783
+Tai Tapu Road,SH 75,Tai Tapu,2,Canterbury,state highway,sealed,1.3,0,1,1,Westland Rolleston,-43.6395,172.554
+Griffiths Road,,Lake Hood,5,Canterbury,back road,sealed,1.3,0,1,1,Synlait Dunsandel,-43.9952,171.7269
+Rules Road,,Rakaia,13,Canterbury,back road,sealed,1.2,0,1,1,Synlait Dunsandel,-43.8677,171.9668
+Coutts Island Road,,Kainga,4,Canterbury,back road,sealed,1.2,0,1,1,Westland Rolleston,-43.428,172.6207
+Corbetts Road,,Burnham,5,Canterbury,back road,gravel,1.2,1.2,1,1,Westland Rolleston,-43.664,172.3166
+Blackler Road,,Waipopo,3,Canterbury,back road,sealed,1.2,0,1,1,Fonterra Clandeboye,-44.2858,171.2942
+Barton Road,,Timaru,6,Canterbury,back road,sealed,1.2,0,1,1,Fonterra Clandeboye,-44.3962,171.1779
+Hawkins Road,,Hororata,0,Canterbury,back road,part gravel,1.2,0.5,1,1,Fonterra Darfield,-43.5361,171.9624
+Cullens Road,,Darfield,4,Canterbury,back road,part gravel,1.2,1,1,1,Fonterra Darfield,-43.4941,172.0575
+Mount Thomas Road,,Fernside,1,Canterbury,local main road,sealed,1.2,0,1,1,Westland Rolleston,-43.3169,172.5493
+Marsh Road,,Rangiora,2,Canterbury,back road,part gravel,1.2,1,1,1,Westland Rolleston,-43.3249,172.6049
+Lower Lake Road,,Leeston,6,Canterbury,back road,sealed,1.2,0,1,1,Synlait Dunsandel,-43.8007,172.3467
+Wightmans Road,,Methven,12,Canterbury,back road,gravel,1.2,1.2,1,1,Fonterra Darfield,-43.5208,171.6329
+Jennings Road,,Oxford,7,Canterbury,back road,gravel,1.2,1.2,1,1,Fonterra Darfield,-43.2608,172.2768
+Hackthorne Road,,Hinds,18,Canterbury,back road,gravel,1.2,1.2,1,1,Fonterra Clandeboye,-43.9101,171.3775
+Guild Road,,Temuka,4,Canterbury,back road,sealed,1.2,0,1,1,Fonterra Clandeboye,-44.2199,171.3197
+Dowdings Road,,Hinds,16,Canterbury,back road,gravel,1.2,1.2,1,1,Fonterra Clandeboye,-44.1452,171.5299
+Smillies Road,,Duntroon,6,Canterbury,back road,gravel,1.2,1.2,1,1,Oceania Dairy Glenavy,-44.9026,170.7029
+Ferrimans Road,,Ashburton,8,Canterbury,back road,gravel,1.2,1.2,1,1,Synlait Dunsandel,-43.9009,171.6455
+McCauley Road,,Milford Huts,4,Canterbury,back road,gravel,1.2,1.2,1,1,Fonterra Clandeboye,-44.2458,171.378
+Schoolhouse Road,,Kaikōura,4,Canterbury,back road,sealed,1.2,0,1,1,Westland Rolleston,-42.3685,173.6479
+Dromore Hatfield Road,,Rakaia,12,Canterbury,back road,gravel,1.2,1.2,1,1,Synlait Dunsandel,-43.8087,171.8931
+McFarlanes Road,,Methven,10,Canterbury,back road,gravel,1.2,1.2,1,1,Fonterra Darfield,-43.6086,171.5212
+Taylor Road,,Orari,6,Canterbury,back road,gravel,1.2,1.2,1,1,Fonterra Clandeboye,-44.0845,171.3277
+Davidsons Road,,Selwyn Huts,4,Canterbury,back road,sealed,1.1,0,1,1,Westland Rolleston,-43.6984,172.4851
+Collins Road,,Springston,2,Canterbury,back road,sealed,1.1,0,1,1,Westland Rolleston,-43.6635,172.4438
+Wilson Street,,Timaru,1,Canterbury,local main road,sealed,1.1,0,1,1,Fonterra Clandeboye,-44.3904,171.2373
+Beethams Road,,Leeston,3,Canterbury,back road,gravel,1.1,1,1,1,Synlait Dunsandel,-43.7798,172.2851
+North Town Belt,,Temuka,3,Canterbury,back road,sealed,1.1,0,1,1,Fonterra Clandeboye,-44.2448,171.3158
+White Road,,Milford Huts,3,Canterbury,back road,sealed,1.1,0,1,1,Fonterra Clandeboye,-44.25,171.3537
+Hendrys Road,,Saint Andrews,14,Canterbury,back road,gravel,1.1,1.1,1,1,Fonterra Studholme,-44.5048,171.0092
+Barker Road,,Winchester,2,Canterbury,back road,sealed,1.1,0,1,1,Fonterra Clandeboye,-44.1678,171.2988
+Ferry Road,,Glenavy,6,Canterbury,back road,gravel,1.1,1.1,1,1,Oceania Dairy Glenavy,-44.9072,171.0259
+Maindonalds Road,,Cust,6,Canterbury,back road,gravel,1.1,1,1,1,Fonterra Darfield,-43.3615,172.3526
+Gualter Road,,Geraldine,8,Canterbury,back road,gravel,1.1,1.1,1,1,Fonterra Clandeboye,-44.1424,171.1643
+Cliffords Road,,Mount Somers,15,Canterbury,back road,gravel,1.1,1.1,1,1,Fonterra Clandeboye,-43.8292,171.3124
+Fyvie Road,,Rakaia,9,Canterbury,street,gravel,1.1,1.1,1,1,Synlait Dunsandel,-43.6762,172.0595
+Tramway Road,,Kirwee,4,Canterbury,local main road,sealed,1,0,1,1,Fonterra Darfield,-43.4761,172.1731
+Kings Road,,Leeston,7,Canterbury,back road,sealed,1,0,1,1,Synlait Dunsandel,-43.744,172.221
+Embankment Road,,Selwyn Huts,5,Canterbury,back road,gravel,1,1,1,1,Westland Rolleston,-43.7039,172.4958
+Waipopo Road,,Waipopo,2,Canterbury,back road,sealed,1,0,1,1,Fonterra Clandeboye,-44.2798,171.3032
+Southbridge - Sedgemere Road,,Southbridge,2,Canterbury,back road,sealed,1,0,1,1,Synlait Dunsandel,-43.8135,172.284
+Harts Road,,Leeston,5,Canterbury,back road,sealed,1,0,1,1,Synlait Dunsandel,-43.7976,172.3386
+Rolleston Drive,,Rolleston,1,Canterbury,main road,sealed,1,0,1,1,Westland Rolleston,-43.59,172.3842
+Kurow Creek Road,,Kurow,3,Canterbury,back road,gravel,1,1,1,1,Oceania Dairy Glenavy,-44.7567,170.4796
+Blair Road,,Glenavy,10,Canterbury,back road,gravel,1,1,1,1,Oceania Dairy Glenavy,-44.8343,171.1502
+Epworth Road,,Temuka,2,Canterbury,back road,sealed,1,0,1,1,Fonterra Clandeboye,-44.2447,171.2603
+Fisheries Road,,Glenavy,1,Canterbury,back road,sealed,1,0,1,1,Oceania Dairy Glenavy,-44.9188,171.1145
+Stokes Road,,Glenavy,10,Canterbury,back road,sealed,1,0,1,1,Oceania Dairy Glenavy,-44.8269,171.1102
+Lower Hook Road,,Makikihi,5,Canterbury,local main road,sealed,1,0,1,1,Fonterra Studholme,-44.6719,171.1214
+Makikihi Beach Road,,Makikihi,0,Canterbury,back road,sealed,1,0,1,1,Fonterra Studholme,-44.6294,171.1414
+Clarkesfield Road,,Duntroon,4,Canterbury,back road,gravel,1,1,1,1,Oceania Dairy Glenavy,-44.8206,170.6692
+Palmside Road,,Rotherham,7,Canterbury,back road,gravel,1,1,1,1,Westland Rolleston,-42.7607,172.9678
+Stuarts Road,,Rakaia,9,Canterbury,back road,gravel,1,1,1,1,Synlait Dunsandel,-43.8265,171.9592
+Milford Lagoon Road,,Waipopo,1,Canterbury,back road,sealed,1,0,1,1,Fonterra Clandeboye,-44.2691,171.3374
+Gammacks Road,,Tai Tapu,8,Canterbury,back road,gravel,1,1,1,1,Westland Rolleston,-43.7342,172.5683
+Ross Road,,Glenavy,10,Canterbury,back road,gravel,1,1,1,1,Oceania Dairy Glenavy,-44.898,170.9798
+Richardsons Road,,Fairlie,12,Canterbury,back road,sealed,1,0,1,1,Fonterra Clandeboye,-44.2064,170.8611
+Coaltrack Road,,Coalgate,3,Canterbury,local main road,sealed,0.9,0,1,1,Fonterra Darfield,-43.494,171.9926
+Wrights Road,,Hawarden,12,Canterbury,back road,gravel,0.9,0.9,1,1,Westland Rolleston,-42.8244,172.587
+Irvines Road,,Dunsandel,5,Canterbury,back road,gravel,0.9,0.9,1,1,Synlait Dunsandel,-43.687,172.1465
+Coonoor Road,,Timaru,2,Canterbury,local main road,sealed,0.9,0,1,1,Fonterra Clandeboye,-44.4063,171.2297
+Youngs Road,,Rangiora,4,Canterbury,back road,sealed,0.9,0,1,1,Westland Rolleston,-43.3415,172.6143
+Weld Street,,Oxford,1,Canterbury,back road,sealed,0.9,0,1,1,Fonterra Darfield,-43.2906,172.2063
+Bennett Road,,Geraldine,3,Canterbury,back road,sealed,0.9,0,1,1,Fonterra Clandeboye,-44.0704,171.2639
+Pikes Point Road,,Glenavy,13,Canterbury,back road,gravel,0.9,0.9,1,1,Oceania Dairy Glenavy,-44.8586,170.9597
+Burke Road,,Geraldine,3,Canterbury,back road,gravel,0.9,0.9,1,1,Fonterra Clandeboye,-44.1128,171.2243
+Waituna School Road,,Waimate,4,Canterbury,back road,sealed,0.9,0,1,1,Fonterra Studholme,-44.7005,171.0356
+Pakihi Road,,Makikihi,8,Canterbury,back road,sealed,0.9,0,1,1,Fonterra Studholme,-44.5909,171.0568
+Rattrays Road,,Waimate,6,Canterbury,back road,gravel,0.9,0.9,1,1,Fonterra Studholme,-44.6932,171.0882
+Tavistock Road,,Makikihi,10,Canterbury,back road,sealed,0.9,0,1,1,Fonterra Studholme,-44.5695,171.0513
+Sterndale Valley Road,,Cave,11,Canterbury,back road,gravel,0.9,0.9,1,1,Fonterra Clandeboye,-44.2208,171.0024
+Achray Road,,Rotherham,1,Canterbury,back road,gravel,0.9,0.9,1,1,Westland Rolleston,-42.6994,172.9537
+Baxters Road,,Woodbury,17,Canterbury,back road,gravel,0.9,0.9,1,1,Fonterra Clandeboye,-43.8977,171.3117
+Waterholes Road,,Prebbleton,4,Canterbury,local main road,sealed,0.9,0,1,1,Westland Rolleston,-43.5687,172.4643
+Strachans Road,,Duntroon,5,Canterbury,back road,gravel,0.9,0.9,1,1,Oceania Dairy Glenavy,-44.8925,170.712
+Milton Road,,Dunsandel,9,Canterbury,back road,gravel,0.9,0.9,1,1,Fonterra Darfield,-43.5857,172.1533
+Leachs Road,,Rotherham,2,Canterbury,back road,gravel,0.9,0.9,1,1,Westland Rolleston,-42.7127,172.9334
+Woods Road,,Kaiapoi,6,Canterbury,back road,sealed,0.8,0,1,1,Westland Rolleston,-43.3995,172.5867
+Waikuku Beach Road,,Waikuku,0,Canterbury,local main road,sealed,0.8,0,1,1,Westland Rolleston,-43.2895,172.6865
+Flemings Road,,Sefton,6,Canterbury,back road,gravel,0.8,0.8,1,1,Westland Rolleston,-43.1932,172.6611
+Banks Road,,Sefton,4,Canterbury,back road,sealed,0.8,0,1,1,Westland Rolleston,-43.2354,172.7145
+Sheats Road,,Cust,6,Canterbury,street,gravel,0.8,0.8,1,1,Fonterra Darfield,-43.3386,172.3161
+Swamp Road,,Cust,1,Canterbury,back road,part gravel,0.8,0.6,1,1,Fonterra Darfield,-43.3032,172.3862
+Howards Road,,Southbridge,9,Canterbury,back road,gravel,0.8,0.8,1,1,Synlait Dunsandel,-43.7548,172.1804
+Winters Road,,Lake Hood,17,Canterbury,back road,gravel,0.8,0.8,1,1,Synlait Dunsandel,-43.9363,171.9792
+Methven - Chertsey Road,,Methven,4,Canterbury,back road,sealed,0.8,0,1,1,Synlait Dunsandel,-43.6512,171.6911
+Dulieu Road,,Selwyn Huts,4,Canterbury,back road,gravel,0.8,0.8,1,1,Westland Rolleston,-43.7126,172.4953
+The Mound Road,,Culverden,7,Canterbury,back road,gravel,0.8,0.8,1,1,Westland Rolleston,-42.7822,172.9303
+German Road,,Oxford,7,Canterbury,back road,sealed,0.8,0,1,1,Fonterra Darfield,-43.2599,172.2673
+Glentui Bennetts Road,,Oxford,8,Canterbury,back road,gravel,0.8,0.8,1,1,Fonterra Darfield,-43.2482,172.2807
+Carleton Ashley Road,,Oxford,5,Canterbury,back road,gravel,0.8,0.8,1,1,Fonterra Darfield,-43.2713,172.2588
+Stubbs Road,,Oxford,2,Canterbury,back road,sealed,0.8,0,1,1,Fonterra Darfield,-43.2749,172.2039
+Clyne Road,,Waipopo,5,Canterbury,back road,sealed,0.8,0,1,1,Fonterra Clandeboye,-44.2322,171.3366
+Winslow Road,,Hinds,7,Canterbury,back road,sealed,0.8,0,1,1,Fonterra Clandeboye,-43.9573,171.6332
+Quigleys Road,,Oxford,4,Canterbury,back road,gravel,0.8,0.8,1,1,Fonterra Darfield,-43.3013,172.2454
+Leamington Road,,Cheviot,10,Canterbury,back road,gravel,0.8,0.8,1,1,Westland Rolleston,-42.7269,173.2189
+McKenzies Road,,Mount Somers,11,Canterbury,back road,gravel,0.8,0.8,1,1,Synlait Dunsandel,-43.794,171.4537
+McEvedys Road,,Southbridge,6,Canterbury,back road,sealed,0.8,0,1,1,Synlait Dunsandel,-43.8545,172.2905
+Linnfield Road,,Waimate,9,Canterbury,back road,gravel,0.8,0.8,1,1,Fonterra Studholme,-44.6662,170.9883
+Rushbrooks Road,,Doyleston,2,Canterbury,back road,gravel,0.7,0.7,1,1,Synlait Dunsandel,-43.7542,172.3462
+Shimmins Road,,Hawarden,6,Canterbury,back road,gravel,0.7,0.7,1,1,Westland Rolleston,-42.8709,172.6741
+Looker Road,,Orari,6,Canterbury,back road,gravel,0.7,0.7,1,1,Fonterra Clandeboye,-44.0845,171.3277
+Sergeants Road,,Springston,3,Canterbury,back road,gravel,0.7,0.7,1,1,Westland Rolleston,-43.6637,172.4559
+Dickies Road,,Selwyn Huts,4,Canterbury,back road,gravel,0.7,0.7,1,1,Westland Rolleston,-43.7294,172.3969
+Christmas Road,,Milford Huts,3,Canterbury,back road,gravel,0.7,0.7,1,1,Fonterra Clandeboye,-44.2521,171.3668
+Tresillian Drive,,Rolleston,5,Canterbury,street,sealed,0.7,0,1,1,Westland Rolleston,-43.5793,172.3297
+Scotts Road,,Kaikōura,19,Canterbury,back road,gravel,0.7,0.7,1,1,Westland Rolleston,-42.3942,173.4456
+Green Lane,,Kaikōura,3,Canterbury,back road,gravel,0.7,0.7,1,1,Westland Rolleston,-42.3963,173.6482
+Gordons Valley Road,,Pareora,12,Canterbury,back road,sealed,0.7,0,1,1,Fonterra Studholme,-44.4408,171.078
+Reed Road,,Cust,7,Canterbury,back road,gravel,0.7,0.7,1,1,Fonterra Darfield,-43.3132,172.2952
+Mahan Road,,Orari,8,Canterbury,back road,gravel,0.7,0.7,1,1,Fonterra Clandeboye,-44.1052,171.3943
+Orakipaoa Island Road,,Waipopo,1,Canterbury,back road,sealed,0.7,0,1,1,Fonterra Clandeboye,-44.2648,171.3368
+Lower Beach Road,,Hinds,15,Canterbury,back road,gravel,0.7,0.7,1,1,Fonterra Clandeboye,-44.1288,171.62
+Old Station Road,,Saint Andrews,2,Canterbury,back road,sealed,0.7,0,1,1,Fonterra Studholme,-44.5268,171.1652
+McNaughtons Road,,Glenavy,6,Canterbury,back road,gravel,0.7,0.7,1,1,Oceania Dairy Glenavy,-44.8658,171.0849
+Wilderness Road,,Kaikōura,6,Canterbury,back road,sealed,0.7,0,1,1,Westland Rolleston,-42.348,173.6824
+Carruthers Road,,Southbridge,13,Canterbury,back road,gravel,0.7,0.7,1,1,Synlait Dunsandel,-43.8861,172.1289
+Kirikiri Road,,Oxford,8,Canterbury,back road,gravel,0.7,0.7,1,1,Fonterra Darfield,-43.3306,172.1127
+Mount Cook Road,SH 8,Fairlie,0,Canterbury,state highway,sealed,0.7,0,1,1,Fonterra Clandeboye,-44.0962,170.827
+Aker Road,,Winchester,5,Canterbury,back road,gravel,0.7,0.7,1,1,Fonterra Clandeboye,-44.1781,171.3355
+Toner Road,,Milford Huts,2,Canterbury,back road,gravel,0.7,0.7,1,1,Fonterra Clandeboye,-44.258,171.3656
+Chain Hills Highway,SH 83,Omarama,1,Canterbury,state highway,sealed,0.7,0,1,1,Oceania Dairy Glenavy,-44.4905,169.9735
+Eskdale Road,,Fairlie,13,Canterbury,back road,gravel,0.7,0.7,1,1,Fonterra Clandeboye,-44.2098,170.8589
+Mill Road,,Ashburton,9,Canterbury,back road,gravel,0.6,0.6,1,1,Synlait Dunsandel,-43.8583,171.6625
+Leggitts Road,,Waikuku,1,Canterbury,back road,gravel,0.6,0.6,1,1,Westland Rolleston,-43.286,172.6957
+Millers Road,,Tai Tapu,9,Canterbury,local main road,sealed,0.6,0,1,1,Westland Rolleston,-43.7298,172.6103
+Weavers Road,,Rakaia,4,Canterbury,back road,gravel,0.6,0.6,1,1,Synlait Dunsandel,-43.7247,172.0491
+Irwell - Rakaia Road,,Dunsandel,7,Canterbury,back road,gravel,0.6,0.6,1,1,Synlait Dunsandel,-43.7146,172.2329
+McCurdys Road,,Springfield,4,Canterbury,back road,gravel,0.6,0.6,1,1,Fonterra Darfield,-43.367,171.9584
+Jarvis Road,,Selwyn Huts,8,Canterbury,back road,gravel,0.6,0.6,1,1,Westland Rolleston,-43.7319,172.5331
+Marine Drive,,Diamond Harbour,4,Canterbury,local main road,sealed,0.6,0,1,1,Westland Rolleston,-43.6549,172.7007
+Cleland Road,,Cave,4,Canterbury,back road,sealed,0.6,0,1,1,Fonterra Clandeboye,-44.298,170.9929
+Frasers Road,,Dunsandel,3,Canterbury,back road,part gravel,0.6,0.5,1,1,Synlait Dunsandel,-43.6706,172.167
+Orton Rangitata Mouth Road,,Orari,7,Canterbury,back road,gravel,0.6,0.6,1,1,Fonterra Clandeboye,-44.1014,171.375
+Monument Road,,Pleasant Point,11,Canterbury,back road,sealed,0.6,0,1,1,Fonterra Clandeboye,-44.2162,171.0046
+Williams Road,,Lake Hood,10,Canterbury,back road,gravel,0.6,0.6,1,1,Fonterra Clandeboye,-44.0577,171.751
+MacLean Street,,Waimate,11,Canterbury,back road,sealed,0.6,0,1,1,Oceania Dairy Glenavy,-44.8175,171.1105
+Hillboro Road,,Saint Andrews,6,Canterbury,back road,gravel,0.6,0.6,1,1,Fonterra Studholme,-44.5437,171.1147
+Campbell And Forrests Road,,Makikihi,15,Canterbury,back road,gravel,0.6,0.6,1,1,Fonterra Studholme,-44.5435,170.9927
+McIntoshs Road,,Rotherham,3,Canterbury,back road,gravel,0.6,0.6,1,1,Westland Rolleston,-42.7026,172.9763
+Feredays Road,,Leeston,2,Canterbury,local main road,sealed,0.6,0,1,1,Synlait Dunsandel,-43.7698,172.2749
+Lismore School Road,,Hinds,13,Canterbury,back road,gravel,0.6,0.6,1,1,Fonterra Clandeboye,-43.8999,171.4824
+Barretts Plantation Road,,Mount Somers,17,Canterbury,back road,gravel,0.6,0.6,1,1,Fonterra Clandeboye,-43.8573,171.3965
+Old Tai Tapu Road,,Tai Tapu,1,Canterbury,local main road,sealed,0.6,0,1,1,Westland Rolleston,-43.6524,172.5564
+Johns Road,,Fernside,1,Canterbury,local main road,sealed,0.5,0,1,1,Westland Rolleston,-43.3169,172.5493
+Taylors Road,,Kainga,4,Canterbury,street,gravel,0.5,0.5,1,1,Westland Rolleston,-43.4193,172.6123
+Mt Grey Road,,Ashley,12,Canterbury,back road,gravel,0.5,0.5,1,1,Westland Rolleston,-43.2048,172.4922
+Tulls Road,,Ashley,3,Canterbury,back road,sealed,0.5,0,1,1,Westland Rolleston,-43.2847,172.6358
+Pound Road,,Leeston,0,Canterbury,local main road,sealed,0.5,0,1,1,Synlait Dunsandel,-43.7575,172.3011
+Gudex Road,,Fairlie,11,Canterbury,back road,sealed,0.5,0,1,1,Fonterra Clandeboye,-44.0886,170.9661
+Burrowes Road,,Rakaia,1,Canterbury,back road,sealed,0.5,0,1,1,Synlait Dunsandel,-43.7629,172.0239
+Homestead Road,,Culverden,3,Canterbury,back road,gravel,0.5,0.5,1,1,Westland Rolleston,-42.7499,172.8226
+Grasmere Street,,Timaru,2,Canterbury,local main road,sealed,0.5,0,1,1,Fonterra Clandeboye,-44.3858,171.2346
+Selwyn Street,,Timaru,1,Canterbury,local main road,sealed,0.5,0,1,1,Fonterra Clandeboye,-44.3867,171.2347
+Kippenberger Avenue,,Rangiora,1,Canterbury,main road,sealed,0.5,0,1,1,Westland Rolleston,-43.3013,172.6116
+Aikens Road,,Ashburton,14,Canterbury,back road,gravel,0.5,0.5,1,1,Synlait Dunsandel,-43.7926,171.6661
+McClelland Road,,Orari,8,Canterbury,back road,gravel,0.5,0.5,1,1,Fonterra Clandeboye,-44.0879,171.3772
+Pikes Point Road,,Duntroon,16,Canterbury,back road,gravel,0.5,0.5,1,1,Oceania Dairy Glenavy,-44.8531,170.8874
+Seven Sisters Road,,Winchester,6,Canterbury,back road,sealed,0.5,0,1,1,Fonterra Clandeboye,-44.2023,171.2085
+Stangers Road,,Glenavy,1,Canterbury,back road,gravel,0.5,0.5,1,1,Oceania Dairy Glenavy,-44.9102,171.1059
+Deep Creek Road,,Waimate,6,Canterbury,back road,gravel,0.5,0.5,1,1,Fonterra Studholme,-44.7058,171.1043
+Olivers Road,,Ashburton,11,Canterbury,back road,gravel,0.5,0.5,1,1,Synlait Dunsandel,-43.8163,171.6767
+Taylor Street North,,Orari,10,Canterbury,back road,sealed,0.5,0,1,1,Fonterra Clandeboye,-44.0639,171.3725
+Omarama Avenue,SH 8,Omarama,0,Canterbury,state highway,sealed,0.5,0,1,1,Oceania Dairy Glenavy,-44.4883,169.9625
+Tennyson Street,,Rolleston,0,Canterbury,local main road,sealed,0.5,0,1,1,Westland Rolleston,-43.5999,172.3866
+Birchs Road,,Prebbleton,2,Canterbury,main road,sealed,0.5,0,1,1,Westland Rolleston,-43.5959,172.5113
+Bary Road,,Orari,12,Canterbury,back road,gravel,0.5,0.5,1,1,Fonterra Clandeboye,-44.1263,171.453
+Aschens Road,,Fernside,6,Canterbury,street,sealed,0.4,0,1,1,Westland Rolleston,-43.3605,172.5447
+Main North Road,,Kainga,1,Canterbury,main road,sealed,0.4,0,1,1,Westland Rolleston,-43.408,172.648
+Marchmont Road,,Rangiora,2,Canterbury,back road,sealed,0.4,0,1,1,Westland Rolleston,-43.2989,172.6162
+Fergusson Street,,Rakaia,0,Canterbury,street,sealed,0.4,0,1,1,Synlait Dunsandel,-43.7584,172.024
+Gales Road,,Rakaia,8,Canterbury,back road,gravel,0.4,0.4,1,1,Synlait Dunsandel,-43.6935,172.0832
+Buschs Road,,Hawarden,6,Canterbury,back road,gravel,0.4,0.4,1,1,Westland Rolleston,-42.8799,172.6911
+East Maddisons Road,,Springston,3,Canterbury,back road,sealed,0.4,0,1,1,Westland Rolleston,-43.6434,172.389
+Landsborough Road,,Timaru,6,Canterbury,back road,sealed,0.4,0,1,1,Fonterra Clandeboye,-44.4001,171.1759
+Warren Road,,Oxford,3,Canterbury,back road,gravel,0.4,0.4,1,1,Fonterra Darfield,-43.3163,172.2164
+Burnham Road,,Orari,10,Canterbury,back road,gravel,0.4,0.4,1,1,Fonterra Clandeboye,-44.1135,171.4251
+Lyon Road,,Pleasant Point,4,Canterbury,back road,gravel,0.4,0.4,1,1,Fonterra Clandeboye,-44.2541,171.1833
+Hook Swamp Road,,Makikihi,4,Canterbury,back road,sealed,0.4,0,1,1,Fonterra Studholme,-44.67,171.1368
+West Maerewhenua Road,,Duntroon,7,Canterbury,back road,gravel,0.4,0.4,1,1,Oceania Dairy Glenavy,-44.9087,170.6306
+Peaches Road,,Mount Somers,2,Canterbury,back road,sealed,0.4,0,1,1,Synlait Dunsandel,-43.6912,171.3948
+Robbs Bush Road,,Makikihi,16,Canterbury,back road,gravel,0.4,0.4,1,1,Fonterra Studholme,-44.5461,170.9851
+Woodlands Road,,Timaru,1,Canterbury,local main road,sealed,0.4,0,1,1,Fonterra Clandeboye,-44.4008,171.2372
+Homestead Drive,,Rangiora,1,Canterbury,street,sealed,0.4,0,1,1,Westland Rolleston,-43.2988,172.6097
+Railway Road,,Rangiora,3,Canterbury,street,sealed,0.3,0,1,1,Westland Rolleston,-43.3274,172.601
+High Street,,Leeston,1,Canterbury,main road,sealed,0.3,0,1,1,Synlait Dunsandel,-43.7582,172.3069
+Cunningham Street,,Leeston,0,Canterbury,back road,sealed,0.3,0,1,1,Synlait Dunsandel,-43.7595,172.3042
+Pannetts Road,,Selwyn Huts,2,Canterbury,back road,sealed,0.3,0,1,1,Westland Rolleston,-43.6945,172.4424
+Robinsons Road,,Prebbleton,4,Canterbury,back road,sealed,0.3,0,1,1,Westland Rolleston,-43.6167,172.5301
+Roller Road,,Oxford,10,Canterbury,back road,gravel,0.3,0.3,1,1,Fonterra Darfield,-43.3798,172.1601
+Washbournes Road,,Southbridge,6,Canterbury,back road,sealed,0.3,0,1,1,Synlait Dunsandel,-43.8539,172.2945
+Raineys Road,,Oxford,9,Canterbury,back road,gravel,0.3,0.3,1,1,Fonterra Darfield,-43.296,172.0874
+Half Chain Road,,Waimate,6,Canterbury,back road,gravel,0.3,0.3,1,1,Fonterra Studholme,-44.7546,171.1136
+McLeans Island Road,,Christchurch,11,Canterbury,main road,sealed,0.3,0,1,1,Westland Rolleston,-43.4761,172.5214
+McDrurys Road,,Prebbleton,4,Canterbury,back road,sealed,0.3,0,1,1,Westland Rolleston,-43.6168,172.5324
+Hassall Street,,Timaru,2,Canterbury,local main road,sealed,0.3,0,1,1,Fonterra Clandeboye,-44.4046,171.2353
+SH 74M,,Kainga,3,Canterbury,state highway,sealed,0.3,0,1,1,Westland Rolleston,-43.4314,172.6423
+Golf Links Road,,Tai Tapu,1,Canterbury,back road,sealed,0.2,0,1,1,Westland Rolleston,-43.6512,172.5535
+Golf Links Road,,Rangiora,2,Canterbury,street,sealed,0.2,0,1,1,Westland Rolleston,-43.3007,172.6166
+Dunsandel Road,,Hororata,10,Canterbury,back road,sealed,0.2,0,1,1,Synlait Dunsandel,-43.604,172.0294
+Jamiesons Road,,Rakaia,16,Canterbury,back road,gravel,0.2,0.2,1,1,Synlait Dunsandel,-43.7507,171.8223
+Hays Road,,Kainga,1,Canterbury,back road,sealed,0.2,0,1,1,Westland Rolleston,-43.4115,172.6483
+Sowerby Road,,Woodbury,9,Canterbury,back road,gravel,0.2,0.2,1,1,Fonterra Clandeboye,-43.9489,171.242
+Tanks Road,,Mount Somers,14,Canterbury,back road,gravel,0.2,0.2,1,1,Synlait Dunsandel,-43.7854,171.5358
+Bland's Road,,Methven,14,Canterbury,back road,sealed,0.2,0,1,1,Synlait Dunsandel,-43.7613,171.6326
+Gray Street,,Fairlie,0,Canterbury,street,sealed,0.2,0,1,1,Fonterra Clandeboye,-44.0976,170.8306
+Margaret Street,,Geraldine,8,Canterbury,street,gravel,0.2,0.2,1,1,Fonterra Clandeboye,-44.1443,171.1696
+Blakiston Road,,Woodbury,3,Canterbury,back road,gravel,0.2,0.2,1,1,Fonterra Clandeboye,-44.0038,171.2104
+Robert Street,,Waimate,11,Canterbury,street,sealed,0.2,0,1,1,Oceania Dairy Glenavy,-44.8167,171.1105
+Boyes Road,,Waimate,2,Canterbury,back road,gravel,0.2,0.2,1,1,Fonterra Studholme,-44.7256,171.0153
+Flaxburn Road,,Winchester,4,Canterbury,street,gravel,0.2,0.2,1,1,Fonterra Clandeboye,-44.1779,171.3261
+Fox View Road,,Fairlie,1,Canterbury,back road,gravel,0.2,0.2,1,1,Fonterra Clandeboye,-44.0953,170.8377
+Lady Isaac Drive,,Rolleston,3,Canterbury,local main road,sealed,0.2,0,1,1,Westland Rolleston,-43.6189,172.4039
+Stony Creek Road,,Waimate,11,Canterbury,back road,gravel,0.2,0.2,1,1,Fonterra Studholme,-44.7464,170.8999
+Leggs Road,,Leeston,4,Canterbury,back road,gravel,0.2,0.2,1,1,Synlait Dunsandel,-43.7908,172.3202
+Brenton Road,,Geraldine,8,Canterbury,back road,sealed,0.2,0,1,1,Fonterra Clandeboye,-44.1427,171.1678
+Cam Mill Place,,Rangiora,1,Canterbury,street,unknown,0.2,0,1,1,Westland Rolleston,-43.2988,172.6117
+Earlsbrook Boulevard,,Lincoln,2,Canterbury,back road,unknown,0.2,0,1,1,Westland Rolleston,-43.6542,172.4694
+Harleston Road,,Sefton,2,Canterbury,back road,sealed,0.1,0,1,1,Westland Rolleston,-43.2385,172.695
+Tramway Road,,Darfield,5,Canterbury,back road,gravel,0.1,0.1,1,1,Fonterra Darfield,-43.4466,172.1212
+Leeston Road,,Leeston,1,Canterbury,main road,sealed,0.1,0,1,1,Synlait Dunsandel,-43.758,172.3073
+Miles Road,,Burnham,7,Canterbury,back road,gravel,0.1,0.1,1,1,Westland Rolleston,-43.5555,172.2787
+Drain Road,,Hinds,13,Canterbury,back road,gravel,0.1,0.1,1,1,Fonterra Clandeboye,-44.1142,171.6195
+Fairview Road,,Timaru,3,Canterbury,local main road,sealed,0.1,0,1,1,Fonterra Clandeboye,-44.4081,171.2231
+Browns Rock Road,,Oxford,9,Canterbury,back road,sealed,0.1,0,1,1,Fonterra Darfield,-43.3534,172.1276
+Main Drain Road,,Fernside,3,Canterbury,back road,sealed,0.1,0,1,1,Westland Rolleston,-43.3321,172.5145
+Urrall Road,,Methven,12,Canterbury,back road,gravel,0.1,0.1,1,1,Synlait Dunsandel,-43.7159,171.7508
+Drayton Road,,Methven,7,Canterbury,back road,gravel,0.1,0.1,1,1,Fonterra Darfield,-43.6024,171.5667
+Route 70,70,Waiau,29,Canterbury,main road,sealed,0.1,0,1,1,Westland Rolleston,-42.4631,173.2747
+Home Creek Road,,Duntroon,3,Canterbury,back road,gravel,0.1,0.1,1,1,Oceania Dairy Glenavy,-44.8802,170.6934
+Kanuka Lane,,Kaikōura,9,Canterbury,back road,sealed,0.1,0,1,1,Westland Rolleston,-42.3251,173.7181
+Ryans Road,,Glenavy,10,Canterbury,back road,gravel,0.1,0.1,1,1,Oceania Dairy Glenavy,-44.826,171.1325
+Avanda Avenue,,Rolleston,3,Canterbury,street,sealed,0.1,0,1,1,Westland Rolleston,-43.6187,172.4054
+Withers Farm Road,,Mount Somers,8,Canterbury,street,gravel,0.1,0.1,1,1,Synlait Dunsandel,-43.658,171.4768
+Dodd Road,,Rolleston,3,Canterbury,street,sealed,0.1,0,1,1,Westland Rolleston,-43.6187,172.4065
+Parke Road,,Milford Huts,6,Canterbury,back road,gravel,0.1,0.1,1,1,Fonterra Clandeboye,-44.2322,171.3996
+Strouts Drive,,Lincoln,2,Canterbury,street,sealed,0.1,0,1,1,Westland Rolleston,-43.6542,172.4718
+Fitzgerald Lane,,Lincoln,2,Canterbury,street,sealed,0.1,0,1,1,Westland Rolleston,-43.6548,172.4718
+Woods Road,,Methven,8,Canterbury,back road,sealed,0,0,1,1,Synlait Dunsandel,-43.6484,171.7482
+Bealey Road,,Kirwee,5,Canterbury,main road,sealed,0,0,1,1,Westland Rolleston,-43.5303,172.2681
+Wrights Road,,Kainga,1,Canterbury,back road,sealed,0,0,1,1,Westland Rolleston,-43.4106,172.6489
+Kivers Road,,Burnham,4,Canterbury,back road,sealed,0,0,1,1,Westland Rolleston,-43.6004,172.2554
+Tramway Road,,Leeston,7,Canterbury,back road,gravel,0,0,1,1,Synlait Dunsandel,-43.744,172.2212
+Coes Ford,,Selwyn Huts,3,Canterbury,back road,sealed,0,0,1,1,Westland Rolleston,-43.6963,172.4129
+Grange Road,,Kaikōura,9,Canterbury,back road,sealed,0,0,1,1,Westland Rolleston,-42.3241,173.6682
+Kereta Road,,Waipopo,7,Canterbury,back road,sealed,0,0,1,1,Fonterra Clandeboye,-44.325,171.2886
+Awaroa School Road,,Rakaia,12,Canterbury,back road,gravel,0,0,1,1,Synlait Dunsandel,-43.8606,172.0339
+Boltons Road,,Hinds,13,Canterbury,back road,gravel,0,0,1,1,Fonterra Clandeboye,-44.0425,171.4177
+Mounseys Road,,Oxford,9,Canterbury,back road,sealed,0,0,1,1,Fonterra Darfield,-43.2956,172.0872
+Lennies Road,,Hinds,7,Canterbury,back road,gravel,0,0,1,1,Fonterra Clandeboye,-43.9431,171.5284
+Shepherds Bush Road,,Mount Somers,18,Canterbury,back road,sealed,0,0,1,1,Fonterra Clandeboye,-43.8468,171.2869
+Gray Road,,Woodbury,3,Canterbury,back road,gravel,0,0,1,1,Fonterra Clandeboye,-44.0024,171.211
+Barnetts Road,,Glenavy,10,Canterbury,back road,sealed,0,0,1,1,Oceania Dairy Glenavy,-44.8222,171.1103
+Donald Street,,Waimate,11,Canterbury,street,sealed,0,0,1,1,Oceania Dairy Glenavy,-44.8167,171.1124
+Morrows Road,,Mount Somers,14,Canterbury,back road,gravel,0,0,1,1,Fonterra Clandeboye,-43.8055,171.2996
+Wilks Road,,Winchester,3,Canterbury,back road,gravel,0,0,1,1,Fonterra Clandeboye,-44.157,171.2612
+Otipua Road,,Timaru,2,Canterbury,local main road,sealed,0,0,1,1,Fonterra Clandeboye,-44.4052,171.2341
+Leeston Lake Road,,Leeston,5,Canterbury,back road,sealed,0,0,1,1,Synlait Dunsandel,-43.7985,172.3263
