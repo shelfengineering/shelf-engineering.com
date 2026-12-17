@@ -39,14 +39,18 @@ We probed 679 Auckland businesses across 7 verticals against Gemini, OpenAI, Cla
 ## Projects
 
 - Homepage Panda (https://homepagepanda.com): A macOS editor for your iPhone home screen — no jailbreak
-- Message Mammoth (https://messagemammoth.com): A Mac app that exports iPhone messages, WhatsApp chats and call records to one dated, numbered PDF; nothing is uploaded
+- Message Mammoth (https://messagemammoth.com): A Mac app that exports iPhone messages, WhatsApp chats, email and call records to one dated, numbered PDF; nothing is uploaded
 - Widget of the day (https://widgetoftheday.com): A growing collection of phone widgets made by asking Claude, each with the prompt to make your own and the catch to watch out for, plus ideas and guides
+- Something looks off (https://somethinglooksoff.com): A native Mac app showing Google Cloud Monitoring charts for a project's services, databases and buckets; free early preview with demo data, connecting your own projects opens once Google finishes its review
+- Security Snake (https://security-snake.netlify.app): Rules for when a company's AI may answer employees' security questions and when it must ask a person; a working demo with sample data
 - Behaviour Book (https://behaviourbook.shelfengineering.com): Free, private behaviour tracking for AU & NZ primary school teachers
 - Parchment (https://parchment-character-sheets.netlify.app): Role-playing character sheets — offline, in the browser, nothing leaves the device
 - Sideways Dojo (https://sideways-horizontal-tetris.netlify.app): An 80s martial-arts Tetris duel with sideways gravity
 - Creature Collector (https://creature-collector.netlify.app): A Pokémon-inspired creature collector with all visuals AI-generated, built with Claude Fable 5
 - Battle Grid (https://battle-grid-original.netlify.app): Wave-survival auto-battler — zero code written by hand, iterated over a month
 - Battle Grid Rebuild (https://battle-grid-rebuild.netlify.app): The original scoped and rebuilt from scratch by Claude Opus via remote, loop-built development
+- Tile Civilization (https://tile-civilization.netlify.app): A turn-based hex 4X strategy game in the browser, with generated worlds and rival leaders
+- Wreck Scavenger (https://wreck-scavenger.netlify.app): A text adventure about captaining a leased salvage tug, for computers rather than phones; thirty-odd jobs, three sectors, four endings
 - NZ Tanker Roads (https://shelfengineering.com/tanker-roads/): An estimate of which New Zealand roads milk tankers use, modelled from regional council dairy shed records, milk factory locations and OpenStreetMap roads; routes are modelled, not observed
 - VoicedRPG (https://voicedrpg.shelfengineering.com): A voice-acted narrative RPG engine built across eight iterations — playable now, with v1–v7 kept live as an evolution showcase
 
