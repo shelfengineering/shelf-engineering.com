@@ -40,6 +40,7 @@ We probed 679 Auckland businesses across 7 verticals against Gemini, OpenAI, Cla
 
 - Homepage Panda (https://homepagepanda.com): A macOS editor for your iPhone home screen — no jailbreak
 - Message Mammoth (https://messagemammoth.com): A Mac app that exports iPhone messages, WhatsApp chats and call records to one dated, numbered PDF; nothing is uploaded
+- Widget of the day (https://widgetoftheday.com): A growing collection of phone widgets made by asking Claude, each with the prompt to make your own and the catch to watch out for, plus ideas and guides
 - Behaviour Book (https://behaviourbook.shelfengineering.com): Free, private behaviour tracking for AU & NZ primary school teachers
 - Parchment (https://parchment-character-sheets.netlify.app): Role-playing character sheets — offline, in the browser, nothing leaves the device
 - Sideways Dojo (https://sideways-horizontal-tetris.netlify.app): An 80s martial-arts Tetris duel with sideways gravity
